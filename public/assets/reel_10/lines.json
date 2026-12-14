@@ -1,0 +1,1579 @@
+{
+  "title": "ক্রাচওয়ালা কোচ",
+  "lines": [
+    {
+      "speaker": "গোলু",
+      "id": "golu",
+      "voice": "BOY",
+      "onscreen": true,
+      "emotions": [
+        "panting"
+      ],
+      "text": "স্যার, আমি পাঁচ চক্কর দিছি।",
+      "audio": "lines/001_golu.wav",
+      "start": 0.0,
+      "duration": 2.56,
+      "words": [
+        {
+          "text": "স্যার,",
+          "start": 0.11999544,
+          "end": 0.6
+        },
+        {
+          "text": "আমি",
+          "start": 0.99727905,
+          "end": 1.32
+        },
+        {
+          "text": "পাঁচ",
+          "start": 1.3200296,
+          "end": 1.72
+        },
+        {
+          "text": "চক্কর",
+          "start": 1.7200003,
+          "end": 2.04
+        },
+        {
+          "text": "দিছি।",
+          "start": 2.04,
+          "end": 2.44
+        }
+      ]
+    },
+    {
+      "speaker": "কোচ",
+      "id": "coach",
+      "voice": "OLD_MAN",
+      "onscreen": true,
+      "emotions": [
+        "dry"
+      ],
+      "text": "মাঠের না, সিঙ্গাড়ার দোকানের।",
+      "audio": "lines/002_coach.wav",
+      "start": 2.81,
+      "duration": 2.48,
+      "words": [
+        {
+          "text": "মাঠের",
+          "start": 0.119958125,
+          "end": 0.52
+        },
+        {
+          "text": "না,",
+          "start": 0.52,
+          "end": 0.84
+        },
+        {
+          "text": "সিঙ্গাড়ার",
+          "start": 1.1114963,
+          "end": 1.72
+        },
+        {
+          "text": "দোকানের।",
+          "start": 1.72,
+          "end": 2.36
+        }
+      ]
+    },
+    {
+      "speaker": "গোলু",
+      "id": "golu",
+      "voice": "BOY",
+      "onscreen": true,
+      "emotions": [
+        "innocent"
+      ],
+      "text": "ওটাও তো গোল ছিল।",
+      "audio": "lines/003_golu.wav",
+      "start": 5.54,
+      "duration": 1.36,
+      "words": [
+        {
+          "text": "ওটাও",
+          "start": 0.11997476,
+          "end": 0.44
+        },
+        {
+          "text": "তো",
+          "start": 0.44,
+          "end": 0.6
+        },
+        {
+          "text": "গোল",
+          "start": 0.6,
+          "end": 0.84
+        },
+        {
+          "text": "ছিল।",
+          "start": 0.84000003,
+          "end": 1.24
+        }
+      ]
+    },
+    {
+      "speaker": "সিয়াম",
+      "id": "siam",
+      "voice": "BOY",
+      "onscreen": true,
+      "emotions": [
+        "angry"
+      ],
+      "text": "আমি আর খেলব না!",
+      "audio": "lines/004_siam.wav",
+      "start": 7.15,
+      "duration": 1.36,
+      "words": [
+        {
+          "text": "আমি",
+          "start": 0.119974695,
+          "end": 0.44
+        },
+        {
+          "text": "আর",
+          "start": 0.44,
+          "end": 0.52
+        },
+        {
+          "text": "খেলব",
+          "start": 0.5200104,
+          "end": 1
+        },
+        {
+          "text": "না!",
+          "start": 1,
+          "end": 1.24
+        }
+      ]
+    },
+    {
+      "speaker": "কোচ",
+      "id": "coach",
+      "voice": "OLD_MAN",
+      "onscreen": true,
+      "emotions": [
+        "calm"
+      ],
+      "text": "কেন?",
+      "audio": "lines/005_coach.wav",
+      "start": 8.76,
+      "duration": 0.72,
+      "words": [
+        {
+          "text": "কেন?",
+          "start": 0.118523374,
+          "end": 0.6
+        }
+      ]
+    },
+    {
+      "speaker": "সিয়াম",
+      "id": "siam",
+      "voice": "BOY",
+      "onscreen": true,
+      "emotions": [
+        "frustrated"
+      ],
+      "text": "পেনাল্টি মিস করছি। সবাই হাসছে।",
+      "audio": "lines/006_siam.wav",
+      "start": 9.73,
+      "duration": 2.72,
+      "words": [
+        {
+          "text": "পেনাল্টি",
+          "start": 0.11993695,
+          "end": 0.52
+        },
+        {
+          "text": "মিস",
+          "start": 0.52000004,
+          "end": 0.84
+        },
+        {
+          "text": "করছি।",
+          "start": 0.84000003,
+          "end": 1.24
+        },
+        {
+          "text": "সবাই",
+          "start": 1.7091389,
+          "end": 2.04
+        },
+        {
+          "text": "হাসছে।",
+          "start": 2.040001,
+          "end": 2.6
+        }
+      ]
+    },
+    {
+      "speaker": "গোলু",
+      "id": "golu",
+      "voice": "BOY",
+      "onscreen": true,
+      "emotions": [
+        "cheerful"
+      ],
+      "text": "আমি হাসি নাই। আমি খাচ্ছিলাম।",
+      "audio": "lines/007_golu.wav",
+      "start": 12.7,
+      "duration": 2.48,
+      "words": [
+        {
+          "text": "আমি",
+          "start": 0.119996645,
+          "end": 0.28
+        },
+        {
+          "text": "হাসি",
+          "start": 0.28000003,
+          "end": 0.68
+        },
+        {
+          "text": "নাই।",
+          "start": 0.68,
+          "end": 0.84
+        },
+        {
+          "text": "আমি",
+          "start": 1.4747545,
+          "end": 1.72
+        },
+        {
+          "text": "খাচ্ছিলাম।",
+          "start": 1.7200001,
+          "end": 2.36
+        }
+      ]
+    },
+    {
+      "speaker": "কোচ",
+      "id": "coach",
+      "voice": "OLD_MAN",
+      "onscreen": true,
+      "emotions": [
+        "serious"
+      ],
+      "text": "একবার মিস করেই শেষ?",
+      "audio": "lines/008_coach.wav",
+      "start": 15.43,
+      "duration": 1.6,
+      "words": [
+        {
+          "text": "একবার",
+          "start": 0.119961105,
+          "end": 0.52
+        },
+        {
+          "text": "মিস",
+          "start": 0.52000004,
+          "end": 0.76
+        },
+        {
+          "text": "করেই",
+          "start": 0.76000124,
+          "end": 1.08
+        },
+        {
+          "text": "শেষ?",
+          "start": 1.08,
+          "end": 1.48
+        }
+      ]
+    },
+    {
+      "speaker": "সিয়াম",
+      "id": "siam",
+      "voice": "BOY",
+      "onscreen": true,
+      "emotions": [
+        "bitter"
+      ],
+      "text": "আপনি বুঝবেন না। আপনি তো জীবনে দৌড়ানই নাই।",
+      "audio": "lines/009_siam.wav",
+      "start": 17.28,
+      "duration": 3.12,
+      "words": [
+        {
+          "text": "আপনি",
+          "start": 0.11999651,
+          "end": 0.44
+        },
+        {
+          "text": "বুঝবেন",
+          "start": 0.44000003,
+          "end": 0.84
+        },
+        {
+          "text": "না।",
+          "start": 0.84,
+          "end": 1.08
+        },
+        {
+          "text": "আপনি",
+          "start": 1.4774803,
+          "end": 1.72
+        },
+        {
+          "text": "তো",
+          "start": 1.72,
+          "end": 1.88
+        },
+        {
+          "text": "জীবনে",
+          "start": 1.88,
+          "end": 2.2
+        },
+        {
+          "text": "দৌড়ানই",
+          "start": 2.2000003,
+          "end": 2.76
+        },
+        {
+          "text": "নাই।",
+          "start": 2.76,
+          "end": 3
+        }
+      ]
+    },
+    {
+      "speaker": "গোলু",
+      "id": "golu",
+      "voice": "BOY",
+      "onscreen": true,
+      "emotions": [
+        "shocked"
+      ],
+      "text": "এই, চুপ!",
+      "audio": "lines/010_golu.wav",
+      "start": 20.65,
+      "duration": 1.12,
+      "words": [
+        {
+          "text": "এই,",
+          "start": 0.119873464,
+          "end": 0.44
+        },
+        {
+          "text": "চুপ!",
+          "start": 0.65422815,
+          "end": 1
+        }
+      ]
+    },
+    {
+      "speaker": "কোচ",
+      "id": "coach",
+      "voice": "OLD_MAN",
+      "onscreen": true,
+      "emotions": [
+        "long pause",
+        "quietly"
+      ],
+      "text": "দৌড়াইছি বাবা। থানায় আমার চেয়ে জোরে কেউ দৌড়াত না।",
+      "audio": "lines/011_coach.wav",
+      "start": 22.02,
+      "duration": 3.44,
+      "words": [
+        {
+          "text": "দৌড়াইছি",
+          "start": 0.11999237,
+          "end": 0.68
+        },
+        {
+          "text": "বাবা।",
+          "start": 0.68,
+          "end": 1
+        },
+        {
+          "text": "থানায়",
+          "start": 1.3764758,
+          "end": 1.88
+        },
+        {
+          "text": "আমার",
+          "start": 1.88,
+          "end": 2.12
+        },
+        {
+          "text": "চেয়ে",
+          "start": 2.1200001,
+          "end": 2.28
+        },
+        {
+          "text": "জোরে",
+          "start": 2.28,
+          "end": 2.52
+        },
+        {
+          "text": "কেউ",
+          "start": 2.52,
+          "end": 2.76
+        },
+        {
+          "text": "দৌড়াত",
+          "start": 2.76,
+          "end": 3.16
+        },
+        {
+          "text": "না।",
+          "start": 3.16,
+          "end": 3.32
+        }
+      ]
+    },
+    {
+      "speaker": "সিয়াম",
+      "id": "siam",
+      "voice": "BOY",
+      "onscreen": true,
+      "emotions": [
+        "ashamed"
+      ],
+      "text": "তাহলে পা...",
+      "audio": "lines/012_siam.wav",
+      "start": 25.71,
+      "duration": 0.96,
+      "words": [
+        {
+          "text": "তাহলে",
+          "start": 0.118594706,
+          "end": 0.44
+        },
+        {
+          "text": "পা...",
+          "start": 0.440001,
+          "end": 0.84
+        }
+      ]
+    },
+    {
+      "speaker": "কোচ",
+      "id": "coach",
+      "voice": "OLD_MAN",
+      "onscreen": true,
+      "emotions": [
+        "slow"
+      ],
+      "text": "একাত্তর।",
+      "audio": "lines/013_coach.wav",
+      "start": 26.92,
+      "duration": 0.88,
+      "words": [
+        {
+          "text": "একাত্তর।",
+          "start": 0.11999151,
+          "end": 0.76
+        }
+      ]
+    },
+    {
+      "speaker": "ন্যারেটর",
+      "id": "narrator",
+      "voice": "NARRATOR",
+      "onscreen": false,
+      "emotions": [
+        "calm"
+      ],
+      "text": "তখন বাদল ছিল সতেরো বছরের এক ফুটবলার, পরে মুক্তিযোদ্ধা।",
+      "audio": "lines/014_narrator.wav",
+      "start": 28.05,
+      "duration": 4.8,
+      "words": [
+        {
+          "text": "তখন",
+          "start": 0.11999576,
+          "end": 0.52
+        },
+        {
+          "text": "বাদল",
+          "start": 0.5200001,
+          "end": 1
+        },
+        {
+          "text": "ছিল",
+          "start": 1,
+          "end": 1.4
+        },
+        {
+          "text": "সতেরো",
+          "start": 1.4414392,
+          "end": 1.96
+        },
+        {
+          "text": "বছরের",
+          "start": 1.96,
+          "end": 2.44
+        },
+        {
+          "text": "এক",
+          "start": 2.44,
+          "end": 2.6
+        },
+        {
+          "text": "ফুটবলার,",
+          "start": 2.6000035,
+          "end": 3.24
+        },
+        {
+          "text": "পরে",
+          "start": 3.6243362,
+          "end": 3.88
+        },
+        {
+          "text": "মুক্তিযোদ্ধা।",
+          "start": 3.880005,
+          "end": 4.68
+        }
+      ]
+    },
+    {
+      "speaker": "তরুণ বাদল",
+      "id": "badal_young",
+      "voice": "BOY",
+      "onscreen": true,
+      "emotions": [
+        "excited"
+      ],
+      "text": "যুদ্ধ শেষ হলে আমি জাতীয় দলে খেলব!",
+      "audio": "lines/015_badal_young.wav",
+      "start": 33.1,
+      "duration": 3.04,
+      "words": [
+        {
+          "text": "যুদ্ধ",
+          "start": 0.120004885,
+          "end": 0.6
+        },
+        {
+          "text": "শেষ",
+          "start": 0.60000026,
+          "end": 1
+        },
+        {
+          "text": "হলে",
+          "start": 1,
+          "end": 1.32
+        },
+        {
+          "text": "আমি",
+          "start": 1.4826671,
+          "end": 1.72
+        },
+        {
+          "text": "জাতীয়",
+          "start": 1.72,
+          "end": 2.2
+        },
+        {
+          "text": "দলে",
+          "start": 2.2,
+          "end": 2.44
+        },
+        {
+          "text": "খেলব!",
+          "start": 2.4400003,
+          "end": 2.92
+        }
+      ]
+    },
+    {
+      "speaker": "ন্যারেটর",
+      "id": "narrator",
+      "voice": "NARRATOR",
+      "onscreen": false,
+      "emotions": [
+        "soft"
+      ],
+      "text": "বিজয়ের কিছুদিন আগে মাইনে সে একটা পা হারায়।",
+      "audio": "lines/016_narrator.wav",
+      "start": 36.39,
+      "duration": 3.28,
+      "words": [
+        {
+          "text": "বিজয়ের",
+          "start": 0.11999862,
+          "end": 0.6
+        },
+        {
+          "text": "কিছুদিন",
+          "start": 0.6000001,
+          "end": 1.16
+        },
+        {
+          "text": "আগে",
+          "start": 1.1600001,
+          "end": 1.56
+        },
+        {
+          "text": "মাইনে",
+          "start": 1.6387433,
+          "end": 2.04
+        },
+        {
+          "text": "সে",
+          "start": 2.04,
+          "end": 2.2
+        },
+        {
+          "text": "একটা",
+          "start": 2.2000005,
+          "end": 2.52
+        },
+        {
+          "text": "পা",
+          "start": 2.5200083,
+          "end": 2.76
+        },
+        {
+          "text": "হারায়।",
+          "start": 2.76,
+          "end": 3.16
+        }
+      ]
+    },
+    {
+      "speaker": "তরুণ বাদল",
+      "id": "badal_young",
+      "voice": "BOY",
+      "onscreen": true,
+      "emotions": [
+        "sobbing"
+      ],
+      "text": "এই বিজয় দিয়ে আমি কী করব? আমি তো আর খেলতে পারব না।",
+      "audio": "lines/017_badal_young.wav",
+      "start": 39.92,
+      "duration": 3.68,
+      "words": [
+        {
+          "text": "এই",
+          "start": 0.11999797,
+          "end": 0.28
+        },
+        {
+          "text": "বিজয়",
+          "start": 0.28000006,
+          "end": 0.68
+        },
+        {
+          "text": "দিয়ে",
+          "start": 0.68,
+          "end": 0.92
+        },
+        {
+          "text": "আমি",
+          "start": 0.92,
+          "end": 1.08
+        },
+        {
+          "text": "কী",
+          "start": 1.0800005,
+          "end": 1.32
+        },
+        {
+          "text": "করব?",
+          "start": 1.32,
+          "end": 1.8
+        },
+        {
+          "text": "আমি",
+          "start": 2.1860752,
+          "end": 2.44
+        },
+        {
+          "text": "তো",
+          "start": 2.44,
+          "end": 2.6
+        },
+        {
+          "text": "আর",
+          "start": 2.68,
+          "end": 2.68
+        },
+        {
+          "text": "খেলতে",
+          "start": 2.6800005,
+          "end": 3.08
+        },
+        {
+          "text": "পারব",
+          "start": 3.08,
+          "end": 3.4
+        },
+        {
+          "text": "না।",
+          "start": 3.4,
+          "end": 3.56
+        }
+      ]
+    },
+    {
+      "speaker": "কোচ",
+      "id": "coach",
+      "voice": "OLD_MAN",
+      "onscreen": true,
+      "emotions": [
+        "honest"
+      ],
+      "text": "ছয় মাস ঘর থেকে বের হই নাই।",
+      "audio": "lines/018_coach.wav",
+      "start": 43.85,
+      "duration": 2.08,
+      "words": [
+        {
+          "text": "ছয়",
+          "start": 0.11990645,
+          "end": 0.44
+        },
+        {
+          "text": "মাস",
+          "start": 0.44000003,
+          "end": 0.76
+        },
+        {
+          "text": "ঘর",
+          "start": 0.7600411,
+          "end": 1
+        },
+        {
+          "text": "থেকে",
+          "start": 1.0000222,
+          "end": 1.32
+        },
+        {
+          "text": "বের",
+          "start": 1.32,
+          "end": 1.48
+        },
+        {
+          "text": "হই",
+          "start": 1.48,
+          "end": 1.64
+        },
+        {
+          "text": "নাই।",
+          "start": 1.64,
+          "end": 1.96
+        }
+      ]
+    },
+    {
+      "speaker": "সিয়াম",
+      "id": "siam",
+      "voice": "BOY",
+      "onscreen": true,
+      "emotions": [
+        "softly"
+      ],
+      "text": "তারপর?",
+      "audio": "lines/019_siam.wav",
+      "start": 46.18,
+      "duration": 0.72,
+      "words": [
+        {
+          "text": "তারপর?",
+          "start": 0.11912137,
+          "end": 0.6
+        }
+      ]
+    },
+    {
+      "speaker": "কোচ",
+      "id": "coach",
+      "voice": "OLD_MAN",
+      "onscreen": true,
+      "emotions": [
+        "chuckles"
+      ],
+      "text": "একদিন জানালা দিয়ে বল ঢুকল। ভাতের থালায়।",
+      "audio": "lines/020_coach.wav",
+      "start": 47.15,
+      "duration": 3.28,
+      "words": [
+        {
+          "text": "একদিন",
+          "start": 0.84000003,
+          "end": 1.16
+        },
+        {
+          "text": "জানালা",
+          "start": 1.16,
+          "end": 1.48
+        },
+        {
+          "text": "দিয়ে",
+          "start": 1.48,
+          "end": 1.64
+        },
+        {
+          "text": "বল",
+          "start": 1.64,
+          "end": 1.88
+        },
+        {
+          "text": "ঢুকল।",
+          "start": 1.8800001,
+          "end": 2.28
+        },
+        {
+          "text": "ভাতের",
+          "start": 2.442763,
+          "end": 2.76
+        },
+        {
+          "text": "থালায়।",
+          "start": 2.7600043,
+          "end": 3.16
+        }
+      ]
+    },
+    {
+      "speaker": "গোলু",
+      "id": "golu",
+      "voice": "BOY",
+      "onscreen": true,
+      "emotions": [
+        "horrified"
+      ],
+      "text": "ভাত নষ্ট! কী কষ্ট!",
+      "audio": "lines/021_golu.wav",
+      "start": 50.68,
+      "duration": 2.32,
+      "words": [
+        {
+          "text": "ভাত",
+          "start": 0.11997687,
+          "end": 0.52
+        },
+        {
+          "text": "নষ্ট!",
+          "start": 0.52000004,
+          "end": 1.08
+        },
+        {
+          "text": "কী",
+          "start": 1.456826,
+          "end": 1.64
+        },
+        {
+          "text": "কষ্ট!",
+          "start": 1.6400006,
+          "end": 2.2
+        }
+      ]
+    },
+    {
+      "speaker": "কোচ",
+      "id": "coach",
+      "voice": "OLD_MAN",
+      "onscreen": true,
+      "emotions": [
+        "warmly"
+      ],
+      "text": "বাচ্চাগুলো বলল, কাকা, বলটা দেন। আমি ক্রাচ দিয়া কিক মারলাম।",
+      "audio": "lines/022_coach.wav",
+      "start": 53.25,
+      "duration": 4.64,
+      "words": [
+        {
+          "text": "বাচ্চাগুলো",
+          "start": 0.119983114,
+          "end": 0.6
+        },
+        {
+          "text": "বলল,",
+          "start": 0.6,
+          "end": 0.92
+        },
+        {
+          "text": "কাকা,",
+          "start": 1.2640572,
+          "end": 1.8
+        },
+        {
+          "text": "বলটা",
+          "start": 1.956876,
+          "end": 2.36
+        },
+        {
+          "text": "দেন।",
+          "start": 2.36,
+          "end": 2.6
+        },
+        {
+          "text": "আমি",
+          "start": 3.011966,
+          "end": 3.24
+        },
+        {
+          "text": "ক্রাচ",
+          "start": 3.2400026,
+          "end": 3.64
+        },
+        {
+          "text": "দিয়া",
+          "start": 3.64,
+          "end": 3.8
+        },
+        {
+          "text": "কিক",
+          "start": 3.8000002,
+          "end": 4.12
+        },
+        {
+          "text": "মারলাম।",
+          "start": 4.12,
+          "end": 4.6
+        }
+      ]
+    },
+    {
+      "speaker": "সিয়াম",
+      "id": "siam",
+      "voice": "BOY",
+      "onscreen": true,
+      "emotions": [
+        "curious"
+      ],
+      "text": "গোল হইছিল?",
+      "audio": "lines/023_siam.wav",
+      "start": 58.14,
+      "duration": 1.04,
+      "words": [
+        {
+          "text": "গোল",
+          "start": 0.119868666,
+          "end": 0.44
+        },
+        {
+          "text": "হইছিল?",
+          "start": 0.44000003,
+          "end": 0.92
+        }
+      ]
+    },
+    {
+      "speaker": "কোচ",
+      "id": "coach",
+      "voice": "OLD_MAN",
+      "onscreen": true,
+      "emotions": [
+        "laughs"
+      ],
+      "text": "না। চেয়ারম্যানের টাকে লাগছিল।",
+      "audio": "lines/024_coach.wav",
+      "start": 59.43,
+      "duration": 2.96,
+      "words": [
+        {
+          "text": "না।",
+          "start": 0.68,
+          "end": 0.92
+        },
+        {
+          "text": "চেয়ারম্যানের",
+          "start": 1.3961662,
+          "end": 1.96
+        },
+        {
+          "text": "টাকে",
+          "start": 1.9600015,
+          "end": 2.28
+        },
+        {
+          "text": "লাগছিল।",
+          "start": 2.28,
+          "end": 2.84
+        }
+      ]
+    },
+    {
+      "speaker": "কোচ",
+      "id": "coach",
+      "voice": "OLD_MAN",
+      "onscreen": true,
+      "emotions": [
+        "emotional"
+      ],
+      "text": "তবু ছয় মাস পরে আমি হাসছিলাম।",
+      "audio": "lines/025_coach.wav",
+      "start": 62.64,
+      "duration": 2.08,
+      "words": [
+        {
+          "text": "তবু",
+          "start": 0.11997876,
+          "end": 0.36
+        },
+        {
+          "text": "ছয়",
+          "start": 0.3600006,
+          "end": 0.68
+        },
+        {
+          "text": "মাস",
+          "start": 0.68,
+          "end": 1
+        },
+        {
+          "text": "পরে",
+          "start": 1,
+          "end": 1.24
+        },
+        {
+          "text": "আমি",
+          "start": 1.24,
+          "end": 1.4
+        },
+        {
+          "text": "হাসছিলাম।",
+          "start": 1.4000001,
+          "end": 2.04
+        }
+      ]
+    },
+    {
+      "speaker": "কোচ",
+      "id": "coach",
+      "voice": "OLD_MAN",
+      "onscreen": true,
+      "emotions": [
+        "serious"
+      ],
+      "text": "খেলতে না পারি, খেলাইতে তো পারি।",
+      "audio": "lines/026_coach.wav",
+      "start": 64.97,
+      "duration": 2.56,
+      "words": [
+        {
+          "text": "খেলতে",
+          "start": 0.11994581,
+          "end": 0.52
+        },
+        {
+          "text": "না",
+          "start": 0.52,
+          "end": 0.68
+        },
+        {
+          "text": "পারি,",
+          "start": 0.68,
+          "end": 1.24
+        },
+        {
+          "text": "খেলাইতে",
+          "start": 1.4407119,
+          "end": 1.96
+        },
+        {
+          "text": "তো",
+          "start": 2.04,
+          "end": 2.04
+        },
+        {
+          "text": "পারি।",
+          "start": 2.04,
+          "end": 2.44
+        }
+      ]
+    },
+    {
+      "speaker": "সিয়াম",
+      "id": "siam",
+      "voice": "BOY",
+      "onscreen": true,
+      "emotions": [
+        "sincere"
+      ],
+      "text": "সরি স্যার। আমি জানতাম না।",
+      "audio": "lines/027_siam.wav",
+      "start": 67.78,
+      "duration": 2.56,
+      "words": [
+        {
+          "text": "সরি",
+          "start": 0.119990945,
+          "end": 0.52
+        },
+        {
+          "text": "স্যার।",
+          "start": 0.52,
+          "end": 0.84
+        },
+        {
+          "text": "আমি",
+          "start": 1.4570067,
+          "end": 1.72
+        },
+        {
+          "text": "জানতাম",
+          "start": 1.72,
+          "end": 2.2
+        },
+        {
+          "text": "না।",
+          "start": 2.2,
+          "end": 2.44
+        }
+      ]
+    },
+    {
+      "speaker": "কোচ",
+      "id": "coach",
+      "voice": "OLD_MAN",
+      "onscreen": true,
+      "emotions": [
+        "firm"
+      ],
+      "text": "সরি পরে। বল বসাও।",
+      "audio": "lines/028_coach.wav",
+      "start": 70.59,
+      "duration": 1.76,
+      "words": [
+        {
+          "text": "সরি",
+          "start": 0.11988286,
+          "end": 0.44
+        },
+        {
+          "text": "পরে।",
+          "start": 0.44000003,
+          "end": 0.76
+        },
+        {
+          "text": "বল",
+          "start": 0.9694939,
+          "end": 1.24
+        },
+        {
+          "text": "বসাও।",
+          "start": 1.24,
+          "end": 1.64
+        }
+      ]
+    },
+    {
+      "speaker": "সিয়াম",
+      "id": "siam",
+      "voice": "BOY",
+      "onscreen": true,
+      "emotions": [
+        "nervous"
+      ],
+      "text": "আবার মিস করলে?",
+      "audio": "lines/029_siam.wav",
+      "start": 72.6,
+      "duration": 1.2,
+      "words": [
+        {
+          "text": "আবার",
+          "start": 0.11991679,
+          "end": 0.44
+        },
+        {
+          "text": "মিস",
+          "start": 0.44,
+          "end": 0.68
+        },
+        {
+          "text": "করলে?",
+          "start": 0.68,
+          "end": 1.08
+        }
+      ]
+    },
+    {
+      "speaker": "কোচ",
+      "id": "coach",
+      "voice": "OLD_MAN",
+      "onscreen": true,
+      "emotions": [
+        "steady"
+      ],
+      "text": "আবার বসাবা।",
+      "audio": "lines/030_coach.wav",
+      "start": 74.05,
+      "duration": 1.04,
+      "words": [
+        {
+          "text": "আবার",
+          "start": 0.11981741,
+          "end": 0.44
+        },
+        {
+          "text": "বসাবা।",
+          "start": 0.44,
+          "end": 0.92
+        }
+      ]
+    },
+    {
+      "speaker": "গোলু",
+      "id": "golu",
+      "voice": "BOY",
+      "onscreen": true,
+      "emotions": [
+        "confident"
+      ],
+      "text": "আমি গোলকিপার। চিন্তা নাই, আমি নড়ি না।",
+      "audio": "lines/031_golu.wav",
+      "start": 75.34,
+      "duration": 2.96,
+      "words": [
+        {
+          "text": "আমি",
+          "start": 0.11999642,
+          "end": 0.28
+        },
+        {
+          "text": "গোলকিপার।",
+          "start": 0.28,
+          "end": 0.92
+        },
+        {
+          "text": "চিন্তা",
+          "start": 1.2956103,
+          "end": 1.64
+        },
+        {
+          "text": "নাই,",
+          "start": 1.64,
+          "end": 1.88
+        },
+        {
+          "text": "আমি",
+          "start": 2.178795,
+          "end": 2.36
+        },
+        {
+          "text": "নড়ি",
+          "start": 2.36,
+          "end": 2.68
+        },
+        {
+          "text": "না।",
+          "start": 2.68,
+          "end": 2.84
+        }
+      ]
+    },
+    {
+      "speaker": "সিয়াম",
+      "id": "siam",
+      "voice": "BOY",
+      "onscreen": true,
+      "emotions": [
+        "deep breath"
+      ],
+      "text": "এক... দুই... তিন!",
+      "audio": "lines/032_siam.wav",
+      "start": 78.55,
+      "duration": 2.32,
+      "words": [
+        {
+          "text": "এক...",
+          "start": 0.11867433,
+          "end": 0.6
+        },
+        {
+          "text": "দুই...",
+          "start": 0.9848436,
+          "end": 1.48
+        },
+        {
+          "text": "তিন!",
+          "start": 1.8707728,
+          "end": 2.28
+        }
+      ]
+    },
+    {
+      "speaker": "গোলু",
+      "id": "golu",
+      "voice": "BOY",
+      "onscreen": true,
+      "emotions": [
+        "yelps"
+      ],
+      "text": "আরে আমার সিঙ্গাড়া!",
+      "audio": "lines/033_golu.wav",
+      "start": 81.12,
+      "duration": 1.28,
+      "words": [
+        {
+          "text": "আরে",
+          "start": 0.11996183,
+          "end": 0.36
+        },
+        {
+          "text": "আমার",
+          "start": 0.36000004,
+          "end": 0.68
+        },
+        {
+          "text": "সিঙ্গাড়া!",
+          "start": 0.68000245,
+          "end": 1.24
+        }
+      ]
+    },
+    {
+      "speaker": "সিয়াম",
+      "id": "siam",
+      "voice": "BOY",
+      "onscreen": true,
+      "emotions": [
+        "shouting",
+        "joyful"
+      ],
+      "text": "গোল! স্যার, গোল!",
+      "audio": "lines/034_siam.wav",
+      "start": 82.65,
+      "duration": 1.68,
+      "words": [
+        {
+          "text": "গোল!",
+          "start": 0.11982867,
+          "end": 0.52
+        },
+        {
+          "text": "স্যার,",
+          "start": 0.52000016,
+          "end": 0.84
+        },
+        {
+          "text": "গোল!",
+          "start": 1.0006244,
+          "end": 1.56
+        }
+      ]
+    },
+    {
+      "speaker": "কোচ",
+      "id": "coach",
+      "voice": "OLD_MAN",
+      "onscreen": true,
+      "emotions": [
+        "proud"
+      ],
+      "text": "দেখলা? পা হারাইলেও খেলা হারায় না, মন হারাইলে হারায়।",
+      "audio": "lines/035_coach.wav",
+      "start": 84.58,
+      "duration": 3.76,
+      "words": [
+        {
+          "text": "দেখলা?",
+          "start": 0.119627565,
+          "end": 0.52
+        },
+        {
+          "text": "পা",
+          "start": 0.8414304,
+          "end": 1.16
+        },
+        {
+          "text": "হারাইলেও",
+          "start": 1.16,
+          "end": 1.56
+        },
+        {
+          "text": "খেলা",
+          "start": 1.5600001,
+          "end": 1.88
+        },
+        {
+          "text": "হারায়",
+          "start": 1.88,
+          "end": 2.12
+        },
+        {
+          "text": "না,",
+          "start": 2.12,
+          "end": 2.36
+        },
+        {
+          "text": "মন",
+          "start": 2.523306,
+          "end": 2.92
+        },
+        {
+          "text": "হারাইলে",
+          "start": 2.92,
+          "end": 3.24
+        },
+        {
+          "text": "হারায়।",
+          "start": 3.24,
+          "end": 3.64
+        }
+      ]
+    },
+    {
+      "speaker": "ন্যারেটর",
+      "id": "narrator",
+      "voice": "NARRATOR",
+      "onscreen": false,
+      "emotions": [
+        "inspiring"
+      ],
+      "text": "স্বপ্ন ভাঙলে রাস্তা বদলাও, হাঁটা থামিও না।",
+      "audio": "lines/036_narrator.wav",
+      "start": 88.59,
+      "duration": 3.52,
+      "words": [
+        {
+          "text": "স্বপ্ন",
+          "start": 0.11999969,
+          "end": 0.6
+        },
+        {
+          "text": "ভাঙলে",
+          "start": 0.6,
+          "end": 1.16
+        },
+        {
+          "text": "রাস্তা",
+          "start": 1.1600387,
+          "end": 1.56
+        },
+        {
+          "text": "বদলাও,",
+          "start": 1.5600001,
+          "end": 2.04
+        },
+        {
+          "text": "হাঁটা",
+          "start": 2.427548,
+          "end": 2.84
+        },
+        {
+          "text": "থামিও",
+          "start": 2.8400002,
+          "end": 3.16
+        },
+        {
+          "text": "না।",
+          "start": 3.16,
+          "end": 3.4
+        }
+      ]
+    },
+    {
+      "speaker": "গোলু",
+      "id": "golu",
+      "voice": "BOY",
+      "onscreen": true,
+      "emotions": [
+        "hopeful"
+      ],
+      "text": "স্যার, জয়ের পরে সিঙ্গাড়া?",
+      "audio": "lines/037_golu.wav",
+      "start": 92.36,
+      "duration": 2.4,
+      "words": [
+        {
+          "text": "স্যার,",
+          "start": 0.1199909,
+          "end": 0.6
+        },
+        {
+          "text": "জয়ের",
+          "start": 0.9967908,
+          "end": 1.48
+        },
+        {
+          "text": "পরে",
+          "start": 1.48,
+          "end": 1.72
+        },
+        {
+          "text": "সিঙ্গাড়া?",
+          "start": 1.7200001,
+          "end": 2.28
+        }
+      ]
+    },
+    {
+      "speaker": "কোচ",
+      "id": "coach",
+      "voice": "OLD_MAN",
+      "onscreen": true,
+      "emotions": [
+        "dry"
+      ],
+      "text": "দশ চক্কর।",
+      "audio": "lines/038_coach.wav",
+      "start": 95.01,
+      "duration": 1.2,
+      "words": [
+        {
+          "text": "দশ",
+          "start": 0.11853919,
+          "end": 0.68
+        },
+        {
+          "text": "চক্কর।",
+          "start": 0.6800035,
+          "end": 1.08
+        }
+      ]
+    },
+    {
+      "speaker": "ন্যারেটর",
+      "id": "narrator",
+      "voice": "NARRATOR",
+      "onscreen": false,
+      "emotions": [
+        "warmly"
+      ],
+      "text": "যে বন্ধু হাল ছেড়ে দিচ্ছে, তাকে ভিডিওটা পাঠাও।",
+      "audio": "lines/039_narrator.wav",
+      "start": 96.46,
+      "duration": 3.44,
+      "words": [
+        {
+          "text": "যে",
+          "start": 0.11999876,
+          "end": 0.36
+        },
+        {
+          "text": "বন্ধু",
+          "start": 0.36,
+          "end": 0.76
+        },
+        {
+          "text": "হাল",
+          "start": 0.76000005,
+          "end": 1
+        },
+        {
+          "text": "ছেড়ে",
+          "start": 1.0000002,
+          "end": 1.32
+        },
+        {
+          "text": "দিচ্ছে,",
+          "start": 1.32,
+          "end": 1.8
+        },
+        {
+          "text": "তাকে",
+          "start": 2.162744,
+          "end": 2.44
+        },
+        {
+          "text": "ভিডিওটা",
+          "start": 2.44,
+          "end": 2.84
+        },
+        {
+          "text": "পাঠাও।",
+          "start": 2.8400002,
+          "end": 3.32
+        }
+      ]
+    }
+  ],
+  "number": 10,
+  "total": 100.15
+}

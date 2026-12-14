@@ -1,0 +1,19 @@
+{
+  "metadata": {
+    "soundFile": "D:\\golpo-jonaki\\public\\assets\\reel_02\\lines\\015_guard.wav",
+    "duration": 0.96
+  },
+  "mouthCues": [
+    { "start": 0.00, "end": 0.14, "value": "X" },
+    { "start": 0.14, "end": 0.28, "value": "F" },
+    { "start": 0.28, "end": 0.35, "value": "C" },
+    { "start": 0.35, "end": 0.42, "value": "B" },
+    { "start": 0.42, "end": 0.49, "value": "E" },
+    { "start": 0.49, "end": 0.56, "value": "F" },
+    { "start": 0.56, "end": 0.63, "value": "B" },
+    { "start": 0.63, "end": 0.77, "value": "G" },
+    { "start": 0.77, "end": 0.84, "value": "C" },
+    { "start": 0.84, "end": 0.91, "value": "B" },
+    { "start": 0.91, "end": 0.96, "value": "X" }
+  ]
+}

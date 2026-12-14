@@ -1,0 +1,37 @@
+{
+  "metadata": {
+    "soundFile": "D:\\golpo-jonaki\\public\\assets\\reel_04\\lines\\037_sohel.wav",
+    "duration": 3.68
+  },
+  "mouthCues": [
+    { "start": 0.00, "end": 0.12, "value": "X" },
+    { "start": 0.12, "end": 0.25, "value": "C" },
+    { "start": 0.25, "end": 0.32, "value": "E" },
+    { "start": 0.32, "end": 0.39, "value": "C" },
+    { "start": 0.39, "end": 0.46, "value": "B" },
+    { "start": 0.46, "end": 0.53, "value": "E" },
+    { "start": 0.53, "end": 0.60, "value": "C" },
+    { "start": 0.60, "end": 0.68, "value": "A" },
+    { "start": 0.68, "end": 0.87, "value": "E" },
+    { "start": 0.87, "end": 1.08, "value": "C" },
+    { "start": 1.08, "end": 1.15, "value": "G" },
+    { "start": 1.15, "end": 1.36, "value": "B" },
+    { "start": 1.36, "end": 1.50, "value": "F" },
+    { "start": 1.50, "end": 1.66, "value": "A" },
+    { "start": 1.66, "end": 1.85, "value": "H" },
+    { "start": 1.85, "end": 1.99, "value": "B" },
+    { "start": 1.99, "end": 2.39, "value": "X" },
+    { "start": 2.39, "end": 2.48, "value": "B" },
+    { "start": 2.48, "end": 2.56, "value": "A" },
+    { "start": 2.56, "end": 2.61, "value": "C" },
+    { "start": 2.61, "end": 2.65, "value": "B" },
+    { "start": 2.65, "end": 2.86, "value": "C" },
+    { "start": 2.86, "end": 3.00, "value": "F" },
+    { "start": 3.00, "end": 3.14, "value": "B" },
+    { "start": 3.14, "end": 3.21, "value": "E" },
+    { "start": 3.21, "end": 3.35, "value": "C" },
+    { "start": 3.35, "end": 3.56, "value": "B" },
+    { "start": 3.56, "end": 3.63, "value": "E" },
+    { "start": 3.63, "end": 3.68, "value": "X" }
+  ]
+}

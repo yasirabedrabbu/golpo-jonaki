@@ -1,0 +1,1412 @@
+{
+  "title": "মাঝি কালু চাচা",
+  "lines": [
+    {
+      "speaker": "রনি",
+      "id": "roni",
+      "voice": "MAN",
+      "onscreen": true,
+      "emotions": [
+        "loud"
+      ],
+      "text": "হ্যালো গাইজ! আজ দেখাব বাংলার সবচেয়ে ধীর নৌকা!",
+      "audio": "lines/001_roni.wav",
+      "start": 0.0,
+      "duration": 3.92,
+      "words": [
+        {
+          "text": "হ্যালো",
+          "start": 0.11940815,
+          "end": 0.36
+        },
+        {
+          "text": "গাইজ!",
+          "start": 0.3600001,
+          "end": 1
+        },
+        {
+          "text": "আজ",
+          "start": 1,
+          "end": 1.24
+        },
+        {
+          "text": "দেখাব",
+          "start": 1.24,
+          "end": 1.64
+        },
+        {
+          "text": "বাংলার",
+          "start": 1.6400013,
+          "end": 2.2
+        },
+        {
+          "text": "সবচেয়ে",
+          "start": 2.2003512,
+          "end": 2.92
+        },
+        {
+          "text": "ধীর",
+          "start": 2.9200006,
+          "end": 3.24
+        },
+        {
+          "text": "নৌকা!",
+          "start": 3.24,
+          "end": 3.8
+        }
+      ]
+    },
+    {
+      "speaker": "কালু চাচা",
+      "id": "kalu_old",
+      "voice": "OLD_MAN",
+      "onscreen": true,
+      "emotions": [
+        "dry"
+      ],
+      "text": "নামায়ে দিমু, সবচেয়ে দ্রুত সাঁতার দেখাবা।",
+      "audio": "lines/002_kalu_old.wav",
+      "start": 4.17,
+      "duration": 3.28,
+      "words": [
+        {
+          "text": "নামায়ে",
+          "start": 0.11999447,
+          "end": 0.6
+        },
+        {
+          "text": "দিমু,",
+          "start": 0.6,
+          "end": 1
+        },
+        {
+          "text": "সবচেয়ে",
+          "start": 1.2305975,
+          "end": 1.8
+        },
+        {
+          "text": "দ্রুত",
+          "start": 1.8000017,
+          "end": 2.28
+        },
+        {
+          "text": "সাঁতার",
+          "start": 2.28,
+          "end": 2.68
+        },
+        {
+          "text": "দেখাবা।",
+          "start": 2.68,
+          "end": 3.16
+        }
+      ]
+    },
+    {
+      "speaker": "রনি",
+      "id": "roni",
+      "voice": "MAN",
+      "onscreen": true,
+      "emotions": [
+        "nervous"
+      ],
+      "text": "চাচা, আমি তো প্রশংসা করতেছিলাম।",
+      "audio": "lines/003_roni.wav",
+      "start": 7.7,
+      "duration": 2.56,
+      "words": [
+        {
+          "text": "চাচা,",
+          "start": 0.11999262,
+          "end": 0.68
+        },
+        {
+          "text": "আমি",
+          "start": 0.87674963,
+          "end": 1.16
+        },
+        {
+          "text": "তো",
+          "start": 1.24,
+          "end": 1.24
+        },
+        {
+          "text": "প্রশংসা",
+          "start": 1.2400002,
+          "end": 1.8
+        },
+        {
+          "text": "করতেছিলাম।",
+          "start": 1.8000001,
+          "end": 2.44
+        }
+      ]
+    },
+    {
+      "speaker": "সালমা",
+      "id": "salma",
+      "voice": "WOMAN",
+      "onscreen": true,
+      "emotions": [
+        "polite"
+      ],
+      "text": "চাচা, ভাড়া কত?",
+      "audio": "lines/004_salma.wav",
+      "start": 10.51,
+      "duration": 1.68,
+      "words": [
+        {
+          "text": "চাচা,",
+          "start": 0.119964585,
+          "end": 0.6
+        },
+        {
+          "text": "ভাড়া",
+          "start": 0.8198364,
+          "end": 1.24
+        },
+        {
+          "text": "কত?",
+          "start": 1.24,
+          "end": 1.56
+        }
+      ]
+    },
+    {
+      "speaker": "কালু চাচা",
+      "id": "kalu_old",
+      "voice": "OLD_MAN",
+      "onscreen": true,
+      "emotions": [
+        "calm"
+      ],
+      "text": "ডিসেম্বরে ভাড়া নাই।",
+      "audio": "lines/005_kalu_old.wav",
+      "start": 12.44,
+      "duration": 1.28,
+      "words": [
+        {
+          "text": "ডিসেম্বরে",
+          "start": 0.11944549,
+          "end": 0.68
+        },
+        {
+          "text": "ভাড়া",
+          "start": 0.68,
+          "end": 0.92
+        },
+        {
+          "text": "নাই।",
+          "start": 0.92,
+          "end": 1.16
+        }
+      ]
+    },
+    {
+      "speaker": "রনি",
+      "id": "roni",
+      "voice": "MAN",
+      "onscreen": true,
+      "emotions": [
+        "excited"
+      ],
+      "text": "ফ্রি! তাহলে আমি সারাদিন ঘুরব।",
+      "audio": "lines/006_roni.wav",
+      "start": 13.97,
+      "duration": 2.64,
+      "words": [
+        {
+          "text": "ফ্রি!",
+          "start": 0.11957814,
+          "end": 0.76
+        },
+        {
+          "text": "তাহলে",
+          "start": 0.7633748,
+          "end": 1.08
+        },
+        {
+          "text": "আমি",
+          "start": 1.08,
+          "end": 1.4
+        },
+        {
+          "text": "সারাদিন",
+          "start": 1.4000009,
+          "end": 1.96
+        },
+        {
+          "text": "ঘুরব।",
+          "start": 1.9600002,
+          "end": 2.52
+        }
+      ]
+    },
+    {
+      "speaker": "কালু চাচা",
+      "id": "kalu_old",
+      "voice": "OLD_MAN",
+      "onscreen": true,
+      "emotions": [
+        "annoyed"
+      ],
+      "text": "তোমার ভাড়া ডাবল।",
+      "audio": "lines/007_kalu_old.wav",
+      "start": 16.86,
+      "duration": 1.52,
+      "words": [
+        {
+          "text": "তোমার",
+          "start": 0.11850269,
+          "end": 0.44
+        },
+        {
+          "text": "ভাড়া",
+          "start": 0.4400004,
+          "end": 0.92
+        },
+        {
+          "text": "ডাবল।",
+          "start": 0.92,
+          "end": 1.4
+        }
+      ]
+    },
+    {
+      "speaker": "রনি",
+      "id": "roni",
+      "voice": "MAN",
+      "onscreen": true,
+      "emotions": [
+        "whining"
+      ],
+      "text": "বৈষম্য!",
+      "audio": "lines/008_roni.wav",
+      "start": 18.63,
+      "duration": 1.36,
+      "words": [
+        {
+          "text": "বৈষম্য!",
+          "start": 0.119462326,
+          "end": 1.24
+        }
+      ]
+    },
+    {
+      "speaker": "সালমা",
+      "id": "salma",
+      "voice": "WOMAN",
+      "onscreen": true,
+      "emotions": [
+        "curious"
+      ],
+      "text": "ডিসেম্বরে ভাড়া নেন না কেন?",
+      "audio": "lines/009_salma.wav",
+      "start": 20.24,
+      "duration": 2.08,
+      "words": [
+        {
+          "text": "ডিসেম্বরে",
+          "start": 0.11998733,
+          "end": 0.84
+        },
+        {
+          "text": "ভাড়া",
+          "start": 0.8400001,
+          "end": 1.16
+        },
+        {
+          "text": "নেন",
+          "start": 1.16,
+          "end": 1.48
+        },
+        {
+          "text": "না",
+          "start": 1.48,
+          "end": 1.56
+        },
+        {
+          "text": "কেন?",
+          "start": 1.5600001,
+          "end": 1.96
+        }
+      ]
+    },
+    {
+      "speaker": "কালু চাচা",
+      "id": "kalu_old",
+      "voice": "OLD_MAN",
+      "onscreen": true,
+      "emotions": [
+        "quietly"
+      ],
+      "text": "একটা ঋণ আছে।",
+      "audio": "lines/010_kalu_old.wav",
+      "start": 22.57,
+      "duration": 1.04,
+      "words": [
+        {
+          "text": "একটা",
+          "start": 0.11976502,
+          "end": 0.36
+        },
+        {
+          "text": "ঋণ",
+          "start": 0.36000016,
+          "end": 0.68
+        },
+        {
+          "text": "আছে।",
+          "start": 0.68,
+          "end": 1
+        }
+      ]
+    },
+    {
+      "speaker": "ন্যারেটর",
+      "id": "narrator",
+      "voice": "NARRATOR",
+      "onscreen": false,
+      "emotions": [
+        "calm"
+      ],
+      "text": "১৯৭১। এই নদী ছিল হাজারো মানুষের বাঁচার পথ।",
+      "audio": "lines/011_narrator.wav",
+      "start": 23.86,
+      "duration": 5.2,
+      "words": [
+        {
+          "text": "১৯৭১।",
+          "start": 0.11999487,
+          "end": 1.72
+        },
+        {
+          "text": "এই",
+          "start": 2.1642058,
+          "end": 2.36
+        },
+        {
+          "text": "নদী",
+          "start": 2.36,
+          "end": 2.68
+        },
+        {
+          "text": "ছিল",
+          "start": 2.68,
+          "end": 3.16
+        },
+        {
+          "text": "হাজারো",
+          "start": 3.2475073,
+          "end": 3.8
+        },
+        {
+          "text": "মানুষের",
+          "start": 3.8,
+          "end": 4.28
+        },
+        {
+          "text": "বাঁচার",
+          "start": 4.2800007,
+          "end": 4.76
+        },
+        {
+          "text": "পথ।",
+          "start": 4.76,
+          "end": 5.08
+        }
+      ]
+    },
+    {
+      "speaker": "তরুণ কালু",
+      "id": "kalu_young",
+      "voice": "MAN",
+      "onscreen": true,
+      "emotions": [
+        "urgent"
+      ],
+      "text": "আর জায়গা নাই! নৌকা ডুববে!",
+      "audio": "lines/012_kalu_young.wav",
+      "start": 29.31,
+      "duration": 2.08,
+      "words": [
+        {
+          "text": "আর",
+          "start": 0.11997381,
+          "end": 0.28
+        },
+        {
+          "text": "জায়গা",
+          "start": 0.28000006,
+          "end": 0.68
+        },
+        {
+          "text": "নাই!",
+          "start": 0.68,
+          "end": 1
+        },
+        {
+          "text": "নৌকা",
+          "start": 1.071577,
+          "end": 1.48
+        },
+        {
+          "text": "ডুববে!",
+          "start": 1.48,
+          "end": 1.96
+        }
+      ]
+    },
+    {
+      "speaker": "ন্যারেটর",
+      "id": "narrator",
+      "voice": "NARRATOR",
+      "onscreen": false,
+      "emotions": [
+        "soft"
+      ],
+      "text": "এক মা তার কোলের মেয়েকে বাড়িয়ে ধরলেন।",
+      "audio": "lines/013_narrator.wav",
+      "start": 31.64,
+      "duration": 2.96,
+      "words": [
+        {
+          "text": "এক",
+          "start": 0.11999632,
+          "end": 0.36
+        },
+        {
+          "text": "মা",
+          "start": 0.36000004,
+          "end": 0.76
+        },
+        {
+          "text": "তার",
+          "start": 0.8931277,
+          "end": 1.16
+        },
+        {
+          "text": "কোলের",
+          "start": 1.1600001,
+          "end": 1.56
+        },
+        {
+          "text": "মেয়েকে",
+          "start": 1.5600001,
+          "end": 1.96
+        },
+        {
+          "text": "বাড়িয়ে",
+          "start": 1.96,
+          "end": 2.36
+        },
+        {
+          "text": "ধরলেন।",
+          "start": 2.3600001,
+          "end": 2.84
+        }
+      ]
+    },
+    {
+      "speaker": "মা",
+      "id": "mother_1971",
+      "voice": "WOMAN",
+      "onscreen": true,
+      "emotions": [
+        "pleading"
+      ],
+      "text": "আমি থাকি। ওরে নেন।",
+      "audio": "lines/014_mother_1971.wav",
+      "start": 34.85,
+      "duration": 1.84,
+      "words": [
+        {
+          "text": "আমি",
+          "start": 0.11998057,
+          "end": 0.28
+        },
+        {
+          "text": "থাকি।",
+          "start": 0.28000006,
+          "end": 0.76
+        },
+        {
+          "text": "ওরে",
+          "start": 1.1744382,
+          "end": 1.4
+        },
+        {
+          "text": "নেন।",
+          "start": 1.4,
+          "end": 1.72
+        }
+      ]
+    },
+    {
+      "speaker": "তরুণ কালু",
+      "id": "kalu_young",
+      "voice": "MAN",
+      "onscreen": true,
+      "emotions": [
+        "conflicted"
+      ],
+      "text": "আপনি?",
+      "audio": "lines/015_kalu_young.wav",
+      "start": 36.94,
+      "duration": 0.88,
+      "words": [
+        {
+          "text": "আপনি?",
+          "start": 0.119935945,
+          "end": 0.76
+        }
+      ]
+    },
+    {
+      "speaker": "মা",
+      "id": "mother_1971",
+      "voice": "WOMAN",
+      "onscreen": true,
+      "emotions": [
+        "firm"
+      ],
+      "text": "পরের বার আসবেন। আমি অপেক্ষা করব।",
+      "audio": "lines/016_mother_1971.wav",
+      "start": 38.07,
+      "duration": 2.72,
+      "words": [
+        {
+          "text": "পরের",
+          "start": 0.11997658,
+          "end": 0.52
+        },
+        {
+          "text": "বার",
+          "start": 0.52,
+          "end": 0.68
+        },
+        {
+          "text": "আসবেন।",
+          "start": 0.68,
+          "end": 1.08
+        },
+        {
+          "text": "আমি",
+          "start": 1.5222934,
+          "end": 1.8
+        },
+        {
+          "text": "অপেক্ষা",
+          "start": 1.8000001,
+          "end": 2.2
+        },
+        {
+          "text": "করব।",
+          "start": 2.2,
+          "end": 2.6
+        }
+      ]
+    },
+    {
+      "speaker": "তরুণ কালু",
+      "id": "kalu_young",
+      "voice": "MAN",
+      "onscreen": true,
+      "emotions": [
+        "sincere"
+      ],
+      "text": "আসব। কথা দিলাম।",
+      "audio": "lines/017_kalu_young.wav",
+      "start": 41.04,
+      "duration": 1.68,
+      "words": [
+        {
+          "text": "আসব।",
+          "start": 0.11998091,
+          "end": 0.6
+        },
+        {
+          "text": "কথা",
+          "start": 0.89430064,
+          "end": 1.16
+        },
+        {
+          "text": "দিলাম।",
+          "start": 1.16,
+          "end": 1.56
+        }
+      ]
+    },
+    {
+      "speaker": "রনি",
+      "id": "roni",
+      "voice": "MAN",
+      "onscreen": true,
+      "emotions": [
+        "quietly"
+      ],
+      "text": "তারপর আসছিলেন চাচা?",
+      "audio": "lines/018_roni.wav",
+      "start": 42.97,
+      "duration": 1.6,
+      "words": [
+        {
+          "text": "তারপর",
+          "start": 0.11996788,
+          "end": 0.52
+        },
+        {
+          "text": "আসছিলেন",
+          "start": 0.5200001,
+          "end": 1.16
+        },
+        {
+          "text": "চাচা?",
+          "start": 1.1600001,
+          "end": 1.48
+        }
+      ]
+    },
+    {
+      "speaker": "কালু চাচা",
+      "id": "kalu_old",
+      "voice": "OLD_MAN",
+      "onscreen": true,
+      "emotions": [
+        "voice breaking"
+      ],
+      "text": "আসছিলাম। ঘাটে কেউ ছিল না। খালি একটা রুপার নূপুর।",
+      "audio": "lines/019_kalu_old.wav",
+      "start": 44.82,
+      "duration": 4.0,
+      "words": [
+        {
+          "text": "আসছিলাম।",
+          "start": 0.119993284,
+          "end": 0.76
+        },
+        {
+          "text": "ঘাটে",
+          "start": 1.1433274,
+          "end": 1.64
+        },
+        {
+          "text": "কেউ",
+          "start": 1.64,
+          "end": 1.8
+        },
+        {
+          "text": "ছিল",
+          "start": 1.8000001,
+          "end": 2.12
+        },
+        {
+          "text": "না।",
+          "start": 2.12,
+          "end": 2.28
+        },
+        {
+          "text": "খালি",
+          "start": 2.5077825,
+          "end": 2.76
+        },
+        {
+          "text": "একটা",
+          "start": 2.7600002,
+          "end": 2.92
+        },
+        {
+          "text": "রুপার",
+          "start": 2.92,
+          "end": 3.4
+        },
+        {
+          "text": "নূপুর।",
+          "start": 3.4,
+          "end": 3.88
+        }
+      ]
+    },
+    {
+      "speaker": "রনি",
+      "id": "roni",
+      "voice": "MAN",
+      "onscreen": true,
+      "emotions": [
+        "ashamed"
+      ],
+      "text": "ক্যামেরা বন্ধ করলাম চাচা।",
+      "audio": "lines/020_roni.wav",
+      "start": 49.07,
+      "duration": 1.92,
+      "words": [
+        {
+          "text": "ক্যামেরা",
+          "start": 0.11993634,
+          "end": 0.6
+        },
+        {
+          "text": "বন্ধ",
+          "start": 0.6,
+          "end": 0.92
+        },
+        {
+          "text": "করলাম",
+          "start": 0.92,
+          "end": 1.4
+        },
+        {
+          "text": "চাচা।",
+          "start": 1.4000001,
+          "end": 1.8
+        }
+      ]
+    },
+    {
+      "speaker": "কালু চাচা",
+      "id": "kalu_old",
+      "voice": "OLD_MAN",
+      "onscreen": true,
+      "emotions": [
+        "slow"
+      ],
+      "text": "ভাড়া নেই না। যদি উনি আসেন, ভাড়া চাইতে পারুম না।",
+      "audio": "lines/021_kalu_old.wav",
+      "start": 51.24,
+      "duration": 3.84,
+      "words": [
+        {
+          "text": "ভাড়া",
+          "start": 0.11998637,
+          "end": 0.52
+        },
+        {
+          "text": "নেই",
+          "start": 0.52,
+          "end": 0.68
+        },
+        {
+          "text": "না।",
+          "start": 0.68,
+          "end": 1
+        },
+        {
+          "text": "যদি",
+          "start": 1.1929699,
+          "end": 1.56
+        },
+        {
+          "text": "উনি",
+          "start": 1.5600001,
+          "end": 1.8
+        },
+        {
+          "text": "আসেন,",
+          "start": 1.8000001,
+          "end": 2.36
+        },
+        {
+          "text": "ভাড়া",
+          "start": 2.5792778,
+          "end": 2.92
+        },
+        {
+          "text": "চাইতে",
+          "start": 2.92,
+          "end": 3.24
+        },
+        {
+          "text": "পারুম",
+          "start": 3.24,
+          "end": 3.48
+        },
+        {
+          "text": "না।",
+          "start": 3.48,
+          "end": 3.72
+        }
+      ]
+    },
+    {
+      "speaker": "সালমা",
+      "id": "salma",
+      "voice": "WOMAN",
+      "onscreen": true,
+      "emotions": [
+        "trembling"
+      ],
+      "text": "নূপুরটা আছে?",
+      "audio": "lines/022_salma.wav",
+      "start": 55.33,
+      "duration": 1.12,
+      "words": [
+        {
+          "text": "নূপুরটা",
+          "start": 0.11993736,
+          "end": 0.68
+        },
+        {
+          "text": "আছে?",
+          "start": 0.68,
+          "end": 1
+        }
+      ]
+    },
+    {
+      "speaker": "কালু চাচা",
+      "id": "kalu_old",
+      "voice": "OLD_MAN",
+      "onscreen": true,
+      "emotions": [
+        "surprised"
+      ],
+      "text": "গামছার গিটে। পঞ্চান্ন বছর।",
+      "audio": "lines/023_kalu_old.wav",
+      "start": 56.7,
+      "duration": 3.04,
+      "words": [
+        {
+          "text": "গামছার",
+          "start": 0.11998087,
+          "end": 0.68
+        },
+        {
+          "text": "গিটে।",
+          "start": 0.68,
+          "end": 1.16
+        },
+        {
+          "text": "পঞ্চান্ন",
+          "start": 1.9967748,
+          "end": 2.52
+        },
+        {
+          "text": "বছর।",
+          "start": 2.52,
+          "end": 2.92
+        }
+      ]
+    },
+    {
+      "speaker": "সালমা",
+      "id": "salma",
+      "voice": "WOMAN",
+      "onscreen": true,
+      "emotions": [
+        "crying"
+      ],
+      "text": "আমার কাছে এর জোড়াটা আছে।",
+      "audio": "lines/024_salma.wav",
+      "start": 59.99,
+      "duration": 2.0,
+      "words": [
+        {
+          "text": "আমার",
+          "start": 0.11999124,
+          "end": 0.44
+        },
+        {
+          "text": "কাছে",
+          "start": 0.44000006,
+          "end": 0.84
+        },
+        {
+          "text": "এর",
+          "start": 0.84000117,
+          "end": 1
+        },
+        {
+          "text": "জোড়াটা",
+          "start": 1.000001,
+          "end": 1.56
+        },
+        {
+          "text": "আছে।",
+          "start": 1.5600001,
+          "end": 1.88
+        }
+      ]
+    },
+    {
+      "speaker": "রনি",
+      "id": "roni",
+      "voice": "MAN",
+      "onscreen": true,
+      "emotions": [
+        "gasps"
+      ],
+      "text": "ওরে আল্লাহ!",
+      "audio": "lines/025_roni.wav",
+      "start": 62.24,
+      "duration": 1.28,
+      "words": [
+        {
+          "text": "ওরে",
+          "start": 0.119897135,
+          "end": 0.44
+        },
+        {
+          "text": "আল্লাহ!",
+          "start": 0.44000003,
+          "end": 1.16
+        }
+      ]
+    },
+    {
+      "speaker": "কালু চাচা",
+      "id": "kalu_old",
+      "voice": "OLD_MAN",
+      "onscreen": true,
+      "emotions": [
+        "whispering"
+      ],
+      "text": "তুমি সেই মাইয়া?",
+      "audio": "lines/026_kalu_old.wav",
+      "start": 63.77,
+      "duration": 1.28,
+      "words": [
+        {
+          "text": "তুমি",
+          "start": 0.11937788,
+          "end": 0.36
+        },
+        {
+          "text": "সেই",
+          "start": 0.36000007,
+          "end": 0.68
+        },
+        {
+          "text": "মাইয়া?",
+          "start": 0.68,
+          "end": 1.16
+        }
+      ]
+    },
+    {
+      "speaker": "সালমা",
+      "id": "salma",
+      "voice": "WOMAN",
+      "onscreen": true,
+      "emotions": [
+        "emotional"
+      ],
+      "text": "মামার কাছে শুনেছি, এক মাঝি আমাকে বাঁচিয়েছিল।",
+      "audio": "lines/027_salma.wav",
+      "start": 65.3,
+      "duration": 3.6,
+      "words": [
+        {
+          "text": "মামার",
+          "start": 0.119996876,
+          "end": 0.52
+        },
+        {
+          "text": "কাছে",
+          "start": 0.52000004,
+          "end": 0.76
+        },
+        {
+          "text": "শুনেছি,",
+          "start": 0.7600002,
+          "end": 1.4
+        },
+        {
+          "text": "এক",
+          "start": 1.7119875,
+          "end": 1.96
+        },
+        {
+          "text": "মাঝি",
+          "start": 1.9600013,
+          "end": 2.44
+        },
+        {
+          "text": "আমাকে",
+          "start": 2.44,
+          "end": 2.76
+        },
+        {
+          "text": "বাঁচিয়েছিল।",
+          "start": 2.76,
+          "end": 3.48
+        }
+      ]
+    },
+    {
+      "speaker": "কালু চাচা",
+      "id": "kalu_old",
+      "voice": "OLD_MAN",
+      "onscreen": true,
+      "emotions": [
+        "hopeful"
+      ],
+      "text": "তোমার মা?",
+      "audio": "lines/028_kalu_old.wav",
+      "start": 69.15,
+      "duration": 0.88,
+      "words": [
+        {
+          "text": "তোমার",
+          "start": 0.119692974,
+          "end": 0.44
+        },
+        {
+          "text": "মা?",
+          "start": 0.44,
+          "end": 0.76
+        }
+      ]
+    },
+    {
+      "speaker": "সালমা",
+      "id": "salma",
+      "voice": "WOMAN",
+      "onscreen": true,
+      "emotions": [
+        "long pause"
+      ],
+      "text": "ফিরেছিলেন, দুই মাস পরে। সারাজীবন আপনার কথা বলেছেন।",
+      "audio": "lines/029_salma.wav",
+      "start": 70.28,
+      "duration": 5.52,
+      "words": [
+        {
+          "text": "ফিরেছিলেন,",
+          "start": 0.11999813,
+          "end": 1.16
+        },
+        {
+          "text": "দুই",
+          "start": 1.4737623,
+          "end": 1.8
+        },
+        {
+          "text": "মাস",
+          "start": 1.8000001,
+          "end": 2.2
+        },
+        {
+          "text": "পরে।",
+          "start": 2.2,
+          "end": 2.52
+        },
+        {
+          "text": "সারাজীবন",
+          "start": 3.143543,
+          "end": 4.2
+        },
+        {
+          "text": "আপনার",
+          "start": 4.2000003,
+          "end": 4.52
+        },
+        {
+          "text": "কথা",
+          "start": 4.52,
+          "end": 4.84
+        },
+        {
+          "text": "বলেছেন।",
+          "start": 4.84,
+          "end": 5.4
+        }
+      ]
+    },
+    {
+      "speaker": "কালু চাচা",
+      "id": "kalu_old",
+      "voice": "OLD_MAN",
+      "onscreen": true,
+      "emotions": [
+        "sobbing"
+      ],
+      "text": "বাঁইচা ছিলেন! আমি ভাবছি আমি দেরি করছি।",
+      "audio": "lines/030_kalu_old.wav",
+      "start": 76.05,
+      "duration": 2.8,
+      "words": [
+        {
+          "text": "বাঁইচা",
+          "start": 0.11989334,
+          "end": 0.6
+        },
+        {
+          "text": "ছিলেন!",
+          "start": 0.6,
+          "end": 1.08
+        },
+        {
+          "text": "আমি",
+          "start": 1.2876751,
+          "end": 1.56
+        },
+        {
+          "text": "ভাবছি",
+          "start": 1.5600001,
+          "end": 1.88
+        },
+        {
+          "text": "আমি",
+          "start": 1.88,
+          "end": 2.04
+        },
+        {
+          "text": "দেরি",
+          "start": 2.04,
+          "end": 2.28
+        },
+        {
+          "text": "করছি।",
+          "start": 2.28,
+          "end": 2.68
+        }
+      ]
+    },
+    {
+      "speaker": "সালমা",
+      "id": "salma",
+      "voice": "WOMAN",
+      "onscreen": true,
+      "emotions": [
+        "warmly"
+      ],
+      "text": "আপনি দেরি করেননি। আপনি আমাকে পৌঁছে দিয়েছিলেন।",
+      "audio": "lines/031_salma.wav",
+      "start": 79.1,
+      "duration": 3.44,
+      "words": [
+        {
+          "text": "আপনি",
+          "start": 0.1199931,
+          "end": 0.44
+        },
+        {
+          "text": "দেরি",
+          "start": 0.44,
+          "end": 0.68
+        },
+        {
+          "text": "করেননি।",
+          "start": 0.68,
+          "end": 1.24
+        },
+        {
+          "text": "আপনি",
+          "start": 1.787722,
+          "end": 2.12
+        },
+        {
+          "text": "আমাকে",
+          "start": 2.12,
+          "end": 2.36
+        },
+        {
+          "text": "পৌঁছে",
+          "start": 2.3600001,
+          "end": 2.76
+        },
+        {
+          "text": "দিয়েছিলেন।",
+          "start": 2.76,
+          "end": 3.32
+        }
+      ]
+    },
+    {
+      "speaker": "রনি",
+      "id": "roni",
+      "voice": "MAN",
+      "onscreen": true,
+      "emotions": [
+        "sincere"
+      ],
+      "text": "চাচা, আজ বৈঠা আমি ধরি?",
+      "audio": "lines/032_roni.wav",
+      "start": 82.79,
+      "duration": 2.16,
+      "words": [
+        {
+          "text": "চাচা,",
+          "start": 0.11999212,
+          "end": 0.6
+        },
+        {
+          "text": "আজ",
+          "start": 0.8232092,
+          "end": 1.16
+        },
+        {
+          "text": "বৈঠা",
+          "start": 1.1600001,
+          "end": 1.48
+        },
+        {
+          "text": "আমি",
+          "start": 1.48,
+          "end": 1.64
+        },
+        {
+          "text": "ধরি?",
+          "start": 1.64,
+          "end": 2.04
+        }
+      ]
+    },
+    {
+      "speaker": "কালু চাচা",
+      "id": "kalu_old",
+      "voice": "OLD_MAN",
+      "onscreen": true,
+      "emotions": [
+        "smiling"
+      ],
+      "text": "ধরো। ফোনটা ভিজলে আমার দোষ নাই।",
+      "audio": "lines/033_kalu_old.wav",
+      "start": 85.2,
+      "duration": 3.12,
+      "words": [
+        {
+          "text": "ধরো।",
+          "start": 0.11997283,
+          "end": 0.6
+        },
+        {
+          "text": "ফোনটা",
+          "start": 1.4141942,
+          "end": 1.96
+        },
+        {
+          "text": "ভিজলে",
+          "start": 1.96,
+          "end": 2.2
+        },
+        {
+          "text": "আমার",
+          "start": 2.2,
+          "end": 2.44
+        },
+        {
+          "text": "দোষ",
+          "start": 2.44,
+          "end": 2.76
+        },
+        {
+          "text": "নাই।",
+          "start": 2.76,
+          "end": 3
+        }
+      ]
+    },
+    {
+      "speaker": "ন্যারেটর",
+      "id": "narrator",
+      "voice": "NARRATOR",
+      "onscreen": false,
+      "emotions": [
+        "inspiring"
+      ],
+      "text": "ছোট একটা ভালো কাজ কারও পুরো জীবন হতে পারে।",
+      "audio": "lines/034_narrator.wav",
+      "start": 88.57,
+      "duration": 3.28,
+      "words": [
+        {
+          "text": "ছোট",
+          "start": 0.119999096,
+          "end": 0.52
+        },
+        {
+          "text": "একটা",
+          "start": 0.52000034,
+          "end": 0.84
+        },
+        {
+          "text": "ভালো",
+          "start": 0.8400001,
+          "end": 1.16
+        },
+        {
+          "text": "কাজ",
+          "start": 1.1600001,
+          "end": 1.56
+        },
+        {
+          "text": "কারও",
+          "start": 1.7134279,
+          "end": 2.04
+        },
+        {
+          "text": "পুরো",
+          "start": 2.0400002,
+          "end": 2.28
+        },
+        {
+          "text": "জীবন",
+          "start": 2.28,
+          "end": 2.76
+        },
+        {
+          "text": "হতে",
+          "start": 2.76,
+          "end": 2.92
+        },
+        {
+          "text": "পারে।",
+          "start": 2.92,
+          "end": 3.16
+        }
+      ]
+    },
+    {
+      "speaker": "ন্যারেটর",
+      "id": "narrator",
+      "voice": "NARRATOR",
+      "onscreen": false,
+      "emotions": [
+        "warmly"
+      ],
+      "text": "তোমার পরিবারের একাত্তরের গল্প কী? কমেন্টে লেখো।",
+      "audio": "lines/035_narrator.wav",
+      "start": 92.1,
+      "duration": 3.6,
+      "words": [
+        {
+          "text": "তোমার",
+          "start": 0.11999588,
+          "end": 0.44
+        },
+        {
+          "text": "পরিবারের",
+          "start": 0.4400001,
+          "end": 1
+        },
+        {
+          "text": "একাত্তরের",
+          "start": 1.0000006,
+          "end": 1.56
+        },
+        {
+          "text": "গল্প",
+          "start": 1.5600001,
+          "end": 1.88
+        },
+        {
+          "text": "কী?",
+          "start": 1.8800002,
+          "end": 2.2
+        },
+        {
+          "text": "কমেন্টে",
+          "start": 2.6322563,
+          "end": 3.08
+        },
+        {
+          "text": "লেখো।",
+          "start": 3.08,
+          "end": 3.48
+        }
+      ]
+    }
+  ],
+  "number": 7,
+  "total": 95.95
+}

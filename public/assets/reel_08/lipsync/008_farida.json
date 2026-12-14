@@ -1,0 +1,38 @@
+{
+  "metadata": {
+    "soundFile": "D:\\golpo-jonaki\\public\\assets\\reel_08\\lines\\008_farida.wav",
+    "duration": 4.00
+  },
+  "mouthCues": [
+    { "start": 0.00, "end": 0.11, "value": "X" },
+    { "start": 0.11, "end": 0.18, "value": "C" },
+    { "start": 0.18, "end": 0.24, "value": "E" },
+    { "start": 0.24, "end": 0.32, "value": "A" },
+    { "start": 0.32, "end": 0.36, "value": "C" },
+    { "start": 0.36, "end": 0.82, "value": "B" },
+    { "start": 0.82, "end": 0.90, "value": "A" },
+    { "start": 0.90, "end": 0.97, "value": "C" },
+    { "start": 0.97, "end": 1.03, "value": "B" },
+    { "start": 1.03, "end": 1.10, "value": "E" },
+    { "start": 1.10, "end": 1.18, "value": "A" },
+    { "start": 1.18, "end": 1.54, "value": "B" },
+    { "start": 1.54, "end": 1.80, "value": "X" },
+    { "start": 1.80, "end": 1.87, "value": "B" },
+    { "start": 1.87, "end": 1.94, "value": "A" },
+    { "start": 1.94, "end": 2.02, "value": "B" },
+    { "start": 2.02, "end": 2.10, "value": "A" },
+    { "start": 2.10, "end": 2.30, "value": "F" },
+    { "start": 2.30, "end": 2.37, "value": "B" },
+    { "start": 2.37, "end": 2.45, "value": "A" },
+    { "start": 2.45, "end": 2.75, "value": "B" },
+    { "start": 2.75, "end": 2.96, "value": "C" },
+    { "start": 2.96, "end": 3.19, "value": "B" },
+    { "start": 3.19, "end": 3.33, "value": "F" },
+    { "start": 3.33, "end": 3.47, "value": "C" },
+    { "start": 3.47, "end": 3.54, "value": "B" },
+    { "start": 3.54, "end": 3.61, "value": "G" },
+    { "start": 3.61, "end": 3.82, "value": "C" },
+    { "start": 3.82, "end": 3.93, "value": "A" },
+    { "start": 3.93, "end": 4.00, "value": "X" }
+  ]
+}

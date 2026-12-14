@@ -1,0 +1,19 @@
+{
+  "metadata": {
+    "soundFile": "D:\\golpo-jonaki\\public\\assets\\reel_12\\lines\\034_dadu.wav",
+    "duration": 1.36
+  },
+  "mouthCues": [
+    { "start": 0.00, "end": 0.11, "value": "X" },
+    { "start": 0.11, "end": 0.17, "value": "B" },
+    { "start": 0.17, "end": 0.36, "value": "F" },
+    { "start": 0.36, "end": 0.43, "value": "B" },
+    { "start": 0.43, "end": 0.50, "value": "D" },
+    { "start": 0.50, "end": 0.62, "value": "A" },
+    { "start": 0.62, "end": 0.67, "value": "F" },
+    { "start": 0.67, "end": 0.86, "value": "B" },
+    { "start": 0.86, "end": 1.00, "value": "C" },
+    { "start": 1.00, "end": 1.35, "value": "B" },
+    { "start": 1.35, "end": 1.36, "value": "X" }
+  ]
+}

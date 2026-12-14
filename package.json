@@ -1,0 +1,27 @@
+{
+  "name": "golpo-jonaki",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "validate": "tsx scripts/validate.ts",
+    "studio": "npm run validate && remotion studio src/index.ts",
+    "typecheck": "tsc --noEmit",
+    "lipsync": "tsx scripts/lipsync.ts",
+    "sfx": "tsx scripts/sfx.ts",
+    "reel": "tsx scripts/render.ts"
+  },
+  "dependencies": {
+    "@remotion/cli": "4.0.549",
+    "@remotion/google-fonts": "4.0.549",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1",
+    "remotion": "4.0.549"
+  },
+  "devDependencies": {
+    "@types/node": "^26.6.12",
+    "@types/react": "^19.3.3",
+    "@types/react-dom": "^19.3.0",
+    "tsx": "^4.23.16",
+    "typescript": "^7.0.2"
+  }
+}

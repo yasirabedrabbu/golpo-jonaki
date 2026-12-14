@@ -1,0 +1,16 @@
+{
+  "metadata": {
+    "soundFile": "D:\\golpo-jonaki\\public\\assets\\reel_09\\lines\\021_gedu.wav",
+    "duration": 1.20
+  },
+  "mouthCues": [
+    { "start": 0.00, "end": 0.09, "value": "X" },
+    { "start": 0.09, "end": 0.13, "value": "B" },
+    { "start": 0.13, "end": 0.38, "value": "C" },
+    { "start": 0.38, "end": 0.59, "value": "B" },
+    { "start": 0.59, "end": 0.87, "value": "E" },
+    { "start": 0.87, "end": 0.94, "value": "B" },
+    { "start": 0.94, "end": 1.15, "value": "F" },
+    { "start": 1.15, "end": 1.20, "value": "X" }
+  ]
+}

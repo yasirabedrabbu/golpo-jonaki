@@ -1,0 +1,26 @@
+{
+  "metadata": {
+    "soundFile": "D:\\golpo-jonaki\\public\\assets\\reel_06\\lines\\001_potol.wav",
+    "duration": 2.00
+  },
+  "mouthCues": [
+    { "start": 0.00, "end": 0.12, "value": "X" },
+    { "start": 0.12, "end": 0.18, "value": "B" },
+    { "start": 0.18, "end": 0.24, "value": "G" },
+    { "start": 0.24, "end": 0.31, "value": "D" },
+    { "start": 0.31, "end": 0.38, "value": "H" },
+    { "start": 0.38, "end": 0.45, "value": "C" },
+    { "start": 0.45, "end": 0.66, "value": "E" },
+    { "start": 0.66, "end": 0.80, "value": "B" },
+    { "start": 0.80, "end": 0.87, "value": "D" },
+    { "start": 0.87, "end": 0.95, "value": "A" },
+    { "start": 0.95, "end": 1.03, "value": "F" },
+    { "start": 1.03, "end": 1.12, "value": "A" },
+    { "start": 1.12, "end": 1.23, "value": "D" },
+    { "start": 1.23, "end": 1.30, "value": "C" },
+    { "start": 1.30, "end": 1.44, "value": "B" },
+    { "start": 1.44, "end": 1.52, "value": "A" },
+    { "start": 1.52, "end": 1.90, "value": "F" },
+    { "start": 1.90, "end": 2.00, "value": "X" }
+  ]
+}

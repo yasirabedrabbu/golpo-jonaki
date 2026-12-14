@@ -1,0 +1,1656 @@
+{
+  "title": "বল্টুর ডিমের ঝুড়ি",
+  "lines": [
+    {
+      "speaker": "পাহারাদার",
+      "id": "guard",
+      "voice": "MAN",
+      "onscreen": true,
+      "emotions": [
+        "shouting"
+      ],
+      "text": "থামো! ঝুড়িতে কী?",
+      "audio": "lines/001_guard.wav",
+      "start": 0.0,
+      "duration": 1.52,
+      "words": [
+        {
+          "text": "থামো!",
+          "start": 0.11998889,
+          "end": 0.52
+        },
+        {
+          "text": "ঝুড়িতে",
+          "start": 0.59072465,
+          "end": 1.08
+        },
+        {
+          "text": "কী?",
+          "start": 1.08,
+          "end": 1.4
+        }
+      ]
+    },
+    {
+      "speaker": "বল্টু",
+      "id": "boltu",
+      "voice": "BOY",
+      "onscreen": true,
+      "emotions": [
+        "nervous",
+        "stammering"
+      ],
+      "text": "ডিম... আর ডিমের ভবিষ্যৎ, মুরগি।",
+      "audio": "lines/002_boltu.wav",
+      "start": 1.77,
+      "duration": 3.36,
+      "words": [
+        {
+          "text": "ডিম...",
+          "start": 0.11999184,
+          "end": 0.6
+        },
+        {
+          "text": "আর",
+          "start": 1.0457281,
+          "end": 1.24
+        },
+        {
+          "text": "ডিমের",
+          "start": 1.2400041,
+          "end": 1.64
+        },
+        {
+          "text": "ভবিষ্যৎ,",
+          "start": 1.6400001,
+          "end": 2.44
+        },
+        {
+          "text": "মুরগি।",
+          "start": 2.684169,
+          "end": 3.24
+        }
+      ]
+    },
+    {
+      "speaker": "ন্যারেটর",
+      "id": "narrator",
+      "voice": "NARRATOR",
+      "onscreen": false,
+      "emotions": [
+        "calm"
+      ],
+      "text": "বিশ মিনিট আগে।",
+      "audio": "lines/003_narrator.wav",
+      "start": 5.38,
+      "duration": 1.28,
+      "words": [
+        {
+          "text": "বিশ",
+          "start": 0.11998406,
+          "end": 0.52
+        },
+        {
+          "text": "মিনিট",
+          "start": 0.52000004,
+          "end": 0.84
+        },
+        {
+          "text": "আগে।",
+          "start": 0.84,
+          "end": 1.16
+        }
+      ]
+    },
+    {
+      "speaker": "রহিমা বু",
+      "id": "rahima",
+      "voice": "WOMAN",
+      "onscreen": true,
+      "emotions": [
+        "whispering",
+        "firm"
+      ],
+      "text": "বল্টু, নদীর ঘাটে ঝুড়িটা পৌঁছাবি।",
+      "audio": "lines/004_rahima.wav",
+      "start": 6.91,
+      "duration": 2.88,
+      "words": [
+        {
+          "text": "বল্টু,",
+          "start": 0.11998256,
+          "end": 0.6
+        },
+        {
+          "text": "নদীর",
+          "start": 0.91888577,
+          "end": 1.48
+        },
+        {
+          "text": "ঘাটে",
+          "start": 1.48,
+          "end": 1.72
+        },
+        {
+          "text": "ঝুড়িটা",
+          "start": 1.7200003,
+          "end": 2.2
+        },
+        {
+          "text": "পৌঁছাবি।",
+          "start": 2.2,
+          "end": 2.76
+        }
+      ]
+    },
+    {
+      "speaker": "বল্টু",
+      "id": "boltu",
+      "voice": "BOY",
+      "onscreen": true,
+      "emotions": [
+        "innocent"
+      ],
+      "text": "ঝুড়িতে খালি ডিম?",
+      "audio": "lines/005_boltu.wav",
+      "start": 10.04,
+      "duration": 1.36,
+      "words": [
+        {
+          "text": "ঝুড়িতে",
+          "start": 0.11999842,
+          "end": 0.6
+        },
+        {
+          "text": "খালি",
+          "start": 0.60000044,
+          "end": 0.92
+        },
+        {
+          "text": "ডিম?",
+          "start": 0.92,
+          "end": 1.24
+        }
+      ]
+    },
+    {
+      "speaker": "রহিমা বু",
+      "id": "rahima",
+      "voice": "WOMAN",
+      "onscreen": true,
+      "emotions": [
+        "serious"
+      ],
+      "text": "যত কম জানবি, তত ভালো।",
+      "audio": "lines/006_rahima.wav",
+      "start": 11.65,
+      "duration": 2.32,
+      "words": [
+        {
+          "text": "যত",
+          "start": 0.11999944,
+          "end": 0.52
+        },
+        {
+          "text": "কম",
+          "start": 0.52000004,
+          "end": 0.84
+        },
+        {
+          "text": "জানবি,",
+          "start": 0.84000003,
+          "end": 1.32
+        },
+        {
+          "text": "তত",
+          "start": 1.5577916,
+          "end": 1.88
+        },
+        {
+          "text": "ভালো।",
+          "start": 1.88,
+          "end": 2.2
+        }
+      ]
+    },
+    {
+      "speaker": "বল্টু",
+      "id": "boltu",
+      "voice": "BOY",
+      "onscreen": true,
+      "emotions": [
+        "cheeky"
+      ],
+      "text": "পরীক্ষার আগেও তাই ভাবি বু।",
+      "audio": "lines/007_boltu.wav",
+      "start": 14.22,
+      "duration": 1.92,
+      "words": [
+        {
+          "text": "পরীক্ষার",
+          "start": 0.11995972,
+          "end": 0.6
+        },
+        {
+          "text": "আগেও",
+          "start": 0.6000006,
+          "end": 1
+        },
+        {
+          "text": "তাই",
+          "start": 1,
+          "end": 1.16
+        },
+        {
+          "text": "ভাবি",
+          "start": 1.1600007,
+          "end": 1.48
+        },
+        {
+          "text": "বু।",
+          "start": 1.48,
+          "end": 1.8
+        }
+      ]
+    },
+    {
+      "speaker": "রহিমা বু",
+      "id": "rahima",
+      "voice": "WOMAN",
+      "onscreen": true,
+      "emotions": [
+        "annoyed"
+      ],
+      "text": "রাস্তায় একটাও ডিম খাবি না।",
+      "audio": "lines/008_rahima.wav",
+      "start": 16.39,
+      "duration": 2.32,
+      "words": [
+        {
+          "text": "রাস্তায়",
+          "start": 0.11999877,
+          "end": 0.84
+        },
+        {
+          "text": "একটাও",
+          "start": 0.8402938,
+          "end": 1.48
+        },
+        {
+          "text": "ডিম",
+          "start": 1.48,
+          "end": 1.72
+        },
+        {
+          "text": "খাবি",
+          "start": 1.7212006,
+          "end": 2.04
+        },
+        {
+          "text": "না।",
+          "start": 2.04,
+          "end": 2.2
+        }
+      ]
+    },
+    {
+      "speaker": "বল্টু",
+      "id": "boltu",
+      "voice": "BOY",
+      "onscreen": true,
+      "emotions": [
+        "innocent"
+      ],
+      "text": "সিদ্ধ হলেও না?",
+      "audio": "lines/009_boltu.wav",
+      "start": 18.96,
+      "duration": 1.28,
+      "words": [
+        {
+          "text": "সিদ্ধ",
+          "start": 0.11999946,
+          "end": 0.6
+        },
+        {
+          "text": "হলেও",
+          "start": 0.6,
+          "end": 1
+        },
+        {
+          "text": "না?",
+          "start": 1,
+          "end": 1.16
+        }
+      ]
+    },
+    {
+      "speaker": "রহিমা বু",
+      "id": "rahima",
+      "voice": "WOMAN",
+      "onscreen": true,
+      "emotions": [
+        "annoyed"
+      ],
+      "text": "বল্টু!",
+      "audio": "lines/010_rahima.wav",
+      "start": 20.49,
+      "duration": 0.96,
+      "words": [
+        {
+          "text": "বল্টু!",
+          "start": 0.11540474,
+          "end": 0.84
+        }
+      ]
+    },
+    {
+      "speaker": "বল্টু",
+      "id": "boltu",
+      "voice": "BOY",
+      "onscreen": true,
+      "emotions": [
+        "sad"
+      ],
+      "text": "বু, আমি পারব? আমি তো কুকুর দেখলেও দৌড়াই।",
+      "audio": "lines/011_boltu.wav",
+      "start": 21.7,
+      "duration": 3.6,
+      "words": [
+        {
+          "text": "বু,",
+          "start": 0.11999657,
+          "end": 0.6
+        },
+        {
+          "text": "আমি",
+          "start": 0.69019526,
+          "end": 0.92
+        },
+        {
+          "text": "পারব?",
+          "start": 0.9200001,
+          "end": 1.48
+        },
+        {
+          "text": "আমি",
+          "start": 1.9385319,
+          "end": 2.12
+        },
+        {
+          "text": "তো",
+          "start": 2.12,
+          "end": 2.28
+        },
+        {
+          "text": "কুকুর",
+          "start": 2.2800002,
+          "end": 2.68
+        },
+        {
+          "text": "দেখলেও",
+          "start": 2.68,
+          "end": 3
+        },
+        {
+          "text": "দৌড়াই।",
+          "start": 3,
+          "end": 3.48
+        }
+      ]
+    },
+    {
+      "speaker": "রহিমা বু",
+      "id": "rahima",
+      "voice": "WOMAN",
+      "onscreen": true,
+      "emotions": [
+        "gently"
+      ],
+      "text": "ভয় পাওয়া দোষ না। ভয় নিয়েও হাঁটা যায়।",
+      "audio": "lines/012_rahima.wav",
+      "start": 25.55,
+      "duration": 3.04,
+      "words": [
+        {
+          "text": "ভয়",
+          "start": 0.11999554,
+          "end": 0.44
+        },
+        {
+          "text": "পাওয়া",
+          "start": 0.44000027,
+          "end": 0.68
+        },
+        {
+          "text": "দোষ",
+          "start": 0.6800001,
+          "end": 1.08
+        },
+        {
+          "text": "না।",
+          "start": 1.08,
+          "end": 1.32
+        },
+        {
+          "text": "ভয়",
+          "start": 1.7127193,
+          "end": 2.04
+        },
+        {
+          "text": "নিয়েও",
+          "start": 2.04,
+          "end": 2.44
+        },
+        {
+          "text": "হাঁটা",
+          "start": 2.44,
+          "end": 2.68
+        },
+        {
+          "text": "যায়।",
+          "start": 2.68,
+          "end": 2.92
+        }
+      ]
+    },
+    {
+      "speaker": "বল্টু",
+      "id": "boltu",
+      "voice": "BOY",
+      "onscreen": true,
+      "emotions": [
+        "muttering"
+      ],
+      "text": "হাঁট বল্টু হাঁট। ডিম ভাঙলে বু, ধরা পড়লে আল্লাহ।",
+      "audio": "lines/013_boltu.wav",
+      "start": 28.84,
+      "duration": 4.24,
+      "words": [
+        {
+          "text": "হাঁট",
+          "start": 0.11998854,
+          "end": 0.44
+        },
+        {
+          "text": "বল্টু",
+          "start": 0.44000003,
+          "end": 0.84
+        },
+        {
+          "text": "হাঁট।",
+          "start": 0.84000003,
+          "end": 1.16
+        },
+        {
+          "text": "ডিম",
+          "start": 1.5489852,
+          "end": 1.88
+        },
+        {
+          "text": "ভাঙলে",
+          "start": 1.8800007,
+          "end": 2.28
+        },
+        {
+          "text": "বু,",
+          "start": 2.28,
+          "end": 2.6
+        },
+        {
+          "text": "ধরা",
+          "start": 2.9148288,
+          "end": 3.24
+        },
+        {
+          "text": "পড়লে",
+          "start": 3.24,
+          "end": 3.64
+        },
+        {
+          "text": "আল্লাহ।",
+          "start": 3.64,
+          "end": 4.12
+        }
+      ]
+    },
+    {
+      "speaker": "বল্টু",
+      "id": "boltu",
+      "voice": "BOY",
+      "onscreen": true,
+      "emotions": [
+        "startled"
+      ],
+      "text": "ওরে বাবা! সামনে চৌকি!",
+      "audio": "lines/014_boltu.wav",
+      "start": 33.33,
+      "duration": 2.08,
+      "words": [
+        {
+          "text": "ওরে",
+          "start": 0.11997046,
+          "end": 0.28
+        },
+        {
+          "text": "বাবা!",
+          "start": 0.28,
+          "end": 0.68
+        },
+        {
+          "text": "সামনে",
+          "start": 0.97119206,
+          "end": 1.4
+        },
+        {
+          "text": "চৌকি!",
+          "start": 1.4000003,
+          "end": 1.96
+        }
+      ]
+    },
+    {
+      "speaker": "পাহারাদার",
+      "id": "guard",
+      "voice": "MAN",
+      "onscreen": true,
+      "emotions": [
+        "rough"
+      ],
+      "text": "কই যাস?",
+      "audio": "lines/015_guard.wav",
+      "start": 35.66,
+      "duration": 0.96,
+      "words": [
+        {
+          "text": "কই",
+          "start": 0.1197475,
+          "end": 0.36
+        },
+        {
+          "text": "যাস?",
+          "start": 0.3600001,
+          "end": 0.92
+        }
+      ]
+    },
+    {
+      "speaker": "বল্টু",
+      "id": "boltu",
+      "voice": "BOY",
+      "onscreen": true,
+      "emotions": [
+        "quickly"
+      ],
+      "text": "মামাবাড়ি।",
+      "audio": "lines/016_boltu.wav",
+      "start": 36.87,
+      "duration": 0.88,
+      "words": [
+        {
+          "text": "মামাবাড়ি।",
+          "start": 0.11988944,
+          "end": 0.76
+        }
+      ]
+    },
+    {
+      "speaker": "পাহারাদার",
+      "id": "guard",
+      "voice": "MAN",
+      "onscreen": true,
+      "emotions": [
+        "suspicious"
+      ],
+      "text": "মামার নাম?",
+      "audio": "lines/017_guard.wav",
+      "start": 38.0,
+      "duration": 0.8,
+      "words": [
+        {
+          "text": "মামার",
+          "start": 0.119937524,
+          "end": 0.52
+        },
+        {
+          "text": "নাম?",
+          "start": 0.52,
+          "end": 0.68
+        }
+      ]
+    },
+    {
+      "speaker": "বল্টু",
+      "id": "boltu",
+      "voice": "BOY",
+      "onscreen": true,
+      "emotions": [
+        "panicking"
+      ],
+      "text": "মামা... বড় মামা!",
+      "audio": "lines/018_boltu.wav",
+      "start": 39.05,
+      "duration": 1.84,
+      "words": [
+        {
+          "text": "মামা...",
+          "start": 0.11993174,
+          "end": 0.6
+        },
+        {
+          "text": "বড়",
+          "start": 0.9646942,
+          "end": 1.32
+        },
+        {
+          "text": "মামা!",
+          "start": 1.32,
+          "end": 1.72
+        }
+      ]
+    },
+    {
+      "speaker": "পাহারাদার",
+      "id": "guard",
+      "voice": "MAN",
+      "onscreen": true,
+      "emotions": [
+        "demanding"
+      ],
+      "text": "একটা ডিম দাও।",
+      "audio": "lines/019_guard.wav",
+      "start": 41.14,
+      "duration": 1.36,
+      "words": [
+        {
+          "text": "একটা",
+          "start": 0.11990577,
+          "end": 0.6
+        },
+        {
+          "text": "ডিম",
+          "start": 0.6000284,
+          "end": 1
+        },
+        {
+          "text": "দাও।",
+          "start": 1,
+          "end": 1.24
+        }
+      ]
+    },
+    {
+      "speaker": "বল্টু",
+      "id": "boltu",
+      "voice": "BOY",
+      "onscreen": true,
+      "emotions": [
+        "sly"
+      ],
+      "text": "নেন, তবে এটা কাল থেকে একটু গন্ধ করছে।",
+      "audio": "lines/020_boltu.wav",
+      "start": 42.75,
+      "duration": 3.12,
+      "words": [
+        {
+          "text": "নেন,",
+          "start": 0.119983554,
+          "end": 0.52
+        },
+        {
+          "text": "তবে",
+          "start": 0.8201615,
+          "end": 1.16
+        },
+        {
+          "text": "এটা",
+          "start": 1.1600001,
+          "end": 1.32
+        },
+        {
+          "text": "কাল",
+          "start": 1.3200012,
+          "end": 1.64
+        },
+        {
+          "text": "থেকে",
+          "start": 1.6400007,
+          "end": 1.88
+        },
+        {
+          "text": "একটু",
+          "start": 1.96,
+          "end": 2.12
+        },
+        {
+          "text": "গন্ধ",
+          "start": 2.1200001,
+          "end": 2.52
+        },
+        {
+          "text": "করছে।",
+          "start": 2.52,
+          "end": 3
+        }
+      ]
+    },
+    {
+      "speaker": "পাহারাদার",
+      "id": "guard",
+      "voice": "MAN",
+      "onscreen": true,
+      "emotions": [
+        "disgusted"
+      ],
+      "text": "ছি! সরা সরা!",
+      "audio": "lines/021_guard.wav",
+      "start": 46.12,
+      "duration": 1.68,
+      "words": [
+        {
+          "text": "ছি!",
+          "start": 0.119974874,
+          "end": 0.6
+        },
+        {
+          "text": "সরা",
+          "start": 0.62995297,
+          "end": 1.16
+        },
+        {
+          "text": "সরা!",
+          "start": 1.1600003,
+          "end": 1.56
+        }
+      ]
+    },
+    {
+      "speaker": "বল্টু",
+      "id": "boltu",
+      "voice": "BOY",
+      "onscreen": true,
+      "emotions": [
+        "relieved",
+        "whispering"
+      ],
+      "text": "ডিমটা তাজাই ছিল।",
+      "audio": "lines/022_boltu.wav",
+      "start": 48.05,
+      "duration": 1.52,
+      "words": [
+        {
+          "text": "ডিমটা",
+          "start": 0.12000483,
+          "end": 0.6
+        },
+        {
+          "text": "তাজাই",
+          "start": 0.6000005,
+          "end": 1
+        },
+        {
+          "text": "ছিল।",
+          "start": 1.0000001,
+          "end": 1.4
+        }
+      ]
+    },
+    {
+      "speaker": "পাহারাদার",
+      "id": "guard",
+      "voice": "MAN",
+      "onscreen": true,
+      "emotions": [
+        "suspicious"
+      ],
+      "text": "দাঁড়া। তোর বাবা কোথায়?",
+      "audio": "lines/023_guard.wav",
+      "start": 49.82,
+      "duration": 1.84,
+      "words": [
+        {
+          "text": "দাঁড়া।",
+          "start": 0.11999375,
+          "end": 0.6
+        },
+        {
+          "text": "তোর",
+          "start": 0.8091929,
+          "end": 1.08
+        },
+        {
+          "text": "বাবা",
+          "start": 1.08,
+          "end": 1.32
+        },
+        {
+          "text": "কোথায়?",
+          "start": 1.32,
+          "end": 1.72
+        }
+      ]
+    },
+    {
+      "speaker": "বল্টু",
+      "id": "boltu",
+      "voice": "BOY",
+      "onscreen": true,
+      "emotions": [
+        "quietly",
+        "hesitant"
+      ],
+      "text": "যুদ্ধে... মানে, বাজারে।",
+      "audio": "lines/024_boltu.wav",
+      "start": 51.91,
+      "duration": 2.72,
+      "words": [
+        {
+          "text": "যুদ্ধে...",
+          "start": 0.120002225,
+          "end": 0.84
+        },
+        {
+          "text": "মানে,",
+          "start": 1.148605,
+          "end": 1.72
+        },
+        {
+          "text": "বাজারে।",
+          "start": 1.967891,
+          "end": 2.6
+        }
+      ]
+    },
+    {
+      "speaker": "পাহারাদার",
+      "id": "guard",
+      "voice": "MAN",
+      "onscreen": true,
+      "emotions": [
+        "low"
+      ],
+      "text": "বাজারে গেলে কবে ফিরবে?",
+      "audio": "lines/025_guard.wav",
+      "start": 54.88,
+      "duration": 1.6,
+      "words": [
+        {
+          "text": "বাজারে",
+          "start": 0.11995112,
+          "end": 0.52
+        },
+        {
+          "text": "গেলে",
+          "start": 0.52,
+          "end": 0.76
+        },
+        {
+          "text": "কবে",
+          "start": 0.76,
+          "end": 1.08
+        },
+        {
+          "text": "ফিরবে?",
+          "start": 1.0800004,
+          "end": 1.48
+        }
+      ]
+    },
+    {
+      "speaker": "বল্টু",
+      "id": "boltu",
+      "voice": "BOY",
+      "onscreen": true,
+      "emotions": [
+        "voice breaking"
+      ],
+      "text": "আট মাস হলো... দাম করতেছে।",
+      "audio": "lines/026_boltu.wav",
+      "start": 56.73,
+      "duration": 2.48,
+      "words": [
+        {
+          "text": "আট",
+          "start": 0.11998454,
+          "end": 0.44
+        },
+        {
+          "text": "মাস",
+          "start": 0.44000003,
+          "end": 0.68
+        },
+        {
+          "text": "হলো...",
+          "start": 0.68,
+          "end": 1.08
+        },
+        {
+          "text": "দাম",
+          "start": 1.5341122,
+          "end": 1.88
+        },
+        {
+          "text": "করতেছে।",
+          "start": 1.8800008,
+          "end": 2.36
+        }
+      ]
+    },
+    {
+      "speaker": "পাহারাদার",
+      "id": "guard",
+      "voice": "MAN",
+      "onscreen": true,
+      "emotions": [
+        "tired"
+      ],
+      "text": "যা। সন্ধ্যার আগে ফিরবি।",
+      "audio": "lines/027_guard.wav",
+      "start": 59.46,
+      "duration": 2.16,
+      "words": [
+        {
+          "text": "যা।",
+          "start": 0.11999453,
+          "end": 0.52
+        },
+        {
+          "text": "সন্ধ্যার",
+          "start": 0.7755526,
+          "end": 1.4
+        },
+        {
+          "text": "আগে",
+          "start": 1.4,
+          "end": 1.56
+        },
+        {
+          "text": "ফিরবি।",
+          "start": 1.5600002,
+          "end": 2.04
+        }
+      ]
+    },
+    {
+      "speaker": "বল্টু",
+      "id": "boltu",
+      "voice": "BOY",
+      "onscreen": true,
+      "emotions": [
+        "emotional",
+        "whispering"
+      ],
+      "text": "আব্বা, এই বোতামটা হাতে থাকলে আমার ভয় কমে।",
+      "audio": "lines/028_boltu.wav",
+      "start": 61.87,
+      "duration": 3.28,
+      "words": [
+        {
+          "text": "আব্বা,",
+          "start": 0.119993456,
+          "end": 0.52
+        },
+        {
+          "text": "এই",
+          "start": 0.86595404,
+          "end": 1.08
+        },
+        {
+          "text": "বোতামটা",
+          "start": 1.0800003,
+          "end": 1.64
+        },
+        {
+          "text": "হাতে",
+          "start": 1.6400001,
+          "end": 1.8
+        },
+        {
+          "text": "থাকলে",
+          "start": 1.8008695,
+          "end": 2.36
+        },
+        {
+          "text": "আমার",
+          "start": 2.36,
+          "end": 2.6
+        },
+        {
+          "text": "ভয়",
+          "start": 2.6,
+          "end": 2.84
+        },
+        {
+          "text": "কমে।",
+          "start": 2.8400004,
+          "end": 3.16
+        }
+      ]
+    },
+    {
+      "speaker": "মাঝি",
+      "id": "majhi",
+      "voice": "OLD_MAN",
+      "onscreen": true,
+      "emotions": [
+        "low"
+      ],
+      "text": "ফুলের গন্ধ কেমন?",
+      "audio": "lines/029_majhi.wav",
+      "start": 65.4,
+      "duration": 1.2,
+      "words": [
+        {
+          "text": "ফুলের",
+          "start": 0.11799132,
+          "end": 0.44
+        },
+        {
+          "text": "গন্ধ",
+          "start": 0.44,
+          "end": 0.68
+        },
+        {
+          "text": "কেমন?",
+          "start": 0.68,
+          "end": 1.16
+        }
+      ]
+    },
+    {
+      "speaker": "বল্টু",
+      "id": "boltu",
+      "voice": "BOY",
+      "onscreen": true,
+      "emotions": [
+        "confused"
+      ],
+      "text": "ফুল নাই চাচা, ডিম আছে।",
+      "audio": "lines/030_boltu.wav",
+      "start": 66.85,
+      "duration": 2.16,
+      "words": [
+        {
+          "text": "ফুল",
+          "start": 0.11919445,
+          "end": 0.44
+        },
+        {
+          "text": "নাই",
+          "start": 0.44,
+          "end": 0.6
+        },
+        {
+          "text": "চাচা,",
+          "start": 0.60000014,
+          "end": 1.08
+        },
+        {
+          "text": "ডিম",
+          "start": 1.3162383,
+          "end": 1.72
+        },
+        {
+          "text": "আছে।",
+          "start": 1.72,
+          "end": 2.04
+        }
+      ]
+    },
+    {
+      "speaker": "মাঝি",
+      "id": "majhi",
+      "voice": "OLD_MAN",
+      "onscreen": true,
+      "emotions": [
+        "chuckles"
+      ],
+      "text": "ওটাই সংকেত ছিল বাপ। বলতে হবে, শাপলার মতো।",
+      "audio": "lines/031_majhi.wav",
+      "start": 69.26,
+      "duration": 4.48,
+      "words": [
+        {
+          "text": "ওটাই",
+          "start": 0.92,
+          "end": 1.16
+        },
+        {
+          "text": "সংকেত",
+          "start": 1.1600001,
+          "end": 1.56
+        },
+        {
+          "text": "ছিল",
+          "start": 1.5600001,
+          "end": 1.88
+        },
+        {
+          "text": "বাপ।",
+          "start": 1.88,
+          "end": 2.28
+        },
+        {
+          "text": "বলতে",
+          "start": 2.3716311,
+          "end": 2.68
+        },
+        {
+          "text": "হবে,",
+          "start": 2.68,
+          "end": 3.32
+        },
+        {
+          "text": "শাপলার",
+          "start": 3.5412598,
+          "end": 4.12
+        },
+        {
+          "text": "মতো।",
+          "start": 4.12,
+          "end": 4.36
+        }
+      ]
+    },
+    {
+      "speaker": "বল্টু",
+      "id": "boltu",
+      "voice": "BOY",
+      "onscreen": true,
+      "emotions": [
+        "embarrassed"
+      ],
+      "text": "বু সংকেত কইছিল, আমি সিদ্ধ ডিম ভাবতেছিলাম।",
+      "audio": "lines/032_boltu.wav",
+      "start": 73.99,
+      "duration": 3.68,
+      "words": [
+        {
+          "text": "বু",
+          "start": 0.11999875,
+          "end": 0.28
+        },
+        {
+          "text": "সংকেত",
+          "start": 0.28000006,
+          "end": 0.76
+        },
+        {
+          "text": "কইছিল,",
+          "start": 0.76,
+          "end": 1.32
+        },
+        {
+          "text": "আমি",
+          "start": 1.6764333,
+          "end": 1.96
+        },
+        {
+          "text": "সিদ্ধ",
+          "start": 1.9600058,
+          "end": 2.44
+        },
+        {
+          "text": "ডিম",
+          "start": 2.4400003,
+          "end": 2.84
+        },
+        {
+          "text": "ভাবতেছিলাম।",
+          "start": 2.8400009,
+          "end": 3.56
+        }
+      ]
+    },
+    {
+      "speaker": "মাঝি",
+      "id": "majhi",
+      "voice": "OLD_MAN",
+      "onscreen": true,
+      "emotions": [
+        "serious"
+      ],
+      "text": "ডিম সরা। নিচে দেখ।",
+      "audio": "lines/033_majhi.wav",
+      "start": 77.92,
+      "duration": 1.84,
+      "words": [
+        {
+          "text": "ডিম",
+          "start": 0.119917795,
+          "end": 0.44
+        },
+        {
+          "text": "সরা।",
+          "start": 0.44000003,
+          "end": 0.76
+        },
+        {
+          "text": "নিচে",
+          "start": 1.0069911,
+          "end": 1.24
+        },
+        {
+          "text": "দেখ।",
+          "start": 1.2400218,
+          "end": 1.72
+        }
+      ]
+    },
+    {
+      "speaker": "বল্টু",
+      "id": "boltu",
+      "voice": "BOY",
+      "onscreen": true,
+      "emotions": [
+        "gasps"
+      ],
+      "text": "ওষুধ! ব্যান্ডেজ!",
+      "audio": "lines/034_boltu.wav",
+      "start": 80.01,
+      "duration": 1.76,
+      "words": [
+        {
+          "text": "ওষুধ!",
+          "start": 0.115320474,
+          "end": 0.6
+        },
+        {
+          "text": "ব্যান্ডেজ!",
+          "start": 0.8087742,
+          "end": 1.64
+        }
+      ]
+    },
+    {
+      "speaker": "মাঝি",
+      "id": "majhi",
+      "voice": "OLD_MAN",
+      "onscreen": true,
+      "emotions": [
+        "low",
+        "serious"
+      ],
+      "text": "এই ওষুধ আজ রাতে না এলে তিনজন ছেলে বাঁচত না।",
+      "audio": "lines/035_majhi.wav",
+      "start": 82.02,
+      "duration": 3.2,
+      "words": [
+        {
+          "text": "এই",
+          "start": 0.11997293,
+          "end": 0.36
+        },
+        {
+          "text": "ওষুধ",
+          "start": 0.3600001,
+          "end": 0.92
+        },
+        {
+          "text": "আজ",
+          "start": 0.92,
+          "end": 1.08
+        },
+        {
+          "text": "রাতে",
+          "start": 1.08,
+          "end": 1.4
+        },
+        {
+          "text": "না",
+          "start": 1.4,
+          "end": 1.56
+        },
+        {
+          "text": "এলে",
+          "start": 1.5600001,
+          "end": 1.88
+        },
+        {
+          "text": "তিনজন",
+          "start": 1.880178,
+          "end": 2.28
+        },
+        {
+          "text": "ছেলে",
+          "start": 2.2800002,
+          "end": 2.6
+        },
+        {
+          "text": "বাঁচত",
+          "start": 2.6000001,
+          "end": 3
+        },
+        {
+          "text": "না।",
+          "start": 3,
+          "end": 3.16
+        }
+      ]
+    },
+    {
+      "speaker": "বল্টু",
+      "id": "boltu",
+      "voice": "BOY",
+      "onscreen": true,
+      "emotions": [
+        "hopeful"
+      ],
+      "text": "তাদের মধ্যে আমার আব্বা আছে?",
+      "audio": "lines/036_boltu.wav",
+      "start": 85.47,
+      "duration": 2.24,
+      "words": [
+        {
+          "text": "তাদের",
+          "start": 0.11998209,
+          "end": 0.44
+        },
+        {
+          "text": "মধ্যে",
+          "start": 0.44000003,
+          "end": 1
+        },
+        {
+          "text": "আমার",
+          "start": 1.0000223,
+          "end": 1.48
+        },
+        {
+          "text": "আব্বা",
+          "start": 1.4800001,
+          "end": 1.8
+        },
+        {
+          "text": "আছে?",
+          "start": 1.8000001,
+          "end": 2.12
+        }
+      ]
+    },
+    {
+      "speaker": "মাঝি",
+      "id": "majhi",
+      "voice": "OLD_MAN",
+      "onscreen": true,
+      "emotions": [
+        "gently"
+      ],
+      "text": "আছে কারও না কারও আব্বা।",
+      "audio": "lines/037_majhi.wav",
+      "start": 87.96,
+      "duration": 1.76,
+      "words": [
+        {
+          "text": "আছে",
+          "start": 0.11986149,
+          "end": 0.44
+        },
+        {
+          "text": "কারও",
+          "start": 0.4400001,
+          "end": 0.68
+        },
+        {
+          "text": "না",
+          "start": 0.68,
+          "end": 0.84
+        },
+        {
+          "text": "কারও",
+          "start": 0.84,
+          "end": 1.16
+        },
+        {
+          "text": "আব্বা।",
+          "start": 1.16,
+          "end": 1.64
+        }
+      ]
+    },
+    {
+      "speaker": "বল্টু",
+      "id": "boltu",
+      "voice": "BOY",
+      "onscreen": true,
+      "emotions": [
+        "long pause",
+        "determined"
+      ],
+      "text": "তাহলে কাল দুই ঝুড়ি আনব।",
+      "audio": "lines/038_boltu.wav",
+      "start": 89.97,
+      "duration": 2.4,
+      "words": [
+        {
+          "text": "তাহলে",
+          "start": 0.11998763,
+          "end": 0.52
+        },
+        {
+          "text": "কাল",
+          "start": 0.5200025,
+          "end": 1.08
+        },
+        {
+          "text": "দুই",
+          "start": 1.0801493,
+          "end": 1.4
+        },
+        {
+          "text": "ঝুড়ি",
+          "start": 1.4000001,
+          "end": 1.8
+        },
+        {
+          "text": "আনব।",
+          "start": 1.8000001,
+          "end": 2.28
+        }
+      ]
+    },
+    {
+      "speaker": "ন্যারেটর",
+      "id": "narrator",
+      "voice": "NARRATOR",
+      "onscreen": false,
+      "emotions": [
+        "inspiring"
+      ],
+      "text": "যুদ্ধ শুধু বন্দুকে জেতা হয়নি। সাধারণ মানুষের সাহসেও জেতা হয়েছে।",
+      "audio": "lines/039_narrator.wav",
+      "start": 92.62,
+      "duration": 4.8,
+      "words": [
+        {
+          "text": "যুদ্ধ",
+          "start": 0.12000062,
+          "end": 0.6
+        },
+        {
+          "text": "শুধু",
+          "start": 0.6,
+          "end": 0.84
+        },
+        {
+          "text": "বন্দুকে",
+          "start": 0.8400001,
+          "end": 1.4
+        },
+        {
+          "text": "জেতা",
+          "start": 1.4000001,
+          "end": 1.64
+        },
+        {
+          "text": "হয়নি।",
+          "start": 1.64,
+          "end": 2.04
+        },
+        {
+          "text": "সাধারণ",
+          "start": 2.3721547,
+          "end": 2.92
+        },
+        {
+          "text": "মানুষের",
+          "start": 2.92,
+          "end": 3.4
+        },
+        {
+          "text": "সাহসেও",
+          "start": 3.4000008,
+          "end": 3.96
+        },
+        {
+          "text": "জেতা",
+          "start": 3.96,
+          "end": 4.2
+        },
+        {
+          "text": "হয়েছে।",
+          "start": 4.2,
+          "end": 4.68
+        }
+      ]
+    },
+    {
+      "speaker": "বল্টু",
+      "id": "boltu",
+      "voice": "BOY",
+      "onscreen": true,
+      "emotions": [
+        "playful"
+      ],
+      "text": "বু, এবার একটা ডিম খাই?",
+      "audio": "lines/040_boltu.wav",
+      "start": 97.67,
+      "duration": 2.16,
+      "words": [
+        {
+          "text": "বু,",
+          "start": 0.11998702,
+          "end": 0.52
+        },
+        {
+          "text": "এবার",
+          "start": 0.89229786,
+          "end": 1.24
+        },
+        {
+          "text": "একটা",
+          "start": 1.2400004,
+          "end": 1.4
+        },
+        {
+          "text": "ডিম",
+          "start": 1.4000001,
+          "end": 1.72
+        },
+        {
+          "text": "খাই?",
+          "start": 1.72,
+          "end": 2.04
+        }
+      ]
+    },
+    {
+      "speaker": "রহিমা বু",
+      "id": "rahima",
+      "voice": "WOMAN",
+      "onscreen": true,
+      "emotions": [
+        "affectionate",
+        "laughs"
+      ],
+      "text": "দুইটা খা।",
+      "audio": "lines/041_rahima.wav",
+      "start": 100.08,
+      "duration": 1.52,
+      "words": [
+        {
+          "text": "দুইটা",
+          "start": 0.84000045,
+          "end": 1.16
+        },
+        {
+          "text": "খা।",
+          "start": 1.1600002,
+          "end": 1.4
+        }
+      ]
+    },
+    {
+      "speaker": "বল্টু",
+      "id": "boltu",
+      "voice": "BOY",
+      "onscreen": true,
+      "emotions": [
+        "proud",
+        "energetic"
+      ],
+      "text": "ছোট বলে কাজ ছোট না! আজ কাকে সাহায্য করবে? কমেন্টে লেখো।",
+      "audio": "lines/042_boltu.wav",
+      "start": 101.85,
+      "duration": 4.08,
+      "words": [
+        {
+          "text": "ছোট",
+          "start": 0.11998193,
+          "end": 0.44
+        },
+        {
+          "text": "বলে",
+          "start": 0.44,
+          "end": 0.68
+        },
+        {
+          "text": "কাজ",
+          "start": 0.68000007,
+          "end": 0.84
+        },
+        {
+          "text": "ছোট",
+          "start": 0.84129614,
+          "end": 1.24
+        },
+        {
+          "text": "না!",
+          "start": 1.24,
+          "end": 1.4
+        },
+        {
+          "text": "আজ",
+          "start": 1.7629149,
+          "end": 2.12
+        },
+        {
+          "text": "কাকে",
+          "start": 2.1200001,
+          "end": 2.36
+        },
+        {
+          "text": "সাহায্য",
+          "start": 2.3600001,
+          "end": 2.76
+        },
+        {
+          "text": "করবে?",
+          "start": 2.76,
+          "end": 3.08
+        },
+        {
+          "text": "কমেন্টে",
+          "start": 3.30208,
+          "end": 3.72
+        },
+        {
+          "text": "লেখো।",
+          "start": 3.72,
+          "end": 3.96
+        }
+      ]
+    }
+  ],
+  "number": 2,
+  "total": 106.18
+}

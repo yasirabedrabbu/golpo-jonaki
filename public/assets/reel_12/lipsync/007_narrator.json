@@ -1,0 +1,39 @@
+{
+  "metadata": {
+    "soundFile": "D:\\golpo-jonaki\\public\\assets\\reel_12\\lines\\007_narrator.wav",
+    "duration": 4.56
+  },
+  "mouthCues": [
+    { "start": 0.00, "end": 0.10, "value": "X" },
+    { "start": 0.10, "end": 0.38, "value": "F" },
+    { "start": 0.38, "end": 0.45, "value": "E" },
+    { "start": 0.45, "end": 0.73, "value": "B" },
+    { "start": 0.73, "end": 0.80, "value": "C" },
+    { "start": 0.80, "end": 1.07, "value": "F" },
+    { "start": 1.07, "end": 1.15, "value": "E" },
+    { "start": 1.15, "end": 1.29, "value": "H" },
+    { "start": 1.29, "end": 1.36, "value": "B" },
+    { "start": 1.36, "end": 1.43, "value": "C" },
+    { "start": 1.43, "end": 1.53, "value": "A" },
+    { "start": 1.53, "end": 1.59, "value": "B" },
+    { "start": 1.59, "end": 1.65, "value": "C" },
+    { "start": 1.65, "end": 1.73, "value": "A" },
+    { "start": 1.73, "end": 1.92, "value": "C" },
+    { "start": 1.92, "end": 2.34, "value": "B" },
+    { "start": 2.34, "end": 2.75, "value": "X" },
+    { "start": 2.75, "end": 2.83, "value": "A" },
+    { "start": 2.83, "end": 3.11, "value": "B" },
+    { "start": 3.11, "end": 3.18, "value": "E" },
+    { "start": 3.18, "end": 3.25, "value": "C" },
+    { "start": 3.25, "end": 3.33, "value": "A" },
+    { "start": 3.33, "end": 3.63, "value": "E" },
+    { "start": 3.63, "end": 3.70, "value": "B" },
+    { "start": 3.70, "end": 3.91, "value": "C" },
+    { "start": 3.91, "end": 3.98, "value": "B" },
+    { "start": 3.98, "end": 4.05, "value": "F" },
+    { "start": 4.05, "end": 4.12, "value": "C" },
+    { "start": 4.12, "end": 4.33, "value": "F" },
+    { "start": 4.33, "end": 4.47, "value": "B" },
+    { "start": 4.47, "end": 4.56, "value": "X" }
+  ]
+}

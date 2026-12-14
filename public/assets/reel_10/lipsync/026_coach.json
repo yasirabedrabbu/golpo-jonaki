@@ -1,0 +1,25 @@
+{
+  "metadata": {
+    "soundFile": "D:\\golpo-jonaki\\public\\assets\\reel_10\\lines\\026_coach.wav",
+    "duration": 2.56
+  },
+  "mouthCues": [
+    { "start": 0.00, "end": 0.13, "value": "X" },
+    { "start": 0.13, "end": 0.53, "value": "B" },
+    { "start": 0.53, "end": 0.60, "value": "C" },
+    { "start": 0.60, "end": 0.68, "value": "A" },
+    { "start": 0.68, "end": 0.75, "value": "C" },
+    { "start": 0.75, "end": 1.23, "value": "B" },
+    { "start": 1.23, "end": 1.46, "value": "X" },
+    { "start": 1.46, "end": 1.52, "value": "B" },
+    { "start": 1.52, "end": 1.64, "value": "C" },
+    { "start": 1.64, "end": 1.71, "value": "H" },
+    { "start": 1.71, "end": 1.85, "value": "C" },
+    { "start": 1.85, "end": 1.92, "value": "A" },
+    { "start": 1.92, "end": 1.99, "value": "C" },
+    { "start": 1.99, "end": 2.06, "value": "A" },
+    { "start": 2.06, "end": 2.20, "value": "C" },
+    { "start": 2.20, "end": 2.48, "value": "B" },
+    { "start": 2.48, "end": 2.56, "value": "X" }
+  ]
+}

@@ -1,0 +1,14 @@
+{
+  "metadata": {
+    "soundFile": "D:\\golpo-jonaki\\public\\assets\\reel_11\\lines\\025_haru.wav",
+    "duration": 0.80
+  },
+  "mouthCues": [
+    { "start": 0.00, "end": 0.10, "value": "X" },
+    { "start": 0.10, "end": 0.16, "value": "B" },
+    { "start": 0.16, "end": 0.35, "value": "G" },
+    { "start": 0.35, "end": 0.56, "value": "F" },
+    { "start": 0.56, "end": 0.70, "value": "B" },
+    { "start": 0.70, "end": 0.80, "value": "X" }
+  ]
+}

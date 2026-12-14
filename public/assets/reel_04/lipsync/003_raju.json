@@ -1,0 +1,19 @@
+{
+  "metadata": {
+    "soundFile": "D:\\golpo-jonaki\\public\\assets\\reel_04\\lines\\003_raju.wav",
+    "duration": 1.20
+  },
+  "mouthCues": [
+    { "start": 0.00, "end": 0.12, "value": "X" },
+    { "start": 0.12, "end": 0.26, "value": "F" },
+    { "start": 0.26, "end": 0.33, "value": "B" },
+    { "start": 0.33, "end": 0.41, "value": "A" },
+    { "start": 0.41, "end": 0.50, "value": "F" },
+    { "start": 0.50, "end": 0.71, "value": "B" },
+    { "start": 0.71, "end": 0.85, "value": "C" },
+    { "start": 0.85, "end": 0.92, "value": "H" },
+    { "start": 0.92, "end": 0.99, "value": "C" },
+    { "start": 0.99, "end": 1.13, "value": "B" },
+    { "start": 1.13, "end": 1.20, "value": "X" }
+  ]
+}

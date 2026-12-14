@@ -1,0 +1,29 @@
+{
+  "metadata": {
+    "soundFile": "D:\\golpo-jonaki\\public\\assets\\reel_06\\lines\\006_jamil.wav",
+    "duration": 2.72
+  },
+  "mouthCues": [
+    { "start": 0.00, "end": 0.05, "value": "X" },
+    { "start": 0.05, "end": 0.13, "value": "B" },
+    { "start": 0.13, "end": 0.21, "value": "A" },
+    { "start": 0.21, "end": 0.31, "value": "C" },
+    { "start": 0.31, "end": 0.67, "value": "B" },
+    { "start": 0.67, "end": 0.69, "value": "D" },
+    { "start": 0.69, "end": 0.77, "value": "A" },
+    { "start": 0.77, "end": 0.84, "value": "B" },
+    { "start": 0.84, "end": 0.91, "value": "A" },
+    { "start": 0.91, "end": 1.19, "value": "D" },
+    { "start": 1.19, "end": 1.33, "value": "B" },
+    { "start": 1.33, "end": 1.54, "value": "C" },
+    { "start": 1.54, "end": 1.84, "value": "B" },
+    { "start": 1.84, "end": 1.92, "value": "A" },
+    { "start": 1.92, "end": 2.07, "value": "D" },
+    { "start": 2.07, "end": 2.21, "value": "B" },
+    { "start": 2.21, "end": 2.31, "value": "D" },
+    { "start": 2.31, "end": 2.35, "value": "C" },
+    { "start": 2.35, "end": 2.43, "value": "A" },
+    { "start": 2.43, "end": 2.61, "value": "B" },
+    { "start": 2.61, "end": 2.72, "value": "X" }
+  ]
+}

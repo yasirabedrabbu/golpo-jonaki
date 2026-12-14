@@ -1,0 +1,54 @@
+name: Make Reels
+
+on:
+  workflow_dispatch:
+    inputs:
+      reels:
+        description: "Kon reel (comma diye)"
+        default: "1,2,3,4,5,6,7,8,9,10,11,12"
+
+jobs:
+  plan:
+    runs-on: ubuntu-latest
+    outputs:
+      reels: ${{ steps.set.outputs.reels }}
+    steps:
+      - id: set
+        env:
+          REELS: ${{ inputs.reels }}
+        run: echo "reels=[$REELS]" >> "$GITHUB_OUTPUT"
+
+  video:
+    needs: plan
+    runs-on: ubuntu-latest
+    timeout-minutes: 90
+    strategy:
+      fail-fast: false
+      matrix:
+        reel: ${{ fromJSON(needs.plan.outputs.reels) }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Install tools
+        run: |
+          sudo apt-get update
+          sudo apt-get install -y ffmpeg libfribidi0 fonts-noto-core
+          pip install pillow numpy
+          curl -sSfL -o /tmp/rhubarb.zip https://github.com/DanielSWolf/rhubarb-lip-sync/releases/download/v1.14.0/Rhubarb-Lip-Sync-1.14.0-Linux.zip
+          unzip -q /tmp/rhubarb.zip -d /tmp
+      - name: Render
+        env:
+          RHUBARB: /tmp/Rhubarb-Lip-Sync-1.14.0-Linux/rhubarb
+          REEL: ${{ matrix.reel }}
+        run: python make_video.py "$REEL"
+      - name: Zip name
+        id: name
+        env:
+          REEL: ${{ matrix.reel }}
+        run: printf 'name=reel_%02d\n' "$REEL" >> "$GITHUB_OUTPUT"
+      - uses: actions/upload-artifact@v4
+        with:
+          name: ${{ steps.name.outputs.name }}
+          path: dist/${{ steps.name.outputs.name }}/

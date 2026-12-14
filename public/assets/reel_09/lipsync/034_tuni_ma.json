@@ -1,0 +1,23 @@
+{
+  "metadata": {
+    "soundFile": "D:\\golpo-jonaki\\public\\assets\\reel_09\\lines\\034_tuni_ma.wav",
+    "duration": 2.00
+  },
+  "mouthCues": [
+    { "start": 0.00, "end": 0.05, "value": "X" },
+    { "start": 0.05, "end": 0.12, "value": "B" },
+    { "start": 0.12, "end": 0.32, "value": "C" },
+    { "start": 0.32, "end": 0.46, "value": "B" },
+    { "start": 0.46, "end": 0.53, "value": "C" },
+    { "start": 0.53, "end": 0.60, "value": "F" },
+    { "start": 0.60, "end": 1.02, "value": "B" },
+    { "start": 1.02, "end": 1.13, "value": "A" },
+    { "start": 1.13, "end": 1.21, "value": "F" },
+    { "start": 1.21, "end": 1.29, "value": "A" },
+    { "start": 1.29, "end": 1.46, "value": "D" },
+    { "start": 1.46, "end": 1.54, "value": "C" },
+    { "start": 1.54, "end": 1.80, "value": "A" },
+    { "start": 1.80, "end": 1.89, "value": "B" },
+    { "start": 1.89, "end": 2.00, "value": "X" }
+  ]
+}

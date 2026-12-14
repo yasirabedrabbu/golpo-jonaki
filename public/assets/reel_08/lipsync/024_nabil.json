@@ -1,0 +1,21 @@
+{
+  "metadata": {
+    "soundFile": "D:\\golpo-jonaki\\public\\assets\\reel_08\\lines\\024_nabil.wav",
+    "duration": 1.76
+  },
+  "mouthCues": [
+    { "start": 0.00, "end": 0.07, "value": "X" },
+    { "start": 0.07, "end": 0.11, "value": "B" },
+    { "start": 0.11, "end": 0.15, "value": "D" },
+    { "start": 0.15, "end": 0.27, "value": "A" },
+    { "start": 0.27, "end": 0.37, "value": "F" },
+    { "start": 0.37, "end": 0.51, "value": "C" },
+    { "start": 0.51, "end": 0.84, "value": "B" },
+    { "start": 0.84, "end": 0.89, "value": "E" },
+    { "start": 0.89, "end": 1.03, "value": "B" },
+    { "start": 1.03, "end": 1.17, "value": "C" },
+    { "start": 1.17, "end": 1.59, "value": "B" },
+    { "start": 1.59, "end": 1.68, "value": "A" },
+    { "start": 1.68, "end": 1.76, "value": "X" }
+  ]
+}

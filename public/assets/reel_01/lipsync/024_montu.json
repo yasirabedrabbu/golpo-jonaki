@@ -1,0 +1,18 @@
+{
+  "metadata": {
+    "soundFile": "D:\\golpo-jonaki\\public\\assets\\reel_01\\lines\\024_montu.wav",
+    "duration": 1.52
+  },
+  "mouthCues": [
+    { "start": 0.00, "end": 0.10, "value": "X" },
+    { "start": 0.10, "end": 0.15, "value": "D" },
+    { "start": 0.15, "end": 0.23, "value": "A" },
+    { "start": 0.23, "end": 0.31, "value": "B" },
+    { "start": 0.31, "end": 0.39, "value": "A" },
+    { "start": 0.39, "end": 0.68, "value": "B" },
+    { "start": 0.68, "end": 0.82, "value": "F" },
+    { "start": 0.82, "end": 1.31, "value": "C" },
+    { "start": 1.31, "end": 1.45, "value": "B" },
+    { "start": 1.45, "end": 1.52, "value": "X" }
+  ]
+}

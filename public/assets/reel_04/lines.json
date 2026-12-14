@@ -1,0 +1,1790 @@
+{
+  "title": "হারিকেনটা নিভিও না",
+  "lines": [
+    {
+      "speaker": "রাজু",
+      "id": "raju",
+      "voice": "BOY",
+      "onscreen": true,
+      "emotions": [
+        "whispering",
+        "worried"
+      ],
+      "text": "দাদি, সবাই বাতি নিভাইছে। তুমি জ্বালাও কেন?",
+      "audio": "lines/001_raju.wav",
+      "start": 0.0,
+      "duration": 3.68,
+      "words": [
+        {
+          "text": "দাদি,",
+          "start": 0.1199649,
+          "end": 0.6
+        },
+        {
+          "text": "সবাই",
+          "start": 0.8934616,
+          "end": 1.32
+        },
+        {
+          "text": "বাতি",
+          "start": 1.32,
+          "end": 1.64
+        },
+        {
+          "text": "নিভাইছে।",
+          "start": 1.64,
+          "end": 2.2
+        },
+        {
+          "text": "তুমি",
+          "start": 2.6411393,
+          "end": 2.84
+        },
+        {
+          "text": "জ্বালাও",
+          "start": 2.84,
+          "end": 3.24
+        },
+        {
+          "text": "কেন?",
+          "start": 3.24,
+          "end": 3.56
+        }
+      ]
+    },
+    {
+      "speaker": "দাদি",
+      "id": "jorina",
+      "voice": "OLD_WOMAN",
+      "onscreen": true,
+      "emotions": [
+        "calm"
+      ],
+      "text": "কারণ অন্ধকারে ঘর চেনা যায় না।",
+      "audio": "lines/002_jorina.wav",
+      "start": 3.93,
+      "duration": 3.12,
+      "words": [
+        {
+          "text": "কারণ",
+          "start": 0.1199801,
+          "end": 0.52
+        },
+        {
+          "text": "অন্ধকারে",
+          "start": 0.5655871,
+          "end": 1.56
+        },
+        {
+          "text": "ঘর",
+          "start": 1.5600027,
+          "end": 2.04
+        },
+        {
+          "text": "চেনা",
+          "start": 2.040246,
+          "end": 2.44
+        },
+        {
+          "text": "যায়",
+          "start": 2.44,
+          "end": 2.68
+        },
+        {
+          "text": "না।",
+          "start": 2.68,
+          "end": 3
+        }
+      ]
+    },
+    {
+      "speaker": "রাজু",
+      "id": "raju",
+      "voice": "BOY",
+      "onscreen": true,
+      "emotions": [
+        "cheeky"
+      ],
+      "text": "চোর তো চিনবে!",
+      "audio": "lines/003_raju.wav",
+      "start": 7.3,
+      "duration": 1.2,
+      "words": [
+        {
+          "text": "চোর",
+          "start": 0.11998306,
+          "end": 0.44
+        },
+        {
+          "text": "তো",
+          "start": 0.44,
+          "end": 0.52
+        },
+        {
+          "text": "চিনবে!",
+          "start": 0.52000004,
+          "end": 1.08
+        }
+      ]
+    },
+    {
+      "speaker": "দাদি",
+      "id": "jorina",
+      "voice": "OLD_WOMAN",
+      "onscreen": true,
+      "emotions": [
+        "teasing"
+      ],
+      "text": "চোর এসে কী নিবে? তোর পড়ার বই? ওটা তুই-ই ছুঁস না।",
+      "audio": "lines/004_jorina.wav",
+      "start": 8.75,
+      "duration": 4.32,
+      "words": [
+        {
+          "text": "চোর",
+          "start": 0.11998088,
+          "end": 0.44
+        },
+        {
+          "text": "এসে",
+          "start": 0.44,
+          "end": 0.6
+        },
+        {
+          "text": "কী",
+          "start": 0.60000014,
+          "end": 0.84
+        },
+        {
+          "text": "নিবে?",
+          "start": 0.84000003,
+          "end": 1.32
+        },
+        {
+          "text": "তোর",
+          "start": 1.5721834,
+          "end": 1.8
+        },
+        {
+          "text": "পড়ার",
+          "start": 1.8000001,
+          "end": 2.2
+        },
+        {
+          "text": "বই?",
+          "start": 2.2,
+          "end": 2.6
+        },
+        {
+          "text": "ওটা",
+          "start": 2.8251736,
+          "end": 3.08
+        },
+        {
+          "text": "তুই-ই",
+          "start": 3.0800076,
+          "end": 3.56
+        },
+        {
+          "text": "ছুঁস",
+          "start": 3.5600002,
+          "end": 4.04
+        },
+        {
+          "text": "না।",
+          "start": 4.04,
+          "end": 4.2
+        }
+      ]
+    },
+    {
+      "speaker": "রাজু",
+      "id": "raju",
+      "voice": "BOY",
+      "onscreen": true,
+      "emotions": [
+        "defensive"
+      ],
+      "text": "আমি পড়ি! মলাটটা পড়া শেষ।",
+      "audio": "lines/005_raju.wav",
+      "start": 13.32,
+      "duration": 2.32,
+      "words": [
+        {
+          "text": "আমি",
+          "start": 0.119978145,
+          "end": 0.36
+        },
+        {
+          "text": "পড়ি!",
+          "start": 0.36,
+          "end": 0.68
+        },
+        {
+          "text": "মলাটটা",
+          "start": 1.0574888,
+          "end": 1.56
+        },
+        {
+          "text": "পড়া",
+          "start": 1.5600001,
+          "end": 1.8
+        },
+        {
+          "text": "শেষ।",
+          "start": 1.8000001,
+          "end": 2.2
+        }
+      ]
+    },
+    {
+      "speaker": "দাদি",
+      "id": "jorina",
+      "voice": "OLD_WOMAN",
+      "onscreen": true,
+      "emotions": [
+        "amused"
+      ],
+      "text": "তাহলে বল, মলাটে কী লেখা?",
+      "audio": "lines/006_jorina.wav",
+      "start": 15.89,
+      "duration": 2.64,
+      "words": [
+        {
+          "text": "তাহলে",
+          "start": 0.11998362,
+          "end": 0.52
+        },
+        {
+          "text": "বল,",
+          "start": 0.52,
+          "end": 0.84
+        },
+        {
+          "text": "মলাটে",
+          "start": 1.3147777,
+          "end": 1.88
+        },
+        {
+          "text": "কী",
+          "start": 1.8800001,
+          "end": 2.04
+        },
+        {
+          "text": "লেখা?",
+          "start": 2.04,
+          "end": 2.52
+        }
+      ]
+    },
+    {
+      "speaker": "রাজু",
+      "id": "raju",
+      "voice": "BOY",
+      "onscreen": true,
+      "emotions": [
+        "confident"
+      ],
+      "text": "দাম দুই টাকা।",
+      "audio": "lines/007_raju.wav",
+      "start": 18.78,
+      "duration": 1.2,
+      "words": [
+        {
+          "text": "দাম",
+          "start": 0.11998995,
+          "end": 0.52
+        },
+        {
+          "text": "দুই",
+          "start": 0.52,
+          "end": 0.68
+        },
+        {
+          "text": "টাকা।",
+          "start": 0.68000007,
+          "end": 1.08
+        }
+      ]
+    },
+    {
+      "speaker": "দাদি",
+      "id": "jorina",
+      "voice": "OLD_WOMAN",
+      "onscreen": true,
+      "emotions": [
+        "laughs"
+      ],
+      "text": "তুই বড় হয়ে বিদ্বান হবি।",
+      "audio": "lines/008_jorina.wav",
+      "start": 20.23,
+      "duration": 3.2,
+      "words": [
+        {
+          "text": "তুই",
+          "start": 1.1600052,
+          "end": 1.4
+        },
+        {
+          "text": "বড়",
+          "start": 1.4000001,
+          "end": 1.88
+        },
+        {
+          "text": "হয়ে",
+          "start": 1.88,
+          "end": 2.04
+        },
+        {
+          "text": "বিদ্বান",
+          "start": 2.0400012,
+          "end": 2.68
+        },
+        {
+          "text": "হবি।",
+          "start": 2.68,
+          "end": 3.08
+        }
+      ]
+    },
+    {
+      "speaker": "রাজু",
+      "id": "raju",
+      "voice": "BOY",
+      "onscreen": true,
+      "emotions": [
+        "curious"
+      ],
+      "text": "দাদি, রোজ এক থালা ভাত ঢেকে রাখো কার জন্য?",
+      "audio": "lines/009_raju.wav",
+      "start": 23.68,
+      "duration": 3.44,
+      "words": [
+        {
+          "text": "দাদি,",
+          "start": 0.11999805,
+          "end": 0.6
+        },
+        {
+          "text": "রোজ",
+          "start": 0.8404169,
+          "end": 1.32
+        },
+        {
+          "text": "এক",
+          "start": 1.3200002,
+          "end": 1.56
+        },
+        {
+          "text": "থালা",
+          "start": 1.64,
+          "end": 1.72
+        },
+        {
+          "text": "ভাত",
+          "start": 1.72,
+          "end": 2.04
+        },
+        {
+          "text": "ঢেকে",
+          "start": 2.0402856,
+          "end": 2.36
+        },
+        {
+          "text": "রাখো",
+          "start": 2.3600001,
+          "end": 2.6
+        },
+        {
+          "text": "কার",
+          "start": 2.6000013,
+          "end": 2.84
+        },
+        {
+          "text": "জন্য?",
+          "start": 2.8400004,
+          "end": 3.32
+        }
+      ]
+    },
+    {
+      "speaker": "দাদি",
+      "id": "jorina",
+      "voice": "OLD_WOMAN",
+      "onscreen": true,
+      "emotions": [
+        "quietly"
+      ],
+      "text": "তোর চাচার জন্য।",
+      "audio": "lines/010_jorina.wav",
+      "start": 27.37,
+      "duration": 1.52,
+      "words": [
+        {
+          "text": "তোর",
+          "start": 0.119721554,
+          "end": 0.36
+        },
+        {
+          "text": "চাচার",
+          "start": 0.36059543,
+          "end": 0.92
+        },
+        {
+          "text": "জন্য।",
+          "start": 0.92,
+          "end": 1.4
+        }
+      ]
+    },
+    {
+      "speaker": "রাজু",
+      "id": "raju",
+      "voice": "BOY",
+      "onscreen": true,
+      "emotions": [
+        "innocent"
+      ],
+      "text": "চাচা না আসলে ভাতটা আমি খাই?",
+      "audio": "lines/011_raju.wav",
+      "start": 29.14,
+      "duration": 2.4,
+      "words": [
+        {
+          "text": "চাচা",
+          "start": 0.119993344,
+          "end": 0.52
+        },
+        {
+          "text": "না",
+          "start": 0.5200001,
+          "end": 0.92
+        },
+        {
+          "text": "আসলে",
+          "start": 0.94461375,
+          "end": 1.32
+        },
+        {
+          "text": "ভাতটা",
+          "start": 1.3200016,
+          "end": 1.72
+        },
+        {
+          "text": "আমি",
+          "start": 1.72,
+          "end": 1.96
+        },
+        {
+          "text": "খাই?",
+          "start": 1.96,
+          "end": 2.28
+        }
+      ]
+    },
+    {
+      "speaker": "দাদি",
+      "id": "jorina",
+      "voice": "OLD_WOMAN",
+      "onscreen": true,
+      "emotions": [
+        "firm"
+      ],
+      "text": "সকালে খাবি। রাতটা ওর।",
+      "audio": "lines/012_jorina.wav",
+      "start": 31.79,
+      "duration": 2.56,
+      "words": [
+        {
+          "text": "সকালে",
+          "start": 0.119971275,
+          "end": 0.68
+        },
+        {
+          "text": "খাবি।",
+          "start": 0.68000054,
+          "end": 1.24
+        },
+        {
+          "text": "রাতটা",
+          "start": 1.585768,
+          "end": 2.12
+        },
+        {
+          "text": "ওর।",
+          "start": 2.12,
+          "end": 2.44
+        }
+      ]
+    },
+    {
+      "speaker": "দাদি",
+      "id": "jorina",
+      "voice": "OLD_WOMAN",
+      "onscreen": true,
+      "emotions": [
+        "emotional",
+        "slow"
+      ],
+      "text": "তোর চাচা যাওয়ার সময় বলছিল, মা, আলো দেখলে বুঝব তুমি আছ।",
+      "audio": "lines/013_jorina.wav",
+      "start": 34.6,
+      "duration": 5.92,
+      "words": [
+        {
+          "text": "তোর",
+          "start": 0.11999245,
+          "end": 0.52
+        },
+        {
+          "text": "চাচা",
+          "start": 0.5200044,
+          "end": 0.84
+        },
+        {
+          "text": "যাওয়ার",
+          "start": 0.84000003,
+          "end": 1.16
+        },
+        {
+          "text": "সময়",
+          "start": 1.1600002,
+          "end": 1.48
+        },
+        {
+          "text": "বলছিল,",
+          "start": 1.4800001,
+          "end": 2.36
+        },
+        {
+          "text": "মা,",
+          "start": 2.917936,
+          "end": 3.48
+        },
+        {
+          "text": "আলো",
+          "start": 3.7654326,
+          "end": 4.12
+        },
+        {
+          "text": "দেখলে",
+          "start": 4.12,
+          "end": 4.52
+        },
+        {
+          "text": "বুঝব",
+          "start": 4.52,
+          "end": 4.92
+        },
+        {
+          "text": "তুমি",
+          "start": 4.92,
+          "end": 5.24
+        },
+        {
+          "text": "আছ।",
+          "start": 5.2400002,
+          "end": 5.8
+        }
+      ]
+    },
+    {
+      "speaker": "রাজু",
+      "id": "raju",
+      "voice": "BOY",
+      "onscreen": true,
+      "emotions": [
+        "softly"
+      ],
+      "text": "তুমি ওরে যাইতে দিলা কেন?",
+      "audio": "lines/014_raju.wav",
+      "start": 40.77,
+      "duration": 1.6,
+      "words": [
+        {
+          "text": "তুমি",
+          "start": 0.119944125,
+          "end": 0.36
+        },
+        {
+          "text": "ওরে",
+          "start": 0.36000004,
+          "end": 0.6
+        },
+        {
+          "text": "যাইতে",
+          "start": 0.6000004,
+          "end": 0.92
+        },
+        {
+          "text": "দিলা",
+          "start": 0.92,
+          "end": 1.16
+        },
+        {
+          "text": "কেন?",
+          "start": 1.16,
+          "end": 1.48
+        }
+      ]
+    },
+    {
+      "speaker": "দাদি",
+      "id": "jorina",
+      "voice": "OLD_WOMAN",
+      "onscreen": true,
+      "emotions": [
+        "long pause"
+      ],
+      "text": "আটকাইছিলাম। বলছিল, সব মা আটকাইলে দেশ আটকা থাকবে।",
+      "audio": "lines/015_jorina.wav",
+      "start": 42.62,
+      "duration": 5.52,
+      "words": [
+        {
+          "text": "আটকাইছিলাম।",
+          "start": 0.119981065,
+          "end": 1.16
+        },
+        {
+          "text": "বলছিল,",
+          "start": 1.4364932,
+          "end": 2.36
+        },
+        {
+          "text": "সব",
+          "start": 2.676793,
+          "end": 3.16
+        },
+        {
+          "text": "মা",
+          "start": 3.161272,
+          "end": 3.56
+        },
+        {
+          "text": "আটকাইলে",
+          "start": 3.5600061,
+          "end": 4.12
+        },
+        {
+          "text": "দেশ",
+          "start": 4.1200223,
+          "end": 4.52
+        },
+        {
+          "text": "আটকা",
+          "start": 4.52,
+          "end": 4.76
+        },
+        {
+          "text": "থাকবে।",
+          "start": 4.76,
+          "end": 5.4
+        }
+      ]
+    },
+    {
+      "speaker": "রাজু",
+      "id": "raju",
+      "voice": "BOY",
+      "onscreen": true,
+      "emotions": [
+        "scared"
+      ],
+      "text": "দাদি, গুলির শব্দ! আলো নিভাও!",
+      "audio": "lines/016_raju.wav",
+      "start": 48.39,
+      "duration": 2.72,
+      "words": [
+        {
+          "text": "দাদি,",
+          "start": 0.11981161,
+          "end": 0.6
+        },
+        {
+          "text": "গুলির",
+          "start": 0.8066859,
+          "end": 1.24
+        },
+        {
+          "text": "শব্দ!",
+          "start": 1.2400019,
+          "end": 1.72
+        },
+        {
+          "text": "আলো",
+          "start": 1.931351,
+          "end": 2.2
+        },
+        {
+          "text": "নিভাও!",
+          "start": 2.2,
+          "end": 2.6
+        }
+      ]
+    },
+    {
+      "speaker": "দাদি",
+      "id": "jorina",
+      "voice": "OLD_WOMAN",
+      "onscreen": true,
+      "emotions": [
+        "whispering",
+        "steady"
+      ],
+      "text": "জানালায় কাপড় দে। আলো থাকবে বিলের দিকে।",
+      "audio": "lines/017_jorina.wav",
+      "start": 51.36,
+      "duration": 3.6,
+      "words": [
+        {
+          "text": "জানালায়",
+          "start": 0.11996007,
+          "end": 0.76
+        },
+        {
+          "text": "কাপড়",
+          "start": 0.7600003,
+          "end": 1.24
+        },
+        {
+          "text": "দে।",
+          "start": 1.24,
+          "end": 1.56
+        },
+        {
+          "text": "আলো",
+          "start": 1.8788444,
+          "end": 2.2
+        },
+        {
+          "text": "থাকবে",
+          "start": 2.2,
+          "end": 2.68
+        },
+        {
+          "text": "বিলের",
+          "start": 2.68,
+          "end": 3.08
+        },
+        {
+          "text": "দিকে।",
+          "start": 3.0800004,
+          "end": 3.56
+        }
+      ]
+    },
+    {
+      "speaker": "রাজু",
+      "id": "raju",
+      "voice": "BOY",
+      "onscreen": true,
+      "emotions": [
+        "nervous"
+      ],
+      "text": "তুমি ভয় পাও না?",
+      "audio": "lines/018_raju.wav",
+      "start": 55.21,
+      "duration": 1.12,
+      "words": [
+        {
+          "text": "তুমি",
+          "start": 0.11987934,
+          "end": 0.36
+        },
+        {
+          "text": "ভয়",
+          "start": 0.36,
+          "end": 0.6
+        },
+        {
+          "text": "পাও",
+          "start": 0.6,
+          "end": 0.76
+        },
+        {
+          "text": "না?",
+          "start": 0.76,
+          "end": 1
+        }
+      ]
+    },
+    {
+      "speaker": "দাদি",
+      "id": "jorina",
+      "voice": "OLD_WOMAN",
+      "onscreen": true,
+      "emotions": [
+        "honest"
+      ],
+      "text": "পাই রে। হাত দেখ, কাঁপে।",
+      "audio": "lines/019_jorina.wav",
+      "start": 56.58,
+      "duration": 2.56,
+      "words": [
+        {
+          "text": "পাই",
+          "start": 0.11988968,
+          "end": 0.36
+        },
+        {
+          "text": "রে।",
+          "start": 0.36000007,
+          "end": 0.76
+        },
+        {
+          "text": "হাত",
+          "start": 0.9946471,
+          "end": 1.32
+        },
+        {
+          "text": "দেখ,",
+          "start": 1.3200009,
+          "end": 1.72
+        },
+        {
+          "text": "কাঁপে।",
+          "start": 1.9033072,
+          "end": 2.44
+        }
+      ]
+    },
+    {
+      "speaker": "রাজু",
+      "id": "raju",
+      "voice": "BOY",
+      "onscreen": true,
+      "emotions": [
+        "brave"
+      ],
+      "text": "তাহলে হারিকেন আমি ধরি।",
+      "audio": "lines/020_raju.wav",
+      "start": 59.39,
+      "duration": 2.08,
+      "words": [
+        {
+          "text": "তাহলে",
+          "start": 0.11992615,
+          "end": 0.44
+        },
+        {
+          "text": "হারিকেন",
+          "start": 0.44000012,
+          "end": 1.08
+        },
+        {
+          "text": "আমি",
+          "start": 1.3165712,
+          "end": 1.56
+        },
+        {
+          "text": "ধরি।",
+          "start": 1.5600001,
+          "end": 1.96
+        }
+      ]
+    },
+    {
+      "speaker": "দাদি",
+      "id": "jorina",
+      "voice": "OLD_WOMAN",
+      "onscreen": true,
+      "emotions": [
+        "gently"
+      ],
+      "text": "ধর। তেল কিন্তু আজকের রাতটুকুই আছে।",
+      "audio": "lines/021_jorina.wav",
+      "start": 61.72,
+      "duration": 3.92,
+      "words": [
+        {
+          "text": "ধর।",
+          "start": 0.11997566,
+          "end": 0.6
+        },
+        {
+          "text": "তেল",
+          "start": 1.5351093,
+          "end": 1.88
+        },
+        {
+          "text": "কিন্তু",
+          "start": 1.8800001,
+          "end": 2.28
+        },
+        {
+          "text": "আজকের",
+          "start": 2.2800148,
+          "end": 2.84
+        },
+        {
+          "text": "রাতটুকুই",
+          "start": 2.8400009,
+          "end": 3.4
+        },
+        {
+          "text": "আছে।",
+          "start": 3.4,
+          "end": 3.8
+        }
+      ]
+    },
+    {
+      "speaker": "রাজু",
+      "id": "raju",
+      "voice": "BOY",
+      "onscreen": true,
+      "emotions": [
+        "worried"
+      ],
+      "text": "তেল শেষ হলে?",
+      "audio": "lines/022_raju.wav",
+      "start": 65.89,
+      "duration": 1.04,
+      "words": [
+        {
+          "text": "তেল",
+          "start": 0.119774535,
+          "end": 0.36
+        },
+        {
+          "text": "শেষ",
+          "start": 0.36000058,
+          "end": 0.68
+        },
+        {
+          "text": "হলে?",
+          "start": 0.68,
+          "end": 0.92
+        }
+      ]
+    },
+    {
+      "speaker": "দাদি",
+      "id": "jorina",
+      "voice": "OLD_WOMAN",
+      "onscreen": true,
+      "emotions": [
+        "calm"
+      ],
+      "text": "আমার বিয়ের কানের দুল বেচে তেল আনব।",
+      "audio": "lines/023_jorina.wav",
+      "start": 67.18,
+      "duration": 3.2,
+      "words": [
+        {
+          "text": "আমার",
+          "start": 0.11999693,
+          "end": 0.52
+        },
+        {
+          "text": "বিয়ের",
+          "start": 0.5200005,
+          "end": 0.92
+        },
+        {
+          "text": "কানের",
+          "start": 0.92000204,
+          "end": 1.4
+        },
+        {
+          "text": "দুল",
+          "start": 1.4000003,
+          "end": 1.72
+        },
+        {
+          "text": "বেচে",
+          "start": 1.72,
+          "end": 2.2
+        },
+        {
+          "text": "তেল",
+          "start": 2.2013533,
+          "end": 2.6
+        },
+        {
+          "text": "আনব।",
+          "start": 2.6000001,
+          "end": 3.08
+        }
+      ]
+    },
+    {
+      "speaker": "রাজু",
+      "id": "raju",
+      "voice": "BOY",
+      "onscreen": true,
+      "emotions": [
+        "gasps"
+      ],
+      "text": "দাদি, দরজায় কে জানি! তিনটা টোকা!",
+      "audio": "lines/024_raju.wav",
+      "start": 70.63,
+      "duration": 3.12,
+      "words": [
+        {
+          "text": "দাদি,",
+          "start": 0.11999426,
+          "end": 0.76
+        },
+        {
+          "text": "দরজায়",
+          "start": 0.8698378,
+          "end": 1.4
+        },
+        {
+          "text": "কে",
+          "start": 1.4000051,
+          "end": 1.64
+        },
+        {
+          "text": "জানি!",
+          "start": 1.64,
+          "end": 2.04
+        },
+        {
+          "text": "তিনটা",
+          "start": 2.266694,
+          "end": 2.68
+        },
+        {
+          "text": "টোকা!",
+          "start": 2.68,
+          "end": 3
+        }
+      ]
+    },
+    {
+      "speaker": "রাজু",
+      "id": "raju",
+      "voice": "BOY",
+      "onscreen": true,
+      "emotions": [
+        "fake deep voice"
+      ],
+      "text": "কে? বাড়িতে দশজন পালোয়ান আছে!",
+      "audio": "lines/025_raju.wav",
+      "start": 74.0,
+      "duration": 2.64,
+      "words": [
+        {
+          "text": "কে?",
+          "start": 0.11991056,
+          "end": 0.44
+        },
+        {
+          "text": "বাড়িতে",
+          "start": 0.8248155,
+          "end": 1.32
+        },
+        {
+          "text": "দশজন",
+          "start": 1.320001,
+          "end": 1.8
+        },
+        {
+          "text": "পালোয়ান",
+          "start": 1.8000001,
+          "end": 2.2
+        },
+        {
+          "text": "আছে!",
+          "start": 2.2,
+          "end": 2.52
+        }
+      ]
+    },
+    {
+      "speaker": "সোহেল",
+      "id": "sohel",
+      "voice": "MAN",
+      "onscreen": true,
+      "emotions": [
+        "weak",
+        "chuckles"
+      ],
+      "text": "ভাই, পালোয়ানদের বলো এক গ্লাস পানি দিতে।",
+      "audio": "lines/026_sohel.wav",
+      "start": 76.89,
+      "duration": 3.28,
+      "words": [
+        {
+          "text": "ভাই,",
+          "start": 0.68,
+          "end": 1.08
+        },
+        {
+          "text": "পালোয়ানদের",
+          "start": 1.3946496,
+          "end": 1.96
+        },
+        {
+          "text": "বলো",
+          "start": 1.96,
+          "end": 2.2
+        },
+        {
+          "text": "এক",
+          "start": 2.28,
+          "end": 2.28
+        },
+        {
+          "text": "গ্লাস",
+          "start": 2.2800002,
+          "end": 2.6
+        },
+        {
+          "text": "পানি",
+          "start": 2.6,
+          "end": 2.84
+        },
+        {
+          "text": "দিতে।",
+          "start": 2.84,
+          "end": 3.16
+        }
+      ]
+    },
+    {
+      "speaker": "সোহেল",
+      "id": "sohel",
+      "voice": "MAN",
+      "onscreen": true,
+      "emotions": [
+        "exhausted",
+        "gently"
+      ],
+      "text": "ভয় পাবেন না। বিলে পথ হারাইছিলাম। আপনার আলো দেখে পাঁচজন ডাঙায় উঠছি।",
+      "audio": "lines/027_sohel.wav",
+      "start": 80.42,
+      "duration": 4.8,
+      "words": [
+        {
+          "text": "ভয়",
+          "start": 0.119981036,
+          "end": 0.44
+        },
+        {
+          "text": "পাবেন",
+          "start": 0.44,
+          "end": 0.76
+        },
+        {
+          "text": "না।",
+          "start": 0.76,
+          "end": 0.92
+        },
+        {
+          "text": "বিলে",
+          "start": 1.0809093,
+          "end": 1.48
+        },
+        {
+          "text": "পথ",
+          "start": 1.48,
+          "end": 1.72
+        },
+        {
+          "text": "হারাইছিলাম।",
+          "start": 1.72,
+          "end": 2.36
+        },
+        {
+          "text": "আপনার",
+          "start": 2.5900445,
+          "end": 3
+        },
+        {
+          "text": "আলো",
+          "start": 3,
+          "end": 3.16
+        },
+        {
+          "text": "দেখে",
+          "start": 3.16,
+          "end": 3.48
+        },
+        {
+          "text": "পাঁচজন",
+          "start": 3.480002,
+          "end": 3.96
+        },
+        {
+          "text": "ডাঙায়",
+          "start": 3.96,
+          "end": 4.28
+        },
+        {
+          "text": "উঠছি।",
+          "start": 4.28,
+          "end": 4.68
+        }
+      ]
+    },
+    {
+      "speaker": "দাদি",
+      "id": "jorina",
+      "voice": "OLD_WOMAN",
+      "onscreen": true,
+      "emotions": [
+        "urgent"
+      ],
+      "text": "ভেতরে আসো। গা মোছো আগে।",
+      "audio": "lines/028_jorina.wav",
+      "start": 85.47,
+      "duration": 2.64,
+      "words": [
+        {
+          "text": "ভেতরে",
+          "start": 0.119978815,
+          "end": 0.6
+        },
+        {
+          "text": "আসো।",
+          "start": 0.6000001,
+          "end": 1.08
+        },
+        {
+          "text": "গা",
+          "start": 1.3915262,
+          "end": 1.72
+        },
+        {
+          "text": "মোছো",
+          "start": 1.72,
+          "end": 2.2
+        },
+        {
+          "text": "আগে।",
+          "start": 2.2,
+          "end": 2.52
+        }
+      ]
+    },
+    {
+      "speaker": "সোহেল",
+      "id": "sohel",
+      "voice": "MAN",
+      "onscreen": true,
+      "emotions": [
+        "sincere"
+      ],
+      "text": "এই আলো না থাকলে আমরা ভোরে ধরা পড়তাম।",
+      "audio": "lines/029_sohel.wav",
+      "start": 88.36,
+      "duration": 2.8,
+      "words": [
+        {
+          "text": "এই",
+          "start": 0.119960755,
+          "end": 0.36
+        },
+        {
+          "text": "আলো",
+          "start": 0.36,
+          "end": 0.6
+        },
+        {
+          "text": "না",
+          "start": 0.6,
+          "end": 0.76
+        },
+        {
+          "text": "থাকলে",
+          "start": 0.76000005,
+          "end": 1.32
+        },
+        {
+          "text": "আমরা",
+          "start": 1.3200384,
+          "end": 1.64
+        },
+        {
+          "text": "ভোরে",
+          "start": 1.6400002,
+          "end": 1.96
+        },
+        {
+          "text": "ধরা",
+          "start": 1.96,
+          "end": 2.2
+        },
+        {
+          "text": "পড়তাম।",
+          "start": 2.2,
+          "end": 2.68
+        }
+      ]
+    },
+    {
+      "speaker": "দাদি",
+      "id": "jorina",
+      "voice": "OLD_WOMAN",
+      "onscreen": true,
+      "emotions": [
+        "hopeful",
+        "trembling"
+      ],
+      "text": "আমার ছেলেরে চিনো? নাম কামাল।",
+      "audio": "lines/030_jorina.wav",
+      "start": 91.41,
+      "duration": 2.8,
+      "words": [
+        {
+          "text": "আমার",
+          "start": 0.1199603,
+          "end": 0.44
+        },
+        {
+          "text": "ছেলেরে",
+          "start": 0.44000018,
+          "end": 0.84
+        },
+        {
+          "text": "চিনো?",
+          "start": 0.8400007,
+          "end": 1.4
+        },
+        {
+          "text": "নাম",
+          "start": 1.7301644,
+          "end": 2.2
+        },
+        {
+          "text": "কামাল।",
+          "start": 2.2000008,
+          "end": 2.68
+        }
+      ]
+    },
+    {
+      "speaker": "সোহেল",
+      "id": "sohel",
+      "voice": "MAN",
+      "onscreen": true,
+      "emotions": [
+        "softly"
+      ],
+      "text": "চিনি না, দাদি।",
+      "audio": "lines/031_sohel.wav",
+      "start": 94.46,
+      "duration": 1.44,
+      "words": [
+        {
+          "text": "চিনি",
+          "start": 0.119981505,
+          "end": 0.52
+        },
+        {
+          "text": "না,",
+          "start": 0.52,
+          "end": 0.76
+        },
+        {
+          "text": "দাদি।",
+          "start": 0.91345006,
+          "end": 1.4
+        }
+      ]
+    },
+    {
+      "speaker": "দাদি",
+      "id": "jorina",
+      "voice": "OLD_WOMAN",
+      "onscreen": true,
+      "emotions": [
+        "after a long pause",
+        "warmly"
+      ],
+      "text": "খাও। তোমার মা-ও হয়তো আলো জ্বালায়ে বসে আছে।",
+      "audio": "lines/032_jorina.wav",
+      "start": 96.15,
+      "duration": 4.48,
+      "words": [
+        {
+          "text": "খাও।",
+          "start": 0.119977385,
+          "end": 0.6
+        },
+        {
+          "text": "তোমার",
+          "start": 1.162302,
+          "end": 1.56
+        },
+        {
+          "text": "মা-ও",
+          "start": 1.5600003,
+          "end": 2.12
+        },
+        {
+          "text": "হয়তো",
+          "start": 2.1200016,
+          "end": 2.76
+        },
+        {
+          "text": "আলো",
+          "start": 2.7607656,
+          "end": 3.16
+        },
+        {
+          "text": "জ্বালায়ে",
+          "start": 3.16,
+          "end": 3.48
+        },
+        {
+          "text": "বসে",
+          "start": 3.4800003,
+          "end": 3.96
+        },
+        {
+          "text": "আছে।",
+          "start": 3.96,
+          "end": 4.36
+        }
+      ]
+    },
+    {
+      "speaker": "সোহেল",
+      "id": "sohel",
+      "voice": "MAN",
+      "onscreen": true,
+      "emotions": [
+        "voice breaking"
+      ],
+      "text": "আমার মায়ের হাতের মতো লাগতেছে।",
+      "audio": "lines/033_sohel.wav",
+      "start": 100.88,
+      "duration": 2.0,
+      "words": [
+        {
+          "text": "আমার",
+          "start": 0.11998857,
+          "end": 0.44
+        },
+        {
+          "text": "মায়ের",
+          "start": 0.44,
+          "end": 0.84
+        },
+        {
+          "text": "হাতের",
+          "start": 0.8400001,
+          "end": 1.16
+        },
+        {
+          "text": "মতো",
+          "start": 1.16,
+          "end": 1.4
+        },
+        {
+          "text": "লাগতেছে।",
+          "start": 1.4000001,
+          "end": 1.88
+        }
+      ]
+    },
+    {
+      "speaker": "রাজু",
+      "id": "raju",
+      "voice": "BOY",
+      "onscreen": true,
+      "emotions": [
+        "sad"
+      ],
+      "text": "দাদি, চাচার ভাত তো শেষ।",
+      "audio": "lines/034_raju.wav",
+      "start": 103.13,
+      "duration": 2.64,
+      "words": [
+        {
+          "text": "দাদি,",
+          "start": 0.11999322,
+          "end": 0.6
+        },
+        {
+          "text": "চাচার",
+          "start": 1.0563834,
+          "end": 1.56
+        },
+        {
+          "text": "ভাত",
+          "start": 1.5600001,
+          "end": 1.8
+        },
+        {
+          "text": "তো",
+          "start": 1.88,
+          "end": 1.88
+        },
+        {
+          "text": "শেষ।",
+          "start": 1.88,
+          "end": 2.52
+        }
+      ]
+    },
+    {
+      "speaker": "দাদি",
+      "id": "jorina",
+      "voice": "OLD_WOMAN",
+      "onscreen": true,
+      "emotions": [
+        "smiling"
+      ],
+      "text": "শেষ না। আজ পৌঁছাইছে।",
+      "audio": "lines/035_jorina.wav",
+      "start": 106.02,
+      "duration": 2.72,
+      "words": [
+        {
+          "text": "শেষ",
+          "start": 0.11995798,
+          "end": 0.6
+        },
+        {
+          "text": "না।",
+          "start": 0.6000007,
+          "end": 0.92
+        },
+        {
+          "text": "আজ",
+          "start": 1.399017,
+          "end": 1.72
+        },
+        {
+          "text": "পৌঁছাইছে।",
+          "start": 1.7206991,
+          "end": 2.6
+        }
+      ]
+    },
+    {
+      "speaker": "রাজু",
+      "id": "raju",
+      "voice": "BOY",
+      "onscreen": true,
+      "emotions": [
+        "sincere"
+      ],
+      "text": "দাদি, কাল থেকে তেল আমি আনব।",
+      "audio": "lines/036_raju.wav",
+      "start": 108.99,
+      "duration": 2.48,
+      "words": [
+        {
+          "text": "দাদি,",
+          "start": 0.119995706,
+          "end": 0.68
+        },
+        {
+          "text": "কাল",
+          "start": 0.9915004,
+          "end": 1.24
+        },
+        {
+          "text": "থেকে",
+          "start": 1.2400001,
+          "end": 1.48
+        },
+        {
+          "text": "তেল",
+          "start": 1.4800144,
+          "end": 1.8
+        },
+        {
+          "text": "আমি",
+          "start": 1.8,
+          "end": 1.96
+        },
+        {
+          "text": "আনব।",
+          "start": 1.96,
+          "end": 2.36
+        }
+      ]
+    },
+    {
+      "speaker": "সোহেল",
+      "id": "sohel",
+      "voice": "MAN",
+      "onscreen": true,
+      "emotions": [
+        "determined"
+      ],
+      "text": "কামাল নামে কাউকে পাইলে বলব, মায়ের আলো জ্বলতেছে।",
+      "audio": "lines/037_sohel.wav",
+      "start": 111.72,
+      "duration": 3.68,
+      "words": [
+        {
+          "text": "কামাল",
+          "start": 0.11997742,
+          "end": 0.6
+        },
+        {
+          "text": "নামে",
+          "start": 0.6,
+          "end": 0.76
+        },
+        {
+          "text": "কাউকে",
+          "start": 0.7600001,
+          "end": 1.08
+        },
+        {
+          "text": "পাইলে",
+          "start": 1.08,
+          "end": 1.4
+        },
+        {
+          "text": "বলব,",
+          "start": 1.4,
+          "end": 1.96
+        },
+        {
+          "text": "মায়ের",
+          "start": 2.341582,
+          "end": 2.84
+        },
+        {
+          "text": "আলো",
+          "start": 2.84,
+          "end": 3
+        },
+        {
+          "text": "জ্বলতেছে।",
+          "start": 3,
+          "end": 3.56
+        }
+      ]
+    },
+    {
+      "speaker": "ন্যারেটর",
+      "id": "narrator",
+      "voice": "NARRATOR",
+      "onscreen": false,
+      "emotions": [
+        "inspiring"
+      ],
+      "text": "নিজের অপেক্ষার আলোও অন্যের পথ হতে পারে।",
+      "audio": "lines/038_narrator.wav",
+      "start": 115.65,
+      "duration": 3.04,
+      "words": [
+        {
+          "text": "নিজের",
+          "start": 0.1199997,
+          "end": 0.52
+        },
+        {
+          "text": "অপেক্ষার",
+          "start": 0.5200003,
+          "end": 1.08
+        },
+        {
+          "text": "আলোও",
+          "start": 1.08,
+          "end": 1.48
+        },
+        {
+          "text": "অন্যের",
+          "start": 1.7180587,
+          "end": 2.12
+        },
+        {
+          "text": "পথ",
+          "start": 2.1200175,
+          "end": 2.44
+        },
+        {
+          "text": "হতে",
+          "start": 2.44,
+          "end": 2.6
+        },
+        {
+          "text": "পারে।",
+          "start": 2.6000001,
+          "end": 2.92
+        }
+      ]
+    },
+    {
+      "speaker": "অচেনা কণ্ঠ",
+      "id": "unknown",
+      "voice": "MAN",
+      "onscreen": false,
+      "emotions": [
+        "distant",
+        "shouting"
+      ],
+      "text": "মা!",
+      "audio": "lines/039_unknown.wav",
+      "start": 118.94,
+      "duration": 0.96,
+      "words": [
+        {
+          "text": "মা!",
+          "start": 0.11970093,
+          "end": 0.84
+        }
+      ]
+    },
+    {
+      "speaker": "ন্যারেটর",
+      "id": "narrator",
+      "voice": "NARRATOR",
+      "onscreen": false,
+      "emotions": [
+        "whispering"
+      ],
+      "text": "কে ডাকল? পরের অংশ চাইলে কমেন্টে লেখো, আলো।",
+      "audio": "lines/040_narrator.wav",
+      "start": 120.15,
+      "duration": 3.68,
+      "words": [
+        {
+          "text": "কে",
+          "start": 0.11998784,
+          "end": 0.28
+        },
+        {
+          "text": "ডাকল?",
+          "start": 0.28,
+          "end": 0.68
+        },
+        {
+          "text": "পরের",
+          "start": 1.1255766,
+          "end": 1.48
+        },
+        {
+          "text": "অংশ",
+          "start": 1.48,
+          "end": 1.72
+        },
+        {
+          "text": "চাইলে",
+          "start": 1.7200004,
+          "end": 2.04
+        },
+        {
+          "text": "কমেন্টে",
+          "start": 2.04,
+          "end": 2.44
+        },
+        {
+          "text": "লেখো,",
+          "start": 2.44,
+          "end": 2.84
+        },
+        {
+          "text": "আলো।",
+          "start": 3.2192447,
+          "end": 3.56
+        }
+      ]
+    }
+  ],
+  "number": 4,
+  "total": 124.08
+}

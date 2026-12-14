@@ -1,0 +1,29 @@
+{
+  "metadata": {
+    "soundFile": "D:\\golpo-jonaki\\public\\assets\\reel_10\\lines\\015_badal_young.wav",
+    "duration": 3.04
+  },
+  "mouthCues": [
+    { "start": 0.00, "end": 0.10, "value": "X" },
+    { "start": 0.10, "end": 0.14, "value": "B" },
+    { "start": 0.14, "end": 0.25, "value": "F" },
+    { "start": 0.25, "end": 0.33, "value": "A" },
+    { "start": 0.33, "end": 0.60, "value": "F" },
+    { "start": 0.60, "end": 0.81, "value": "B" },
+    { "start": 0.81, "end": 1.02, "value": "F" },
+    { "start": 1.02, "end": 1.09, "value": "B" },
+    { "start": 1.09, "end": 1.23, "value": "C" },
+    { "start": 1.23, "end": 1.30, "value": "B" },
+    { "start": 1.30, "end": 1.50, "value": "X" },
+    { "start": 1.50, "end": 1.55, "value": "B" },
+    { "start": 1.55, "end": 1.60, "value": "D" },
+    { "start": 1.60, "end": 1.81, "value": "B" },
+    { "start": 1.81, "end": 1.88, "value": "D" },
+    { "start": 1.88, "end": 1.96, "value": "A" },
+    { "start": 1.96, "end": 2.36, "value": "F" },
+    { "start": 2.36, "end": 2.64, "value": "B" },
+    { "start": 2.64, "end": 2.73, "value": "A" },
+    { "start": 2.73, "end": 2.92, "value": "E" },
+    { "start": 2.92, "end": 3.04, "value": "X" }
+  ]
+}

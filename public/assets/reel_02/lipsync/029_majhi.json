@@ -1,0 +1,16 @@
+{
+  "metadata": {
+    "soundFile": "D:\\golpo-jonaki\\public\\assets\\reel_02\\lines\\029_majhi.wav",
+    "duration": 1.20
+  },
+  "mouthCues": [
+    { "start": 0.00, "end": 0.07, "value": "X" },
+    { "start": 0.07, "end": 0.43, "value": "B" },
+    { "start": 0.43, "end": 0.50, "value": "E" },
+    { "start": 0.50, "end": 0.64, "value": "F" },
+    { "start": 0.64, "end": 0.85, "value": "C" },
+    { "start": 0.85, "end": 0.95, "value": "A" },
+    { "start": 0.95, "end": 1.18, "value": "B" },
+    { "start": 1.18, "end": 1.20, "value": "X" }
+  ]
+}

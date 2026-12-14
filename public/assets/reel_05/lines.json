@@ -1,0 +1,1544 @@
+{
+  "title": "ভীতু ফেলু",
+  "lines": [
+    {
+      "speaker": "ফেলু",
+      "id": "felu",
+      "voice": "BOY",
+      "onscreen": true,
+      "emotions": [
+        "screaming"
+      ],
+      "text": "বাঁচাও! সাপ! বিরাট সাপ!",
+      "audio": "lines/001_felu.wav",
+      "start": 0.0,
+      "duration": 2.32,
+      "words": [
+        {
+          "text": "বাঁচাও!",
+          "start": 0.11455494,
+          "end": 0.68
+        },
+        {
+          "text": "সাপ!",
+          "start": 0.68932974,
+          "end": 1.32
+        },
+        {
+          "text": "বিরাট",
+          "start": 1.3201382,
+          "end": 1.72
+        },
+        {
+          "text": "সাপ!",
+          "start": 1.7200007,
+          "end": 2.28
+        }
+      ]
+    },
+    {
+      "speaker": "কালু মাঝি",
+      "id": "kalu",
+      "voice": "OLD_MAN",
+      "onscreen": true,
+      "emotions": [
+        "dry"
+      ],
+      "text": "ওটা নৌকার দড়ি।",
+      "audio": "lines/002_kalu.wav",
+      "start": 2.57,
+      "duration": 1.28,
+      "words": [
+        {
+          "text": "ওটা",
+          "start": 0.1192943,
+          "end": 0.36
+        },
+        {
+          "text": "নৌকার",
+          "start": 0.36,
+          "end": 0.76
+        },
+        {
+          "text": "দড়ি।",
+          "start": 0.76,
+          "end": 1.16
+        }
+      ]
+    },
+    {
+      "speaker": "ফেলু",
+      "id": "felu",
+      "voice": "BOY",
+      "onscreen": true,
+      "emotions": [
+        "embarrassed"
+      ],
+      "text": "দড়িটার চেহারা ভালো না চাচা।",
+      "audio": "lines/003_felu.wav",
+      "start": 4.1,
+      "duration": 2.16,
+      "words": [
+        {
+          "text": "দড়িটার",
+          "start": 0.119992256,
+          "end": 0.68
+        },
+        {
+          "text": "চেহারা",
+          "start": 0.6800012,
+          "end": 1.16
+        },
+        {
+          "text": "ভালো",
+          "start": 1.1600001,
+          "end": 1.48
+        },
+        {
+          "text": "না",
+          "start": 1.48,
+          "end": 1.64
+        },
+        {
+          "text": "চাচা।",
+          "start": 1.6400001,
+          "end": 2.04
+        }
+      ]
+    },
+    {
+      "speaker": "ন্যারেটর",
+      "id": "narrator",
+      "voice": "NARRATOR",
+      "onscreen": false,
+      "emotions": [
+        "calm"
+      ],
+      "text": "১৯৭১। গ্রামের সবচেয়ে ভীতু ছেলে আজ ঘাটে এসেছে সত্যি খবর নিতে।",
+      "audio": "lines/004_narrator.wav",
+      "start": 6.51,
+      "duration": 6.24,
+      "words": [
+        {
+          "text": "১৯৭১।",
+          "start": 0.119987756,
+          "end": 1.72
+        },
+        {
+          "text": "গ্রামের",
+          "start": 2.3339198,
+          "end": 2.76
+        },
+        {
+          "text": "সবচেয়ে",
+          "start": 2.7601283,
+          "end": 3.32
+        },
+        {
+          "text": "ভীতু",
+          "start": 3.3200002,
+          "end": 3.64
+        },
+        {
+          "text": "ছেলে",
+          "start": 3.64,
+          "end": 4.12
+        },
+        {
+          "text": "আজ",
+          "start": 4.121331,
+          "end": 4.36
+        },
+        {
+          "text": "ঘাটে",
+          "start": 4.3600016,
+          "end": 4.76
+        },
+        {
+          "text": "এসেছে",
+          "start": 4.76,
+          "end": 5.16
+        },
+        {
+          "text": "সত্যি",
+          "start": 5.160019,
+          "end": 5.48
+        },
+        {
+          "text": "খবর",
+          "start": 5.48,
+          "end": 5.8
+        },
+        {
+          "text": "নিতে।",
+          "start": 5.8,
+          "end": 6.12
+        }
+      ]
+    },
+    {
+      "speaker": "কালু মাঝি",
+      "id": "kalu",
+      "voice": "OLD_MAN",
+      "onscreen": true,
+      "emotions": [
+        "suspicious"
+      ],
+      "text": "তুই ঘাটে কেন?",
+      "audio": "lines/005_kalu.wav",
+      "start": 13.0,
+      "duration": 1.12,
+      "words": [
+        {
+          "text": "তুই",
+          "start": 0.11881981,
+          "end": 0.28
+        },
+        {
+          "text": "ঘাটে",
+          "start": 0.28000012,
+          "end": 0.6
+        },
+        {
+          "text": "কেন?",
+          "start": 0.6,
+          "end": 1
+        }
+      ]
+    },
+    {
+      "speaker": "ফেলু",
+      "id": "felu",
+      "voice": "BOY",
+      "onscreen": true,
+      "emotions": [
+        "proud"
+      ],
+      "text": "টুনিরে কথা দিছি, ভাইয়ার খবর আনব।",
+      "audio": "lines/006_felu.wav",
+      "start": 14.37,
+      "duration": 2.88,
+      "words": [
+        {
+          "text": "টুনিরে",
+          "start": 0.11999851,
+          "end": 0.44
+        },
+        {
+          "text": "কথা",
+          "start": 0.44000006,
+          "end": 0.76
+        },
+        {
+          "text": "দিছি,",
+          "start": 0.76,
+          "end": 1.24
+        },
+        {
+          "text": "ভাইয়ার",
+          "start": 1.5535865,
+          "end": 2.04
+        },
+        {
+          "text": "খবর",
+          "start": 2.04,
+          "end": 2.36
+        },
+        {
+          "text": "আনব।",
+          "start": 2.3600001,
+          "end": 2.76
+        }
+      ]
+    },
+    {
+      "speaker": "কালু মাঝি",
+      "id": "kalu",
+      "voice": "OLD_MAN",
+      "onscreen": true,
+      "emotions": [
+        "amused"
+      ],
+      "text": "নৌকা বাইতে পারিস?",
+      "audio": "lines/007_kalu.wav",
+      "start": 17.5,
+      "duration": 1.28,
+      "words": [
+        {
+          "text": "নৌকা",
+          "start": 0.11986952,
+          "end": 0.44
+        },
+        {
+          "text": "বাইতে",
+          "start": 0.44,
+          "end": 0.76
+        },
+        {
+          "text": "পারিস?",
+          "start": 0.76,
+          "end": 1.16
+        }
+      ]
+    },
+    {
+      "speaker": "ফেলু",
+      "id": "felu",
+      "voice": "BOY",
+      "onscreen": true,
+      "emotions": [
+        "confident"
+      ],
+      "text": "স্বপ্নে অনেকবার বাইছি।",
+      "audio": "lines/008_felu.wav",
+      "start": 19.03,
+      "duration": 1.76,
+      "words": [
+        {
+          "text": "স্বপ্নে",
+          "start": 0.119994804,
+          "end": 0.6
+        },
+        {
+          "text": "অনেকবার",
+          "start": 0.6000007,
+          "end": 1.24
+        },
+        {
+          "text": "বাইছি।",
+          "start": 1.24,
+          "end": 1.64
+        }
+      ]
+    },
+    {
+      "speaker": "কালু মাঝি",
+      "id": "kalu",
+      "voice": "OLD_MAN",
+      "onscreen": true,
+      "emotions": [
+        "sighs"
+      ],
+      "text": "সাঁতার?",
+      "audio": "lines/009_kalu.wav",
+      "start": 21.04,
+      "duration": 0.88,
+      "words": [
+        {
+          "text": "সাঁতার?",
+          "start": 0.11952333,
+          "end": 0.76
+        }
+      ]
+    },
+    {
+      "speaker": "ফেলু",
+      "id": "felu",
+      "voice": "BOY",
+      "onscreen": true,
+      "emotions": [
+        "quietly"
+      ],
+      "text": "শুকনায় ভালো পারি।",
+      "audio": "lines/010_felu.wav",
+      "start": 22.17,
+      "duration": 1.36,
+      "words": [
+        {
+          "text": "শুকনায়",
+          "start": 0.119977534,
+          "end": 0.68
+        },
+        {
+          "text": "ভালো",
+          "start": 0.68,
+          "end": 0.92
+        },
+        {
+          "text": "পারি।",
+          "start": 0.92,
+          "end": 1.24
+        }
+      ]
+    },
+    {
+      "speaker": "ময়না",
+      "id": "moyna",
+      "voice": "GIRL",
+      "onscreen": true,
+      "emotions": [
+        "innocent"
+      ],
+      "text": "ভাইয়া, তুমি আমাদের ওপারে নিবা?",
+      "audio": "lines/011_moyna.wav",
+      "start": 23.78,
+      "duration": 2.32,
+      "words": [
+        {
+          "text": "ভাইয়া,",
+          "start": 0.11998738,
+          "end": 0.68
+        },
+        {
+          "text": "তুমি",
+          "start": 0.90223515,
+          "end": 1.16
+        },
+        {
+          "text": "আমাদের",
+          "start": 1.16,
+          "end": 1.48
+        },
+        {
+          "text": "ওপারে",
+          "start": 1.48,
+          "end": 1.8
+        },
+        {
+          "text": "নিবা?",
+          "start": 1.8,
+          "end": 2.2
+        }
+      ]
+    },
+    {
+      "speaker": "ফেলু",
+      "id": "felu",
+      "voice": "BOY",
+      "onscreen": true,
+      "emotions": [
+        "nervous"
+      ],
+      "text": "আমি? আমারে কে নিবে সেটাই ঠিক নাই।",
+      "audio": "lines/012_felu.wav",
+      "start": 26.35,
+      "duration": 2.96,
+      "words": [
+        {
+          "text": "আমি?",
+          "start": 0.11999807,
+          "end": 0.68
+        },
+        {
+          "text": "আমারে",
+          "start": 1.1196424,
+          "end": 1.48
+        },
+        {
+          "text": "কে",
+          "start": 1.4800628,
+          "end": 1.72
+        },
+        {
+          "text": "নিবে",
+          "start": 1.72,
+          "end": 2.04
+        },
+        {
+          "text": "সেটাই",
+          "start": 2.04,
+          "end": 2.36
+        },
+        {
+          "text": "ঠিক",
+          "start": 2.3600004,
+          "end": 2.68
+        },
+        {
+          "text": "নাই।",
+          "start": 2.68,
+          "end": 2.84
+        }
+      ]
+    },
+    {
+      "speaker": "ময়না",
+      "id": "moyna",
+      "voice": "GIRL",
+      "onscreen": true,
+      "emotions": [
+        "sad"
+      ],
+      "text": "আমাদের ঘর আর নাই।",
+      "audio": "lines/013_moyna.wav",
+      "start": 29.56,
+      "duration": 1.52,
+      "words": [
+        {
+          "text": "আমাদের",
+          "start": 0.11997081,
+          "end": 0.52
+        },
+        {
+          "text": "ঘর",
+          "start": 0.52000016,
+          "end": 0.92
+        },
+        {
+          "text": "আর",
+          "start": 1,
+          "end": 1
+        },
+        {
+          "text": "নাই।",
+          "start": 1.0000001,
+          "end": 1.4
+        }
+      ]
+    },
+    {
+      "speaker": "ফেলু",
+      "id": "felu",
+      "voice": "BOY",
+      "onscreen": true,
+      "emotions": [
+        "long pause",
+        "softly"
+      ],
+      "text": "পুতুলটার নাম কী?",
+      "audio": "lines/014_felu.wav",
+      "start": 31.33,
+      "duration": 1.6,
+      "words": [
+        {
+          "text": "পুতুলটার",
+          "start": 0.119806215,
+          "end": 0.68
+        },
+        {
+          "text": "নাম",
+          "start": 0.68000025,
+          "end": 1.08
+        },
+        {
+          "text": "কী?",
+          "start": 1.0933567,
+          "end": 1.48
+        }
+      ]
+    },
+    {
+      "speaker": "ময়না",
+      "id": "moyna",
+      "voice": "GIRL",
+      "onscreen": true,
+      "emotions": [
+        "softly"
+      ],
+      "text": "সাহসী।",
+      "audio": "lines/015_moyna.wav",
+      "start": 33.18,
+      "duration": 0.88,
+      "words": [
+        {
+          "text": "সাহসী।",
+          "start": 0.11986871,
+          "end": 0.76
+        }
+      ]
+    },
+    {
+      "speaker": "কালু মাঝি",
+      "id": "kalu",
+      "voice": "OLD_MAN",
+      "onscreen": true,
+      "emotions": [
+        "urgent"
+      ],
+      "text": "আমার হাত কাটছে। আজ বৈঠা ধরতে পারব না।",
+      "audio": "lines/016_kalu.wav",
+      "start": 34.31,
+      "duration": 3.28,
+      "words": [
+        {
+          "text": "আমার",
+          "start": 0.11999199,
+          "end": 0.36
+        },
+        {
+          "text": "হাত",
+          "start": 0.36,
+          "end": 0.6
+        },
+        {
+          "text": "কাটছে।",
+          "start": 0.60000014,
+          "end": 1.16
+        },
+        {
+          "text": "আজ",
+          "start": 1.9433312,
+          "end": 2.12
+        },
+        {
+          "text": "বৈঠা",
+          "start": 2.1200001,
+          "end": 2.36
+        },
+        {
+          "text": "ধরতে",
+          "start": 2.3600001,
+          "end": 2.68
+        },
+        {
+          "text": "পারব",
+          "start": 2.68,
+          "end": 3
+        },
+        {
+          "text": "না।",
+          "start": 3,
+          "end": 3.16
+        }
+      ]
+    },
+    {
+      "speaker": "ফেলু",
+      "id": "felu",
+      "voice": "BOY",
+      "onscreen": true,
+      "emotions": [
+        "panicking"
+      ],
+      "text": "তাহলে কাল যাই?",
+      "audio": "lines/017_felu.wav",
+      "start": 37.84,
+      "duration": 1.12,
+      "words": [
+        {
+          "text": "তাহলে",
+          "start": 0.11992416,
+          "end": 0.44
+        },
+        {
+          "text": "কাল",
+          "start": 0.44,
+          "end": 0.6
+        },
+        {
+          "text": "যাই?",
+          "start": 0.6,
+          "end": 1
+        }
+      ]
+    },
+    {
+      "speaker": "কালু মাঝি",
+      "id": "kalu",
+      "voice": "OLD_MAN",
+      "onscreen": true,
+      "emotions": [
+        "serious"
+      ],
+      "text": "কাল ওরা এখানে থাকতে পারবে না।",
+      "audio": "lines/018_kalu.wav",
+      "start": 39.21,
+      "duration": 2.0,
+      "words": [
+        {
+          "text": "কাল",
+          "start": 0.11975646,
+          "end": 0.52
+        },
+        {
+          "text": "ওরা",
+          "start": 0.52,
+          "end": 0.68
+        },
+        {
+          "text": "এখানে",
+          "start": 0.68,
+          "end": 1
+        },
+        {
+          "text": "থাকতে",
+          "start": 1.0000001,
+          "end": 1.32
+        },
+        {
+          "text": "পারবে",
+          "start": 1.32,
+          "end": 1.64
+        },
+        {
+          "text": "না।",
+          "start": 1.64,
+          "end": 1.88
+        }
+      ]
+    },
+    {
+      "speaker": "ফেলু",
+      "id": "felu",
+      "voice": "BOY",
+      "onscreen": true,
+      "emotions": [
+        "whispering"
+      ],
+      "text": "ফেলু, তুই পারবি না। তুই ব্যাঙ দেখলেও লাফাস।",
+      "audio": "lines/019_felu.wav",
+      "start": 41.46,
+      "duration": 3.36,
+      "words": [
+        {
+          "text": "ফেলু,",
+          "start": 0.11999231,
+          "end": 0.52
+        },
+        {
+          "text": "তুই",
+          "start": 0.73713917,
+          "end": 1
+        },
+        {
+          "text": "পারবি",
+          "start": 1,
+          "end": 1.32
+        },
+        {
+          "text": "না।",
+          "start": 1.32,
+          "end": 1.48
+        },
+        {
+          "text": "তুই",
+          "start": 1.8560231,
+          "end": 1.96
+        },
+        {
+          "text": "ব্যাঙ",
+          "start": 1.96,
+          "end": 2.28
+        },
+        {
+          "text": "দেখলেও",
+          "start": 2.2800007,
+          "end": 2.68
+        },
+        {
+          "text": "লাফাস।",
+          "start": 2.68,
+          "end": 3.24
+        }
+      ]
+    },
+    {
+      "speaker": "ময়না",
+      "id": "moyna",
+      "voice": "GIRL",
+      "onscreen": true,
+      "emotions": [
+        "gently"
+      ],
+      "text": "ভয় লাগলে সাহসীরে ধরো।",
+      "audio": "lines/020_moyna.wav",
+      "start": 45.07,
+      "duration": 1.84,
+      "words": [
+        {
+          "text": "ভয়",
+          "start": 0.119953506,
+          "end": 0.44
+        },
+        {
+          "text": "লাগলে",
+          "start": 0.44,
+          "end": 0.84
+        },
+        {
+          "text": "সাহসীরে",
+          "start": 0.8400002,
+          "end": 1.4
+        },
+        {
+          "text": "ধরো।",
+          "start": 1.4,
+          "end": 1.72
+        }
+      ]
+    },
+    {
+      "speaker": "ফেলু",
+      "id": "felu",
+      "voice": "BOY",
+      "onscreen": true,
+      "emotions": [
+        "trembling"
+      ],
+      "text": "দাও। শুধু একটু ধার।",
+      "audio": "lines/021_felu.wav",
+      "start": 47.16,
+      "duration": 1.92,
+      "words": [
+        {
+          "text": "দাও।",
+          "start": 0.11994862,
+          "end": 0.44
+        },
+        {
+          "text": "শুধু",
+          "start": 0.8071012,
+          "end": 1.24
+        },
+        {
+          "text": "একটু",
+          "start": 1.2400001,
+          "end": 1.48
+        },
+        {
+          "text": "ধার।",
+          "start": 1.48,
+          "end": 1.8
+        }
+      ]
+    },
+    {
+      "speaker": "কালু মাঝি",
+      "id": "kalu",
+      "voice": "OLD_MAN",
+      "onscreen": true,
+      "emotions": [
+        "steady"
+      ],
+      "text": "সামনে তাকা। পানি দেখবি না, ওপার দেখবি।",
+      "audio": "lines/022_kalu.wav",
+      "start": 49.33,
+      "duration": 3.12,
+      "words": [
+        {
+          "text": "সামনে",
+          "start": 0.11997076,
+          "end": 0.52
+        },
+        {
+          "text": "তাকা।",
+          "start": 0.52000004,
+          "end": 1
+        },
+        {
+          "text": "পানি",
+          "start": 1.2644908,
+          "end": 1.56
+        },
+        {
+          "text": "দেখবি",
+          "start": 1.56,
+          "end": 1.88
+        },
+        {
+          "text": "না,",
+          "start": 1.88,
+          "end": 2.12
+        },
+        {
+          "text": "ওপার",
+          "start": 2.2712498,
+          "end": 2.6
+        },
+        {
+          "text": "দেখবি।",
+          "start": 2.6,
+          "end": 3
+        }
+      ]
+    },
+    {
+      "speaker": "ফেলু",
+      "id": "felu",
+      "voice": "BOY",
+      "onscreen": true,
+      "emotions": [
+        "straining"
+      ],
+      "text": "হেইও! নৌকা ঘুরতেছে কেন?",
+      "audio": "lines/023_felu.wav",
+      "start": 52.7,
+      "duration": 2.0,
+      "words": [
+        {
+          "text": "হেইও!",
+          "start": 0.119890444,
+          "end": 0.52
+        },
+        {
+          "text": "নৌকা",
+          "start": 0.8082806,
+          "end": 1.16
+        },
+        {
+          "text": "ঘুরতেছে",
+          "start": 1.1600001,
+          "end": 1.48
+        },
+        {
+          "text": "কেন?",
+          "start": 1.4800249,
+          "end": 1.88
+        }
+      ]
+    },
+    {
+      "speaker": "কালু মাঝি",
+      "id": "kalu",
+      "voice": "OLD_MAN",
+      "onscreen": true,
+      "emotions": [
+        "annoyed"
+      ],
+      "text": "এক দিকে বাইলে ঘুরবেই।",
+      "audio": "lines/024_kalu.wav",
+      "start": 54.95,
+      "duration": 1.52,
+      "words": [
+        {
+          "text": "এক",
+          "start": 0.11989618,
+          "end": 0.28
+        },
+        {
+          "text": "দিকে",
+          "start": 0.28000003,
+          "end": 0.52
+        },
+        {
+          "text": "বাইলে",
+          "start": 0.52,
+          "end": 0.84
+        },
+        {
+          "text": "ঘুরবেই।",
+          "start": 0.84000003,
+          "end": 1.4
+        }
+      ]
+    },
+    {
+      "speaker": "ফেলু",
+      "id": "felu",
+      "voice": "BOY",
+      "onscreen": true,
+      "emotions": [
+        "screaming"
+      ],
+      "text": "চাচা! দূরে আলো!",
+      "audio": "lines/025_felu.wav",
+      "start": 56.72,
+      "duration": 1.76,
+      "words": [
+        {
+          "text": "চাচা!",
+          "start": 0.11998557,
+          "end": 0.68
+        },
+        {
+          "text": "দূরে",
+          "start": 0.8863878,
+          "end": 1.32
+        },
+        {
+          "text": "আলো!",
+          "start": 1.32,
+          "end": 1.64
+        }
+      ]
+    },
+    {
+      "speaker": "কালু মাঝি",
+      "id": "kalu",
+      "voice": "OLD_MAN",
+      "onscreen": true,
+      "emotions": [
+        "whispering"
+      ],
+      "text": "চুপ। মাথা নিচে।",
+      "audio": "lines/026_kalu.wav",
+      "start": 58.73,
+      "duration": 1.44,
+      "words": [
+        {
+          "text": "চুপ।",
+          "start": 0.11976824,
+          "end": 0.6
+        },
+        {
+          "text": "মাথা",
+          "start": 0.78039885,
+          "end": 1.08
+        },
+        {
+          "text": "নিচে।",
+          "start": 1.08,
+          "end": 1.32
+        }
+      ]
+    },
+    {
+      "speaker": "ফেলু",
+      "id": "felu",
+      "voice": "BOY",
+      "onscreen": true,
+      "emotions": [
+        "whispering",
+        "trembling"
+      ],
+      "text": "ময়না, কাঁদবা না। আমি কাঁদতেছি, ওইটাই যথেষ্ট।",
+      "audio": "lines/027_felu.wav",
+      "start": 60.42,
+      "duration": 3.84,
+      "words": [
+        {
+          "text": "ময়না,",
+          "start": 0.11999497,
+          "end": 0.68
+        },
+        {
+          "text": "কাঁদবা",
+          "start": 0.90964586,
+          "end": 1.32
+        },
+        {
+          "text": "না।",
+          "start": 1.32,
+          "end": 1.48
+        },
+        {
+          "text": "আমি",
+          "start": 1.7975667,
+          "end": 2.04
+        },
+        {
+          "text": "কাঁদতেছি,",
+          "start": 2.0400002,
+          "end": 2.68
+        },
+        {
+          "text": "ওইটাই",
+          "start": 2.8749382,
+          "end": 3.16
+        },
+        {
+          "text": "যথেষ্ট।",
+          "start": 3.1600006,
+          "end": 3.72
+        }
+      ]
+    },
+    {
+      "speaker": "ময়না",
+      "id": "moyna",
+      "voice": "GIRL",
+      "onscreen": true,
+      "emotions": [
+        "whispering"
+      ],
+      "text": "ভাইয়া, তুমি থামবা না তো?",
+      "audio": "lines/028_moyna.wav",
+      "start": 64.51,
+      "duration": 2.24,
+      "words": [
+        {
+          "text": "ভাইয়া,",
+          "start": 0.119983815,
+          "end": 0.76
+        },
+        {
+          "text": "তুমি",
+          "start": 1.0375978,
+          "end": 1.32
+        },
+        {
+          "text": "থামবা",
+          "start": 1.3200002,
+          "end": 1.64
+        },
+        {
+          "text": "না",
+          "start": 1.64,
+          "end": 1.8
+        },
+        {
+          "text": "তো?",
+          "start": 1.8000007,
+          "end": 2.12
+        }
+      ]
+    },
+    {
+      "speaker": "ফেলু",
+      "id": "felu",
+      "voice": "BOY",
+      "onscreen": true,
+      "emotions": [
+        "determined"
+      ],
+      "text": "না। এই একবার না।",
+      "audio": "lines/029_felu.wav",
+      "start": 67.0,
+      "duration": 2.08,
+      "words": [
+        {
+          "text": "না।",
+          "start": 0.11999317,
+          "end": 0.44
+        },
+        {
+          "text": "এই",
+          "start": 0.96584165,
+          "end": 1.32
+        },
+        {
+          "text": "একবার",
+          "start": 1.32,
+          "end": 1.64
+        },
+        {
+          "text": "না।",
+          "start": 1.6400002,
+          "end": 1.96
+        }
+      ]
+    },
+    {
+      "speaker": "কালু মাঝি",
+      "id": "kalu",
+      "voice": "OLD_MAN",
+      "onscreen": true,
+      "emotions": [
+        "relieved"
+      ],
+      "text": "পাড় আইসা গেছে।",
+      "audio": "lines/030_kalu.wav",
+      "start": 69.33,
+      "duration": 1.12,
+      "words": [
+        {
+          "text": "পাড়",
+          "start": 0.11606457,
+          "end": 0.44
+        },
+        {
+          "text": "আইসা",
+          "start": 0.44,
+          "end": 0.6
+        },
+        {
+          "text": "গেছে।",
+          "start": 0.6,
+          "end": 1
+        }
+      ]
+    },
+    {
+      "speaker": "ফেলু",
+      "id": "felu",
+      "voice": "BOY",
+      "onscreen": true,
+      "emotions": [
+        "surprised"
+      ],
+      "text": "আমি পারছি? চাচা, আমি পারছি!",
+      "audio": "lines/031_felu.wav",
+      "start": 70.7,
+      "duration": 2.96,
+      "words": [
+        {
+          "text": "আমি",
+          "start": 0.119991064,
+          "end": 0.36
+        },
+        {
+          "text": "পারছি?",
+          "start": 0.36000004,
+          "end": 0.92
+        },
+        {
+          "text": "চাচা,",
+          "start": 1.4151591,
+          "end": 1.88
+        },
+        {
+          "text": "আমি",
+          "start": 2.0371933,
+          "end": 2.2
+        },
+        {
+          "text": "পারছি!",
+          "start": 2.2,
+          "end": 2.84
+        }
+      ]
+    },
+    {
+      "speaker": "কালু মাঝি",
+      "id": "kalu",
+      "voice": "OLD_MAN",
+      "onscreen": true,
+      "emotions": [
+        "chuckles"
+      ],
+      "text": "হ। আমার হাতও ভালো হইয়া গেছে।",
+      "audio": "lines/032_kalu.wav",
+      "start": 73.91,
+      "duration": 3.12,
+      "words": [
+        {
+          "text": "হ।",
+          "start": 0.76,
+          "end": 1.08
+        },
+        {
+          "text": "আমার",
+          "start": 1.4797686,
+          "end": 1.72
+        },
+        {
+          "text": "হাতও",
+          "start": 1.7200003,
+          "end": 2.12
+        },
+        {
+          "text": "ভালো",
+          "start": 2.12,
+          "end": 2.36
+        },
+        {
+          "text": "হইয়া",
+          "start": 2.36,
+          "end": 2.6
+        },
+        {
+          "text": "গেছে।",
+          "start": 2.6,
+          "end": 3
+        }
+      ]
+    },
+    {
+      "speaker": "ফেলু",
+      "id": "felu",
+      "voice": "BOY",
+      "onscreen": true,
+      "emotions": [
+        "shocked"
+      ],
+      "text": "হাত কাটে নাই?",
+      "audio": "lines/033_felu.wav",
+      "start": 77.28,
+      "duration": 1.04,
+      "words": [
+        {
+          "text": "হাত",
+          "start": 0.11985546,
+          "end": 0.44
+        },
+        {
+          "text": "কাটে",
+          "start": 0.44,
+          "end": 0.6
+        },
+        {
+          "text": "নাই?",
+          "start": 0.6,
+          "end": 0.92
+        }
+      ]
+    },
+    {
+      "speaker": "কালু মাঝি",
+      "id": "kalu",
+      "voice": "OLD_MAN",
+      "onscreen": true,
+      "emotions": [
+        "warmly"
+      ],
+      "text": "কাটছে, একটুখানি। তোর ভয় কাটানো বেশি দরকার ছিল।",
+      "audio": "lines/034_kalu.wav",
+      "start": 78.57,
+      "duration": 3.6,
+      "words": [
+        {
+          "text": "কাটছে,",
+          "start": 0.119869664,
+          "end": 0.6
+        },
+        {
+          "text": "একটুখানি।",
+          "start": 0.8361229,
+          "end": 1.48
+        },
+        {
+          "text": "তোর",
+          "start": 1.8053147,
+          "end": 2.04
+        },
+        {
+          "text": "ভয়",
+          "start": 2.04,
+          "end": 2.28
+        },
+        {
+          "text": "কাটানো",
+          "start": 2.28,
+          "end": 2.6
+        },
+        {
+          "text": "বেশি",
+          "start": 2.6,
+          "end": 2.84
+        },
+        {
+          "text": "দরকার",
+          "start": 2.84,
+          "end": 3.16
+        },
+        {
+          "text": "ছিল।",
+          "start": 3.16,
+          "end": 3.48
+        }
+      ]
+    },
+    {
+      "speaker": "ময়না",
+      "id": "moyna",
+      "voice": "GIRL",
+      "onscreen": true,
+      "emotions": [
+        "sweetly"
+      ],
+      "text": "সাহসীরে রাখো।",
+      "audio": "lines/035_moyna.wav",
+      "start": 82.42,
+      "duration": 1.12,
+      "words": [
+        {
+          "text": "সাহসীরে",
+          "start": 0.046160202,
+          "end": 0.68
+        },
+        {
+          "text": "রাখো।",
+          "start": 0.68,
+          "end": 1
+        }
+      ]
+    },
+    {
+      "speaker": "ফেলু",
+      "id": "felu",
+      "voice": "BOY",
+      "onscreen": true,
+      "emotions": [
+        "emotional"
+      ],
+      "text": "না, তুমি রাখো। আমি আমারটা পাইছি।",
+      "audio": "lines/036_felu.wav",
+      "start": 83.79,
+      "duration": 2.64,
+      "words": [
+        {
+          "text": "না,",
+          "start": 0.11999565,
+          "end": 0.44
+        },
+        {
+          "text": "তুমি",
+          "start": 0.6634315,
+          "end": 0.84
+        },
+        {
+          "text": "রাখো।",
+          "start": 0.84,
+          "end": 1.24
+        },
+        {
+          "text": "আমি",
+          "start": 1.5767202,
+          "end": 1.8
+        },
+        {
+          "text": "আমারটা",
+          "start": 1.8000001,
+          "end": 2.2
+        },
+        {
+          "text": "পাইছি।",
+          "start": 2.2,
+          "end": 2.6
+        }
+      ]
+    },
+    {
+      "speaker": "ন্যারেটর",
+      "id": "narrator",
+      "voice": "NARRATOR",
+      "onscreen": false,
+      "emotions": [
+        "inspiring"
+      ],
+      "text": "সাহস মানে ভয় না থাকা না। ভয় নিয়েও বৈঠা ধরে রাখা।",
+      "audio": "lines/037_narrator.wav",
+      "start": 86.68,
+      "duration": 4.16,
+      "words": [
+        {
+          "text": "সাহস",
+          "start": 0.11999409,
+          "end": 0.68
+        },
+        {
+          "text": "মানে",
+          "start": 0.68,
+          "end": 1
+        },
+        {
+          "text": "ভয়",
+          "start": 1.0000054,
+          "end": 1.32
+        },
+        {
+          "text": "না",
+          "start": 1.32,
+          "end": 1.48
+        },
+        {
+          "text": "থাকা",
+          "start": 1.48,
+          "end": 1.8
+        },
+        {
+          "text": "না।",
+          "start": 1.8,
+          "end": 1.96
+        },
+        {
+          "text": "ভয়",
+          "start": 2.362166,
+          "end": 2.76
+        },
+        {
+          "text": "নিয়েও",
+          "start": 2.76,
+          "end": 3.08
+        },
+        {
+          "text": "বৈঠা",
+          "start": 3.08,
+          "end": 3.4
+        },
+        {
+          "text": "ধরে",
+          "start": 3.4,
+          "end": 3.64
+        },
+        {
+          "text": "রাখা।",
+          "start": 3.64,
+          "end": 4.04
+        }
+      ]
+    },
+    {
+      "speaker": "ফেলু",
+      "id": "felu",
+      "voice": "BOY",
+      "onscreen": true,
+      "emotions": [
+        "playful"
+      ],
+      "text": "চাচা, ফেরার সময় আপনি বাইবেন কিন্তু।",
+      "audio": "lines/038_felu.wav",
+      "start": 91.09,
+      "duration": 3.2,
+      "words": [
+        {
+          "text": "চাচা,",
+          "start": 0.11999498,
+          "end": 0.76
+        },
+        {
+          "text": "ফেরার",
+          "start": 1.1509862,
+          "end": 1.48
+        },
+        {
+          "text": "সময়",
+          "start": 1.480001,
+          "end": 1.88
+        },
+        {
+          "text": "আপনি",
+          "start": 1.8800004,
+          "end": 2.12
+        },
+        {
+          "text": "বাইবেন",
+          "start": 2.1200001,
+          "end": 2.6
+        },
+        {
+          "text": "কিন্তু।",
+          "start": 2.6000197,
+          "end": 3.08
+        }
+      ]
+    },
+    {
+      "speaker": "ন্যারেটর",
+      "id": "narrator",
+      "voice": "NARRATOR",
+      "onscreen": false,
+      "emotions": [
+        "warmly"
+      ],
+      "text": "কোন ভয়টা তুমি আজ পার হবে? কমেন্টে লেখো।",
+      "audio": "lines/039_narrator.wav",
+      "start": 94.54,
+      "duration": 3.04,
+      "words": [
+        {
+          "text": "কোন",
+          "start": 0.119990274,
+          "end": 0.44
+        },
+        {
+          "text": "ভয়টা",
+          "start": 0.44000003,
+          "end": 0.76
+        },
+        {
+          "text": "তুমি",
+          "start": 0.76,
+          "end": 1
+        },
+        {
+          "text": "আজ",
+          "start": 1,
+          "end": 1.16
+        },
+        {
+          "text": "পার",
+          "start": 1.1918784,
+          "end": 1.48
+        },
+        {
+          "text": "হবে?",
+          "start": 1.48,
+          "end": 1.72
+        },
+        {
+          "text": "কমেন্টে",
+          "start": 2.1670096,
+          "end": 2.6
+        },
+        {
+          "text": "লেখো।",
+          "start": 2.6,
+          "end": 3
+        }
+      ]
+    }
+  ],
+  "number": 5,
+  "total": 97.83
+}

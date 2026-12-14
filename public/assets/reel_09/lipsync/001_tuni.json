@@ -1,0 +1,27 @@
+{
+  "metadata": {
+    "soundFile": "D:\\golpo-jonaki\\public\\assets\\reel_09\\lines\\001_tuni.wav",
+    "duration": 2.56
+  },
+  "mouthCues": [
+    { "start": 0.00, "end": 0.09, "value": "X" },
+    { "start": 0.09, "end": 0.15, "value": "B" },
+    { "start": 0.15, "end": 0.27, "value": "C" },
+    { "start": 0.27, "end": 0.68, "value": "F" },
+    { "start": 0.68, "end": 0.77, "value": "D" },
+    { "start": 0.77, "end": 0.81, "value": "C" },
+    { "start": 0.81, "end": 0.89, "value": "A" },
+    { "start": 0.89, "end": 1.00, "value": "H" },
+    { "start": 1.00, "end": 1.07, "value": "C" },
+    { "start": 1.07, "end": 1.14, "value": "B" },
+    { "start": 1.14, "end": 1.35, "value": "F" },
+    { "start": 1.35, "end": 1.42, "value": "B" },
+    { "start": 1.42, "end": 1.50, "value": "A" },
+    { "start": 1.50, "end": 1.77, "value": "B" },
+    { "start": 1.77, "end": 1.91, "value": "C" },
+    { "start": 1.91, "end": 1.98, "value": "B" },
+    { "start": 1.98, "end": 2.19, "value": "F" },
+    { "start": 2.19, "end": 2.47, "value": "B" },
+    { "start": 2.47, "end": 2.56, "value": "X" }
+  ]
+}

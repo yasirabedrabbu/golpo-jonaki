@@ -1,0 +1,12 @@
+{
+  "metadata": {
+    "soundFile": "D:\\golpo-jonaki\\public\\assets\\reel_05\\lines\\015_moyna.wav",
+    "duration": 0.88
+  },
+  "mouthCues": [
+    { "start": 0.00, "end": 0.12, "value": "X" },
+    { "start": 0.12, "end": 0.46, "value": "F" },
+    { "start": 0.46, "end": 0.81, "value": "B" },
+    { "start": 0.81, "end": 0.88, "value": "X" }
+  ]
+}

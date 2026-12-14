@@ -1,0 +1,28 @@
+{
+  "metadata": {
+    "soundFile": "D:\\golpo-jonaki\\public\\assets\\reel_07\\lines\\033_kalu_old.wav",
+    "duration": 3.12
+  },
+  "mouthCues": [
+    { "start": 0.00, "end": 0.08, "value": "X" },
+    { "start": 0.08, "end": 0.27, "value": "B" },
+    { "start": 0.27, "end": 0.34, "value": "F" },
+    { "start": 0.34, "end": 0.48, "value": "E" },
+    { "start": 0.48, "end": 0.62, "value": "F" },
+    { "start": 0.62, "end": 1.43, "value": "X" },
+    { "start": 1.43, "end": 1.51, "value": "B" },
+    { "start": 1.51, "end": 1.65, "value": "G" },
+    { "start": 1.65, "end": 1.72, "value": "B" },
+    { "start": 1.72, "end": 1.80, "value": "A" },
+    { "start": 1.80, "end": 1.94, "value": "C" },
+    { "start": 1.94, "end": 2.15, "value": "B" },
+    { "start": 2.15, "end": 2.22, "value": "C" },
+    { "start": 2.22, "end": 2.29, "value": "F" },
+    { "start": 2.29, "end": 2.36, "value": "C" },
+    { "start": 2.36, "end": 2.44, "value": "A" },
+    { "start": 2.44, "end": 2.52, "value": "E" },
+    { "start": 2.52, "end": 2.66, "value": "F" },
+    { "start": 2.66, "end": 3.01, "value": "B" },
+    { "start": 3.01, "end": 3.12, "value": "X" }
+  ]
+}

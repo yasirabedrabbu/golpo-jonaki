@@ -1,0 +1,30 @@
+{
+  "metadata": {
+    "soundFile": "D:\\golpo-jonaki\\public\\assets\\reel_12\\lines\\026_mitu.wav",
+    "duration": 2.80
+  },
+  "mouthCues": [
+    { "start": 0.00, "end": 0.11, "value": "X" },
+    { "start": 0.11, "end": 0.16, "value": "B" },
+    { "start": 0.16, "end": 0.20, "value": "E" },
+    { "start": 0.20, "end": 0.27, "value": "F" },
+    { "start": 0.27, "end": 0.34, "value": "G" },
+    { "start": 0.34, "end": 0.55, "value": "B" },
+    { "start": 0.55, "end": 0.62, "value": "C" },
+    { "start": 0.62, "end": 0.76, "value": "F" },
+    { "start": 0.76, "end": 1.11, "value": "B" },
+    { "start": 1.11, "end": 1.25, "value": "C" },
+    { "start": 1.25, "end": 1.35, "value": "A" },
+    { "start": 1.35, "end": 1.40, "value": "C" },
+    { "start": 1.40, "end": 1.59, "value": "B" },
+    { "start": 1.59, "end": 1.72, "value": "X" },
+    { "start": 1.72, "end": 1.80, "value": "B" },
+    { "start": 1.80, "end": 2.01, "value": "C" },
+    { "start": 2.01, "end": 2.15, "value": "D" },
+    { "start": 2.15, "end": 2.22, "value": "C" },
+    { "start": 2.22, "end": 2.31, "value": "A" },
+    { "start": 2.31, "end": 2.56, "value": "F" },
+    { "start": 2.56, "end": 2.70, "value": "B" },
+    { "start": 2.70, "end": 2.80, "value": "X" }
+  ]
+}

@@ -1,0 +1,22 @@
+{
+  "metadata": {
+    "soundFile": "D:\\golpo-jonaki\\public\\assets\\reel_10\\lines\\021_golu.wav",
+    "duration": 2.32
+  },
+  "mouthCues": [
+    { "start": 0.00, "end": 0.11, "value": "X" },
+    { "start": 0.11, "end": 0.16, "value": "B" },
+    { "start": 0.16, "end": 0.33, "value": "D" },
+    { "start": 0.33, "end": 0.37, "value": "E" },
+    { "start": 0.37, "end": 1.05, "value": "F" },
+    { "start": 1.05, "end": 1.12, "value": "B" },
+    { "start": 1.12, "end": 1.44, "value": "X" },
+    { "start": 1.44, "end": 1.49, "value": "B" },
+    { "start": 1.49, "end": 1.53, "value": "G" },
+    { "start": 1.53, "end": 1.60, "value": "B" },
+    { "start": 1.60, "end": 1.81, "value": "E" },
+    { "start": 1.81, "end": 1.88, "value": "B" },
+    { "start": 1.88, "end": 2.23, "value": "F" },
+    { "start": 2.23, "end": 2.32, "value": "X" }
+  ]
+}

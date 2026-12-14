@@ -1,0 +1,15 @@
+{
+  "metadata": {
+    "soundFile": "D:\\golpo-jonaki\\public\\assets\\reel_11\\lines\\024_laddu.wav",
+    "duration": 1.20
+  },
+  "mouthCues": [
+    { "start": 0.00, "end": 0.09, "value": "X" },
+    { "start": 0.09, "end": 0.36, "value": "F" },
+    { "start": 0.36, "end": 0.44, "value": "A" },
+    { "start": 0.44, "end": 0.71, "value": "F" },
+    { "start": 0.71, "end": 0.79, "value": "A" },
+    { "start": 0.79, "end": 1.09, "value": "C" },
+    { "start": 1.09, "end": 1.20, "value": "X" }
+  ]
+}

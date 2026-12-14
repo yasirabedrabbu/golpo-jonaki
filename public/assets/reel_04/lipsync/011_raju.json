@@ -1,0 +1,27 @@
+{
+  "metadata": {
+    "soundFile": "D:\\golpo-jonaki\\public\\assets\\reel_04\\lines\\011_raju.wav",
+    "duration": 2.40
+  },
+  "mouthCues": [
+    { "start": 0.00, "end": 0.10, "value": "X" },
+    { "start": 0.10, "end": 0.15, "value": "B" },
+    { "start": 0.15, "end": 0.34, "value": "C" },
+    { "start": 0.34, "end": 0.41, "value": "B" },
+    { "start": 0.41, "end": 0.48, "value": "C" },
+    { "start": 0.48, "end": 0.56, "value": "A" },
+    { "start": 0.56, "end": 0.71, "value": "E" },
+    { "start": 0.71, "end": 0.78, "value": "B" },
+    { "start": 0.78, "end": 1.04, "value": "A" },
+    { "start": 1.04, "end": 1.29, "value": "F" },
+    { "start": 1.29, "end": 1.46, "value": "A" },
+    { "start": 1.46, "end": 1.69, "value": "B" },
+    { "start": 1.69, "end": 1.78, "value": "D" },
+    { "start": 1.78, "end": 1.82, "value": "C" },
+    { "start": 1.82, "end": 1.90, "value": "A" },
+    { "start": 1.90, "end": 1.97, "value": "B" },
+    { "start": 1.97, "end": 2.17, "value": "C" },
+    { "start": 2.17, "end": 2.31, "value": "B" },
+    { "start": 2.31, "end": 2.40, "value": "X" }
+  ]
+}

@@ -1,0 +1,34 @@
+{
+  "metadata": {
+    "soundFile": "D:\\golpo-jonaki\\public\\assets\\reel_11\\lines\\010_laddu.wav",
+    "duration": 4.00
+  },
+  "mouthCues": [
+    { "start": 0.00, "end": 0.11, "value": "X" },
+    { "start": 0.11, "end": 0.29, "value": "B" },
+    { "start": 0.29, "end": 0.43, "value": "F" },
+    { "start": 0.43, "end": 0.50, "value": "B" },
+    { "start": 0.50, "end": 0.57, "value": "F" },
+    { "start": 0.57, "end": 0.64, "value": "E" },
+    { "start": 0.64, "end": 0.71, "value": "F" },
+    { "start": 0.71, "end": 0.92, "value": "B" },
+    { "start": 0.92, "end": 1.06, "value": "C" },
+    { "start": 1.06, "end": 1.50, "value": "B" },
+    { "start": 1.50, "end": 1.54, "value": "D" },
+    { "start": 1.54, "end": 1.89, "value": "B" },
+    { "start": 1.89, "end": 1.99, "value": "A" },
+    { "start": 1.99, "end": 2.20, "value": "B" },
+    { "start": 2.20, "end": 2.41, "value": "E" },
+    { "start": 2.41, "end": 2.62, "value": "F" },
+    { "start": 2.62, "end": 2.76, "value": "C" },
+    { "start": 2.76, "end": 2.83, "value": "E" },
+    { "start": 2.83, "end": 2.90, "value": "B" },
+    { "start": 2.90, "end": 3.10, "value": "X" },
+    { "start": 3.10, "end": 3.34, "value": "B" },
+    { "start": 3.34, "end": 3.48, "value": "D" },
+    { "start": 3.48, "end": 3.55, "value": "B" },
+    { "start": 3.55, "end": 3.69, "value": "C" },
+    { "start": 3.69, "end": 3.90, "value": "B" },
+    { "start": 3.90, "end": 4.00, "value": "X" }
+  ]
+}

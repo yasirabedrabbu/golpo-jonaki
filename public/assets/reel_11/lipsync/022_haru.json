@@ -1,0 +1,29 @@
+{
+  "metadata": {
+    "soundFile": "D:\\golpo-jonaki\\public\\assets\\reel_11\\lines\\022_haru.wav",
+    "duration": 2.64
+  },
+  "mouthCues": [
+    { "start": 0.00, "end": 0.09, "value": "X" },
+    { "start": 0.09, "end": 0.18, "value": "D" },
+    { "start": 0.18, "end": 0.22, "value": "C" },
+    { "start": 0.22, "end": 0.30, "value": "A" },
+    { "start": 0.30, "end": 0.38, "value": "B" },
+    { "start": 0.38, "end": 0.94, "value": "C" },
+    { "start": 0.94, "end": 1.01, "value": "B" },
+    { "start": 1.01, "end": 1.22, "value": "H" },
+    { "start": 1.22, "end": 1.29, "value": "C" },
+    { "start": 1.29, "end": 1.36, "value": "B" },
+    { "start": 1.36, "end": 1.44, "value": "A" },
+    { "start": 1.44, "end": 1.69, "value": "D" },
+    { "start": 1.69, "end": 1.83, "value": "C" },
+    { "start": 1.83, "end": 1.90, "value": "F" },
+    { "start": 1.90, "end": 1.97, "value": "B" },
+    { "start": 1.97, "end": 2.11, "value": "C" },
+    { "start": 2.11, "end": 2.25, "value": "B" },
+    { "start": 2.25, "end": 2.39, "value": "C" },
+    { "start": 2.39, "end": 2.46, "value": "B" },
+    { "start": 2.46, "end": 2.55, "value": "A" },
+    { "start": 2.55, "end": 2.64, "value": "X" }
+  ]
+}

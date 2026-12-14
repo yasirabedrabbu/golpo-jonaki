@@ -1,0 +1,17 @@
+{
+  "metadata": {
+    "soundFile": "D:\\golpo-jonaki\\public\\assets\\reel_07\\lines\\008_roni.wav",
+    "duration": 1.36
+  },
+  "mouthCues": [
+    { "start": 0.00, "end": 0.05, "value": "X" },
+    { "start": 0.05, "end": 0.13, "value": "A" },
+    { "start": 0.13, "end": 0.41, "value": "E" },
+    { "start": 0.41, "end": 0.69, "value": "B" },
+    { "start": 0.69, "end": 0.83, "value": "D" },
+    { "start": 0.83, "end": 1.04, "value": "C" },
+    { "start": 1.04, "end": 1.18, "value": "H" },
+    { "start": 1.18, "end": 1.25, "value": "B" },
+    { "start": 1.25, "end": 1.36, "value": "X" }
+  ]
+}

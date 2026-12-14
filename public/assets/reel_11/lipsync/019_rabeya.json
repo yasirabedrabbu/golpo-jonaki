@@ -1,0 +1,30 @@
+{
+  "metadata": {
+    "soundFile": "D:\\golpo-jonaki\\public\\assets\\reel_11\\lines\\019_rabeya.wav",
+    "duration": 3.36
+  },
+  "mouthCues": [
+    { "start": 0.00, "end": 0.11, "value": "X" },
+    { "start": 0.11, "end": 0.16, "value": "B" },
+    { "start": 0.16, "end": 0.20, "value": "C" },
+    { "start": 0.20, "end": 0.48, "value": "B" },
+    { "start": 0.48, "end": 0.55, "value": "E" },
+    { "start": 0.55, "end": 0.62, "value": "F" },
+    { "start": 0.62, "end": 0.76, "value": "C" },
+    { "start": 0.76, "end": 1.25, "value": "B" },
+    { "start": 1.25, "end": 1.39, "value": "X" },
+    { "start": 1.39, "end": 1.54, "value": "B" },
+    { "start": 1.54, "end": 1.62, "value": "A" },
+    { "start": 1.62, "end": 1.70, "value": "D" },
+    { "start": 1.70, "end": 1.87, "value": "A" },
+    { "start": 1.87, "end": 1.92, "value": "C" },
+    { "start": 1.92, "end": 1.97, "value": "B" },
+    { "start": 1.97, "end": 2.04, "value": "C" },
+    { "start": 2.04, "end": 2.12, "value": "A" },
+    { "start": 2.12, "end": 2.24, "value": "E" },
+    { "start": 2.24, "end": 2.66, "value": "F" },
+    { "start": 2.66, "end": 3.01, "value": "B" },
+    { "start": 3.01, "end": 3.22, "value": "C" },
+    { "start": 3.22, "end": 3.36, "value": "X" }
+  ]
+}

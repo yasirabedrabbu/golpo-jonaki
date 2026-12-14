@@ -1,0 +1,23 @@
+{
+  "metadata": {
+    "soundFile": "D:\\golpo-jonaki\\public\\assets\\reel_02\\lines\\030_boltu.wav",
+    "duration": 2.16
+  },
+  "mouthCues": [
+    { "start": 0.00, "end": 0.05, "value": "X" },
+    { "start": 0.05, "end": 0.10, "value": "B" },
+    { "start": 0.10, "end": 0.21, "value": "G" },
+    { "start": 0.21, "end": 0.42, "value": "F" },
+    { "start": 0.42, "end": 0.49, "value": "C" },
+    { "start": 0.49, "end": 0.63, "value": "B" },
+    { "start": 0.63, "end": 0.77, "value": "C" },
+    { "start": 0.77, "end": 0.84, "value": "B" },
+    { "start": 0.84, "end": 0.98, "value": "C" },
+    { "start": 0.98, "end": 1.21, "value": "E" },
+    { "start": 1.21, "end": 1.29, "value": "A" },
+    { "start": 1.29, "end": 1.54, "value": "B" },
+    { "start": 1.54, "end": 1.68, "value": "D" },
+    { "start": 1.68, "end": 2.03, "value": "B" },
+    { "start": 2.03, "end": 2.16, "value": "X" }
+  ]
+}

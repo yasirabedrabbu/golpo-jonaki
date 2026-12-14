@@ -1,0 +1,19 @@
+{
+  "metadata": {
+    "soundFile": "D:\\golpo-jonaki\\public\\assets\\reel_06\\lines\\034_amena.wav",
+    "duration": 1.84
+  },
+  "mouthCues": [
+    { "start": 0.00, "end": 0.12, "value": "X" },
+    { "start": 0.12, "end": 0.17, "value": "B" },
+    { "start": 0.17, "end": 0.36, "value": "F" },
+    { "start": 0.36, "end": 0.43, "value": "B" },
+    { "start": 0.43, "end": 1.16, "value": "X" },
+    { "start": 1.16, "end": 1.20, "value": "D" },
+    { "start": 1.20, "end": 1.28, "value": "A" },
+    { "start": 1.28, "end": 1.35, "value": "B" },
+    { "start": 1.35, "end": 1.56, "value": "F" },
+    { "start": 1.56, "end": 1.70, "value": "B" },
+    { "start": 1.70, "end": 1.84, "value": "X" }
+  ]
+}

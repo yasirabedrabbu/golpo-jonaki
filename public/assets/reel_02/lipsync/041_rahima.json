@@ -1,0 +1,16 @@
+{
+  "metadata": {
+    "soundFile": "D:\\golpo-jonaki\\public\\assets\\reel_02\\lines\\041_rahima.wav",
+    "duration": 1.52
+  },
+  "mouthCues": [
+    { "start": 0.00, "end": 0.34, "value": "X" },
+    { "start": 0.34, "end": 0.40, "value": "B" },
+    { "start": 0.40, "end": 0.53, "value": "G" },
+    { "start": 0.53, "end": 0.60, "value": "C" },
+    { "start": 0.60, "end": 1.02, "value": "B" },
+    { "start": 1.02, "end": 1.16, "value": "C" },
+    { "start": 1.16, "end": 1.44, "value": "B" },
+    { "start": 1.44, "end": 1.52, "value": "X" }
+  ]
+}

@@ -1,0 +1,1477 @@
+{
+  "title": "আমাদের যুদ্ধ এখন",
+  "lines": [
+    {
+      "speaker": "মিতু",
+      "id": "mitu",
+      "voice": "GIRL",
+      "onscreen": true,
+      "emotions": [
+        "excited"
+      ],
+      "text": "দাদু! আমি যুদ্ধে যাব!",
+      "audio": "lines/001_mitu.wav",
+      "start": 0.0,
+      "duration": 1.76,
+      "words": [
+        {
+          "text": "দাদু!",
+          "start": 0.11998543,
+          "end": 0.68
+        },
+        {
+          "text": "আমি",
+          "start": 0.75880057,
+          "end": 0.92
+        },
+        {
+          "text": "যুদ্ধে",
+          "start": 0.92,
+          "end": 1.24
+        },
+        {
+          "text": "যাব!",
+          "start": 1.2400002,
+          "end": 1.64
+        }
+      ]
+    },
+    {
+      "speaker": "দাদু",
+      "id": "dadu",
+      "voice": "OLD_MAN",
+      "onscreen": true,
+      "emotions": [
+        "coughs"
+      ],
+      "text": "কার সাথে?",
+      "audio": "lines/002_dadu.wav",
+      "start": 2.01,
+      "duration": 0.96,
+      "words": [
+        {
+          "text": "কার",
+          "start": 0.11860415,
+          "end": 0.36
+        },
+        {
+          "text": "সাথে?",
+          "start": 0.36000133,
+          "end": 0.84
+        }
+      ]
+    },
+    {
+      "speaker": "মিতু",
+      "id": "mitu",
+      "voice": "GIRL",
+      "onscreen": true,
+      "emotions": [
+        "determined"
+      ],
+      "text": "জানি না। আগে বন্দুক দাও।",
+      "audio": "lines/003_mitu.wav",
+      "start": 3.22,
+      "duration": 2.08,
+      "words": [
+        {
+          "text": "জানি",
+          "start": 0.11999764,
+          "end": 0.52
+        },
+        {
+          "text": "না।",
+          "start": 0.52,
+          "end": 0.68
+        },
+        {
+          "text": "আগে",
+          "start": 1.142195,
+          "end": 1.4
+        },
+        {
+          "text": "বন্দুক",
+          "start": 1.4,
+          "end": 1.8
+        },
+        {
+          "text": "দাও।",
+          "start": 1.8,
+          "end": 1.96
+        }
+      ]
+    },
+    {
+      "speaker": "দাদু",
+      "id": "dadu",
+      "voice": "OLD_MAN",
+      "onscreen": true,
+      "emotions": [
+        "amused"
+      ],
+      "text": "বন্দুক নাই, ঝাড়ু আছে।",
+      "audio": "lines/004_dadu.wav",
+      "start": 5.55,
+      "duration": 2.08,
+      "words": [
+        {
+          "text": "বন্দুক",
+          "start": 0.11986325,
+          "end": 0.68
+        },
+        {
+          "text": "নাই,",
+          "start": 0.68,
+          "end": 1
+        },
+        {
+          "text": "ঝাড়ু",
+          "start": 1.1579758,
+          "end": 1.64
+        },
+        {
+          "text": "আছে।",
+          "start": 1.64,
+          "end": 1.96
+        }
+      ]
+    },
+    {
+      "speaker": "মিতু",
+      "id": "mitu",
+      "voice": "GIRL",
+      "onscreen": true,
+      "emotions": [
+        "offended"
+      ],
+      "text": "ঝাড়ু দিয়ে কেউ হিরো হয়?",
+      "audio": "lines/005_mitu.wav",
+      "start": 7.88,
+      "duration": 1.68,
+      "words": [
+        {
+          "text": "ঝাড়ু",
+          "start": 0.119949795,
+          "end": 0.52
+        },
+        {
+          "text": "দিয়ে",
+          "start": 0.52,
+          "end": 0.76
+        },
+        {
+          "text": "কেউ",
+          "start": 0.76,
+          "end": 0.92
+        },
+        {
+          "text": "হিরো",
+          "start": 0.92,
+          "end": 1.24
+        },
+        {
+          "text": "হয়?",
+          "start": 1.24,
+          "end": 1.56
+        }
+      ]
+    },
+    {
+      "speaker": "দাদু",
+      "id": "dadu",
+      "voice": "OLD_MAN",
+      "onscreen": true,
+      "emotions": [
+        "mysterious"
+      ],
+      "text": "চল, দেখাই।",
+      "audio": "lines/006_dadu.wav",
+      "start": 9.81,
+      "duration": 1.28,
+      "words": [
+        {
+          "text": "চল,",
+          "start": 0.11990487,
+          "end": 0.44
+        },
+        {
+          "text": "দেখাই।",
+          "start": 0.6046088,
+          "end": 1.16
+        }
+      ]
+    },
+    {
+      "speaker": "ন্যারেটর",
+      "id": "narrator",
+      "voice": "NARRATOR",
+      "onscreen": false,
+      "emotions": [
+        "calm"
+      ],
+      "text": "১৬ ডিসেম্বর ২০২৬। বিজয়ের পঞ্চান্ন বছর।",
+      "audio": "lines/007_narrator.wav",
+      "start": 11.34,
+      "duration": 4.56,
+      "words": [
+        {
+          "text": "১৬",
+          "start": 0.11997963,
+          "end": 0.52
+        },
+        {
+          "text": "ডিসেম্বর",
+          "start": 0.52000004,
+          "end": 1.08
+        },
+        {
+          "text": "২০২৬।",
+          "start": 1.08,
+          "end": 2.28
+        },
+        {
+          "text": "বিজয়ের",
+          "start": 2.8199396,
+          "end": 3.4
+        },
+        {
+          "text": "পঞ্চান্ন",
+          "start": 3.4000003,
+          "end": 3.96
+        },
+        {
+          "text": "বছর।",
+          "start": 3.96,
+          "end": 4.44
+        }
+      ]
+    },
+    {
+      "speaker": "বাবুল",
+      "id": "babul",
+      "voice": "MAN",
+      "onscreen": true,
+      "emotions": [
+        "cheerful"
+      ],
+      "text": "চাচা, পতাকা লাগাইছি দেখছেন?",
+      "audio": "lines/008_babul.wav",
+      "start": 16.15,
+      "duration": 2.32,
+      "words": [
+        {
+          "text": "চাচা,",
+          "start": 0.11999409,
+          "end": 0.6
+        },
+        {
+          "text": "পতাকা",
+          "start": 0.87945604,
+          "end": 1.32
+        },
+        {
+          "text": "লাগাইছি",
+          "start": 1.32,
+          "end": 1.72
+        },
+        {
+          "text": "দেখছেন?",
+          "start": 1.72,
+          "end": 2.28
+        }
+      ]
+    },
+    {
+      "speaker": "দাদু",
+      "id": "dadu",
+      "voice": "OLD_MAN",
+      "onscreen": true,
+      "emotions": [
+        "dry"
+      ],
+      "text": "দেখছি। কলার খোসাটা রাস্তায় কে ফেলল?",
+      "audio": "lines/009_dadu.wav",
+      "start": 18.72,
+      "duration": 2.8,
+      "words": [
+        {
+          "text": "দেখছি।",
+          "start": 0.11999262,
+          "end": 0.68
+        },
+        {
+          "text": "কলার",
+          "start": 0.9879134,
+          "end": 1.4
+        },
+        {
+          "text": "খোসাটা",
+          "start": 1.4000001,
+          "end": 1.72
+        },
+        {
+          "text": "রাস্তায়",
+          "start": 1.72,
+          "end": 2.04
+        },
+        {
+          "text": "কে",
+          "start": 2.0400023,
+          "end": 2.2
+        },
+        {
+          "text": "ফেলল?",
+          "start": 2.2,
+          "end": 2.68
+        }
+      ]
+    },
+    {
+      "speaker": "বাবুল",
+      "id": "babul",
+      "voice": "MAN",
+      "onscreen": true,
+      "emotions": [
+        "sheepish"
+      ],
+      "text": "ওইটা... স্বাধীনভাবে পড়ে গেছে।",
+      "audio": "lines/010_babul.wav",
+      "start": 21.77,
+      "duration": 2.8,
+      "words": [
+        {
+          "text": "ওইটা...",
+          "start": 0.11999205,
+          "end": 0.68
+        },
+        {
+          "text": "স্বাধীনভাবে",
+          "start": 1.3349661,
+          "end": 2.12
+        },
+        {
+          "text": "পড়ে",
+          "start": 2.1200001,
+          "end": 2.36
+        },
+        {
+          "text": "গেছে।",
+          "start": 2.36,
+          "end": 2.68
+        }
+      ]
+    },
+    {
+      "speaker": "দাদু",
+      "id": "dadu",
+      "voice": "OLD_MAN",
+      "onscreen": true,
+      "emotions": [
+        "laughs"
+      ],
+      "text": "স্বাধীনতা মানে যা খুশি ফেলা না বাবা।",
+      "audio": "lines/011_dadu.wav",
+      "start": 24.82,
+      "duration": 2.8,
+      "words": [
+        {
+          "text": "স্বাধীনতা",
+          "start": 0.76000005,
+          "end": 1.16
+        },
+        {
+          "text": "মানে",
+          "start": 1.16,
+          "end": 1.4
+        },
+        {
+          "text": "যা",
+          "start": 1.4,
+          "end": 1.64
+        },
+        {
+          "text": "খুশি",
+          "start": 1.6400814,
+          "end": 2.04
+        },
+        {
+          "text": "ফেলা",
+          "start": 2.04,
+          "end": 2.28
+        },
+        {
+          "text": "না",
+          "start": 2.36,
+          "end": 2.36
+        },
+        {
+          "text": "বাবা।",
+          "start": 2.36,
+          "end": 2.68
+        }
+      ]
+    },
+    {
+      "speaker": "মিতু",
+      "id": "mitu",
+      "voice": "GIRL",
+      "onscreen": true,
+      "emotions": [
+        "curious"
+      ],
+      "text": "দাদু, তোমরা যুদ্ধ করছিলা কীসের জন্য?",
+      "audio": "lines/012_mitu.wav",
+      "start": 27.87,
+      "duration": 2.72,
+      "words": [
+        {
+          "text": "দাদু,",
+          "start": 0.119996496,
+          "end": 0.52
+        },
+        {
+          "text": "তোমরা",
+          "start": 0.79664063,
+          "end": 1.16
+        },
+        {
+          "text": "যুদ্ধ",
+          "start": 1.1600002,
+          "end": 1.48
+        },
+        {
+          "text": "করছিলা",
+          "start": 1.48,
+          "end": 1.88
+        },
+        {
+          "text": "কীসের",
+          "start": 1.88,
+          "end": 2.2
+        },
+        {
+          "text": "জন্য?",
+          "start": 2.2,
+          "end": 2.6
+        }
+      ]
+    },
+    {
+      "speaker": "দাদু",
+      "id": "dadu",
+      "voice": "OLD_MAN",
+      "onscreen": true,
+      "emotions": [
+        "thoughtful"
+      ],
+      "text": "নিজের ভাষায় কথা বলতে, মাথা উঁচু করে বাঁচতে।",
+      "audio": "lines/013_dadu.wav",
+      "start": 30.84,
+      "duration": 4.0,
+      "words": [
+        {
+          "text": "নিজের",
+          "start": 0.11999781,
+          "end": 0.52
+        },
+        {
+          "text": "ভাষায়",
+          "start": 0.52000004,
+          "end": 0.92
+        },
+        {
+          "text": "কথা",
+          "start": 0.92,
+          "end": 1.24
+        },
+        {
+          "text": "বলতে,",
+          "start": 1.24,
+          "end": 1.88
+        },
+        {
+          "text": "মাথা",
+          "start": 2.2745602,
+          "end": 2.68
+        },
+        {
+          "text": "উঁচু",
+          "start": 2.68,
+          "end": 2.92
+        },
+        {
+          "text": "করে",
+          "start": 2.92,
+          "end": 3.08
+        },
+        {
+          "text": "বাঁচতে।",
+          "start": 3.0800002,
+          "end": 3.88
+        }
+      ]
+    },
+    {
+      "speaker": "মিতু",
+      "id": "mitu",
+      "voice": "GIRL",
+      "onscreen": true,
+      "emotions": [
+        "innocent"
+      ],
+      "text": "সেটা তো পাইছ। তাহলে শেষ?",
+      "audio": "lines/014_mitu.wav",
+      "start": 35.09,
+      "duration": 2.4,
+      "words": [
+        {
+          "text": "সেটা",
+          "start": 0.119995795,
+          "end": 0.44
+        },
+        {
+          "text": "তো",
+          "start": 0.44,
+          "end": 0.52
+        },
+        {
+          "text": "পাইছ।",
+          "start": 0.5200001,
+          "end": 1
+        },
+        {
+          "text": "তাহলে",
+          "start": 1.4800577,
+          "end": 1.88
+        },
+        {
+          "text": "শেষ?",
+          "start": 1.88,
+          "end": 2.28
+        }
+      ]
+    },
+    {
+      "speaker": "দাদু",
+      "id": "dadu",
+      "voice": "OLD_MAN",
+      "onscreen": true,
+      "emotions": [
+        "serious"
+      ],
+      "text": "দেশ পাওয়া এক কাজ। দেশ গড়া আরেক কাজ।",
+      "audio": "lines/015_dadu.wav",
+      "start": 37.74,
+      "duration": 3.76,
+      "words": [
+        {
+          "text": "দেশ",
+          "start": 0.11998712,
+          "end": 0.6
+        },
+        {
+          "text": "পাওয়া",
+          "start": 0.6000001,
+          "end": 0.92
+        },
+        {
+          "text": "এক",
+          "start": 1,
+          "end": 1
+        },
+        {
+          "text": "কাজ।",
+          "start": 1.0006695,
+          "end": 1.48
+        },
+        {
+          "text": "দেশ",
+          "start": 2.3046618,
+          "end": 2.76
+        },
+        {
+          "text": "গড়া",
+          "start": 2.76,
+          "end": 3.08
+        },
+        {
+          "text": "আরেক",
+          "start": 3.08,
+          "end": 3.48
+        },
+        {
+          "text": "কাজ।",
+          "start": 3.56,
+          "end": 3.64
+        }
+      ]
+    },
+    {
+      "speaker": "মিতু",
+      "id": "mitu",
+      "voice": "GIRL",
+      "onscreen": true,
+      "emotions": [
+        "thinking"
+      ],
+      "text": "তাহলে আমার যুদ্ধ কোনটা?",
+      "audio": "lines/016_mitu.wav",
+      "start": 41.75,
+      "duration": 1.6,
+      "words": [
+        {
+          "text": "তাহলে",
+          "start": 0.11975704,
+          "end": 0.44
+        },
+        {
+          "text": "আমার",
+          "start": 0.44,
+          "end": 0.68
+        },
+        {
+          "text": "যুদ্ধ",
+          "start": 0.68000144,
+          "end": 1
+        },
+        {
+          "text": "কোনটা?",
+          "start": 1,
+          "end": 1.48
+        }
+      ]
+    },
+    {
+      "speaker": "দাদু",
+      "id": "dadu",
+      "voice": "OLD_MAN",
+      "onscreen": true,
+      "emotions": [
+        "gently"
+      ],
+      "text": "যেটা তোর সামনে পড়ে আছে।",
+      "audio": "lines/017_dadu.wav",
+      "start": 43.6,
+      "duration": 1.6,
+      "words": [
+        {
+          "text": "যেটা",
+          "start": 0.11979284,
+          "end": 0.36
+        },
+        {
+          "text": "তোর",
+          "start": 0.36,
+          "end": 0.52
+        },
+        {
+          "text": "সামনে",
+          "start": 0.52000004,
+          "end": 0.92
+        },
+        {
+          "text": "পড়ে",
+          "start": 0.92,
+          "end": 1.16
+        },
+        {
+          "text": "আছে।",
+          "start": 1.16,
+          "end": 1.48
+        }
+      ]
+    },
+    {
+      "speaker": "মিতু",
+      "id": "mitu",
+      "voice": "GIRL",
+      "onscreen": true,
+      "emotions": [
+        "disgusted"
+      ],
+      "text": "কলার খোসা?",
+      "audio": "lines/018_mitu.wav",
+      "start": 45.45,
+      "duration": 0.96,
+      "words": [
+        {
+          "text": "কলার",
+          "start": 0.11933504,
+          "end": 0.44
+        },
+        {
+          "text": "খোসা?",
+          "start": 0.4400003,
+          "end": 0.84
+        }
+      ]
+    },
+    {
+      "speaker": "দাদু",
+      "id": "dadu",
+      "voice": "OLD_MAN",
+      "onscreen": true,
+      "emotions": [
+        "smiling"
+      ],
+      "text": "শুরু ওখান থেকেই।",
+      "audio": "lines/019_dadu.wav",
+      "start": 46.66,
+      "duration": 1.28,
+      "words": [
+        {
+          "text": "শুরু",
+          "start": 0.119696096,
+          "end": 0.44
+        },
+        {
+          "text": "ওখান",
+          "start": 0.44,
+          "end": 0.76
+        },
+        {
+          "text": "থেকেই।",
+          "start": 0.76,
+          "end": 1.16
+        }
+      ]
+    },
+    {
+      "speaker": "বাবুল",
+      "id": "babul",
+      "voice": "MAN",
+      "onscreen": true,
+      "emotions": [
+        "panicking"
+      ],
+      "text": "আরে আরে! পিছলাইলাম!",
+      "audio": "lines/020_babul.wav",
+      "start": 48.19,
+      "duration": 1.52,
+      "words": [
+        {
+          "text": "আরে",
+          "start": 0.11998274,
+          "end": 0.28
+        },
+        {
+          "text": "আরে!",
+          "start": 0.28,
+          "end": 0.6
+        },
+        {
+          "text": "পিছলাইলাম!",
+          "start": 0.75394815,
+          "end": 1.4
+        }
+      ]
+    },
+    {
+      "speaker": "মিতু",
+      "id": "mitu",
+      "voice": "GIRL",
+      "onscreen": true,
+      "emotions": [
+        "laughs"
+      ],
+      "text": "বাবুল কাকা আত্মসমর্পণ করল!",
+      "audio": "lines/021_mitu.wav",
+      "start": 49.96,
+      "duration": 3.04,
+      "words": [
+        {
+          "text": "বাবুল",
+          "start": 1.0000004,
+          "end": 1.4
+        },
+        {
+          "text": "কাকা",
+          "start": 1.4000001,
+          "end": 1.72
+        },
+        {
+          "text": "আত্মসমর্পণ",
+          "start": 1.7200085,
+          "end": 2.44
+        },
+        {
+          "text": "করল!",
+          "start": 2.44,
+          "end": 2.92
+        }
+      ]
+    },
+    {
+      "speaker": "বাবুল",
+      "id": "babul",
+      "voice": "MAN",
+      "onscreen": true,
+      "emotions": [
+        "groaning"
+      ],
+      "text": "নিজের খোসায় নিজেই শহীদ হইতাছিলাম।",
+      "audio": "lines/022_babul.wav",
+      "start": 53.25,
+      "duration": 2.8,
+      "words": [
+        {
+          "text": "নিজের",
+          "start": 0.11999664,
+          "end": 0.6
+        },
+        {
+          "text": "খোসায়",
+          "start": 0.6000004,
+          "end": 1.16
+        },
+        {
+          "text": "নিজেই",
+          "start": 1.1600251,
+          "end": 1.64
+        },
+        {
+          "text": "শহীদ",
+          "start": 1.6400003,
+          "end": 2.04
+        },
+        {
+          "text": "হইতাছিলাম।",
+          "start": 2.04,
+          "end": 2.68
+        }
+      ]
+    },
+    {
+      "speaker": "দাদু",
+      "id": "dadu",
+      "voice": "OLD_MAN",
+      "onscreen": true,
+      "emotions": [
+        "dry"
+      ],
+      "text": "শহীদ বলে না, আছাড় বলে।",
+      "audio": "lines/023_dadu.wav",
+      "start": 56.3,
+      "duration": 2.16,
+      "words": [
+        {
+          "text": "শহীদ",
+          "start": 0.11994055,
+          "end": 0.6
+        },
+        {
+          "text": "বলে",
+          "start": 0.6,
+          "end": 0.84
+        },
+        {
+          "text": "না,",
+          "start": 0.84,
+          "end": 1
+        },
+        {
+          "text": "আছাড়",
+          "start": 1.3089755,
+          "end": 1.8
+        },
+        {
+          "text": "বলে।",
+          "start": 1.8,
+          "end": 2.04
+        }
+      ]
+    },
+    {
+      "speaker": "মিতু",
+      "id": "mitu",
+      "voice": "GIRL",
+      "onscreen": true,
+      "emotions": [
+        "sincere"
+      ],
+      "text": "আমি খোসা তুলব, সত্যি বলব, আর রোজ এক পাতা লিখব।",
+      "audio": "lines/024_mitu.wav",
+      "start": 58.71,
+      "duration": 3.92,
+      "words": [
+        {
+          "text": "আমি",
+          "start": 0.11999944,
+          "end": 0.36
+        },
+        {
+          "text": "খোসা",
+          "start": 0.36,
+          "end": 0.68
+        },
+        {
+          "text": "তুলব,",
+          "start": 0.68000007,
+          "end": 1.24
+        },
+        {
+          "text": "সত্যি",
+          "start": 1.3286973,
+          "end": 1.72
+        },
+        {
+          "text": "বলব,",
+          "start": 1.72,
+          "end": 2.2
+        },
+        {
+          "text": "আর",
+          "start": 2.5072057,
+          "end": 2.76
+        },
+        {
+          "text": "রোজ",
+          "start": 2.76,
+          "end": 3
+        },
+        {
+          "text": "এক",
+          "start": 3,
+          "end": 3.16
+        },
+        {
+          "text": "পাতা",
+          "start": 3.16,
+          "end": 3.4
+        },
+        {
+          "text": "লিখব।",
+          "start": 3.4,
+          "end": 3.8
+        }
+      ]
+    },
+    {
+      "speaker": "দাদু",
+      "id": "dadu",
+      "voice": "OLD_MAN",
+      "onscreen": true,
+      "emotions": [
+        "surprised"
+      ],
+      "text": "এক পাতা?",
+      "audio": "lines/025_dadu.wav",
+      "start": 62.88,
+      "duration": 0.8,
+      "words": [
+        {
+          "text": "এক",
+          "start": 0.11990954,
+          "end": 0.36
+        },
+        {
+          "text": "পাতা?",
+          "start": 0.36,
+          "end": 0.68
+        }
+      ]
+    },
+    {
+      "speaker": "মিতু",
+      "id": "mitu",
+      "voice": "GIRL",
+      "onscreen": true,
+      "emotions": [
+        "proud"
+      ],
+      "text": "রফিক স্যার বলেছিলেন না, লেখা থামিও না।",
+      "audio": "lines/026_mitu.wav",
+      "start": 63.93,
+      "duration": 2.8,
+      "words": [
+        {
+          "text": "রফিক",
+          "start": 0.11999942,
+          "end": 0.52
+        },
+        {
+          "text": "স্যার",
+          "start": 0.52000004,
+          "end": 0.68
+        },
+        {
+          "text": "বলেছিলেন",
+          "start": 0.68,
+          "end": 1.24
+        },
+        {
+          "text": "না,",
+          "start": 1.2400004,
+          "end": 1.56
+        },
+        {
+          "text": "লেখা",
+          "start": 1.718369,
+          "end": 2.04
+        },
+        {
+          "text": "থামিও",
+          "start": 2.04,
+          "end": 2.52
+        },
+        {
+          "text": "না।",
+          "start": 2.52,
+          "end": 2.68
+        }
+      ]
+    },
+    {
+      "speaker": "দাদু",
+      "id": "dadu",
+      "voice": "OLD_MAN",
+      "onscreen": true,
+      "emotions": [
+        "voice breaking"
+      ],
+      "text": "হ মা... থামিও না।",
+      "audio": "lines/027_dadu.wav",
+      "start": 66.98,
+      "duration": 1.76,
+      "words": [
+        {
+          "text": "হ",
+          "start": 0.119883865,
+          "end": 0.44
+        },
+        {
+          "text": "মা...",
+          "start": 0.44,
+          "end": 0.76
+        },
+        {
+          "text": "থামিও",
+          "start": 0.9612613,
+          "end": 1.4
+        },
+        {
+          "text": "না।",
+          "start": 1.4,
+          "end": 1.64
+        }
+      ]
+    },
+    {
+      "speaker": "বাবুল",
+      "id": "babul",
+      "voice": "MAN",
+      "onscreen": true,
+      "emotions": [
+        "humbled"
+      ],
+      "text": "আমিও আজ থেকে রাস্তায় কিছু ফেলব না।",
+      "audio": "lines/028_babul.wav",
+      "start": 68.99,
+      "duration": 2.4,
+      "words": [
+        {
+          "text": "আমিও",
+          "start": 0.11999601,
+          "end": 0.6
+        },
+        {
+          "text": "আজ",
+          "start": 0.6,
+          "end": 0.84
+        },
+        {
+          "text": "থেকে",
+          "start": 0.84000003,
+          "end": 1
+        },
+        {
+          "text": "রাস্তায়",
+          "start": 1,
+          "end": 1.48
+        },
+        {
+          "text": "কিছু",
+          "start": 1.4800003,
+          "end": 1.72
+        },
+        {
+          "text": "ফেলব",
+          "start": 1.7200004,
+          "end": 2.12
+        },
+        {
+          "text": "না।",
+          "start": 2.12,
+          "end": 2.28
+        }
+      ]
+    },
+    {
+      "speaker": "মিতু",
+      "id": "mitu",
+      "voice": "GIRL",
+      "onscreen": true,
+      "emotions": [
+        "teasing"
+      ],
+      "text": "লিখে দাও।",
+      "audio": "lines/029_mitu.wav",
+      "start": 71.64,
+      "duration": 0.8,
+      "words": [
+        {
+          "text": "লিখে",
+          "start": 0.119852155,
+          "end": 0.44
+        },
+        {
+          "text": "দাও।",
+          "start": 0.44,
+          "end": 0.68
+        }
+      ]
+    },
+    {
+      "speaker": "বাবুল",
+      "id": "babul",
+      "voice": "MAN",
+      "onscreen": true,
+      "emotions": [
+        "embarrassed"
+      ],
+      "text": "আমি তো লিখতে পারি না।",
+      "audio": "lines/030_babul.wav",
+      "start": 72.69,
+      "duration": 1.44,
+      "words": [
+        {
+          "text": "আমি",
+          "start": 0.11998795,
+          "end": 0.36
+        },
+        {
+          "text": "তো",
+          "start": 0.36,
+          "end": 0.52
+        },
+        {
+          "text": "লিখতে",
+          "start": 0.52000004,
+          "end": 0.84
+        },
+        {
+          "text": "পারি",
+          "start": 0.84000003,
+          "end": 1.08
+        },
+        {
+          "text": "না।",
+          "start": 1.08,
+          "end": 1.32
+        }
+      ]
+    },
+    {
+      "speaker": "মিতু",
+      "id": "mitu",
+      "voice": "GIRL",
+      "onscreen": true,
+      "emotions": [
+        "kindly"
+      ],
+      "text": "আমি শেখাব। আজ প্রথম অক্ষর।",
+      "audio": "lines/031_mitu.wav",
+      "start": 74.38,
+      "duration": 2.56,
+      "words": [
+        {
+          "text": "আমি",
+          "start": 0.119995005,
+          "end": 0.28
+        },
+        {
+          "text": "শেখাব।",
+          "start": 0.28000003,
+          "end": 0.84
+        },
+        {
+          "text": "আজ",
+          "start": 1.2611939,
+          "end": 1.64
+        },
+        {
+          "text": "প্রথম",
+          "start": 1.6400005,
+          "end": 2.12
+        },
+        {
+          "text": "অক্ষর।",
+          "start": 2.1200047,
+          "end": 2.44
+        }
+      ]
+    },
+    {
+      "speaker": "দাদু",
+      "id": "dadu",
+      "voice": "OLD_MAN",
+      "onscreen": true,
+      "emotions": [
+        "emotional"
+      ],
+      "text": "স্যার, দেখছেন? স্কুল আবার বসছে।",
+      "audio": "lines/032_dadu.wav",
+      "start": 77.19,
+      "duration": 2.72,
+      "words": [
+        {
+          "text": "স্যার,",
+          "start": 0.11995412,
+          "end": 0.52
+        },
+        {
+          "text": "দেখছেন?",
+          "start": 0.7592819,
+          "end": 1.32
+        },
+        {
+          "text": "স্কুল",
+          "start": 1.5482628,
+          "end": 1.96
+        },
+        {
+          "text": "আবার",
+          "start": 1.96,
+          "end": 2.2
+        },
+        {
+          "text": "বসছে।",
+          "start": 2.2,
+          "end": 2.68
+        }
+      ]
+    },
+    {
+      "speaker": "মিতু",
+      "id": "mitu",
+      "voice": "GIRL",
+      "onscreen": true,
+      "emotions": [
+        "softly"
+      ],
+      "text": "দাদু, স্যার খুশি হইতেন?",
+      "audio": "lines/033_mitu.wav",
+      "start": 80.16,
+      "duration": 2.0,
+      "words": [
+        {
+          "text": "দাদু,",
+          "start": 0.119994916,
+          "end": 0.52
+        },
+        {
+          "text": "স্যার",
+          "start": 0.82677907,
+          "end": 1.08
+        },
+        {
+          "text": "খুশি",
+          "start": 1.0800151,
+          "end": 1.4
+        },
+        {
+          "text": "হইতেন?",
+          "start": 1.4,
+          "end": 1.88
+        }
+      ]
+    },
+    {
+      "speaker": "দাদু",
+      "id": "dadu",
+      "voice": "OLD_MAN",
+      "onscreen": true,
+      "emotions": [
+        "warmly"
+      ],
+      "text": "পুরো নম্বর দিতেন।",
+      "audio": "lines/034_dadu.wav",
+      "start": 82.41,
+      "duration": 1.36,
+      "words": [
+        {
+          "text": "পুরো",
+          "start": 0.11471105,
+          "end": 0.36
+        },
+        {
+          "text": "নম্বর",
+          "start": 0.36,
+          "end": 0.84
+        },
+        {
+          "text": "দিতেন।",
+          "start": 0.84000003,
+          "end": 1.24
+        }
+      ]
+    },
+    {
+      "speaker": "ন্যারেটর",
+      "id": "narrator",
+      "voice": "NARRATOR",
+      "onscreen": false,
+      "emotions": [
+        "inspiring"
+      ],
+      "text": "ওরা দেশ দিয়ে গেছেন। দেশটা সুন্দর রাখার দায়িত্ব আমাদের।",
+      "audio": "lines/035_narrator.wav",
+      "start": 84.02,
+      "duration": 4.16,
+      "words": [
+        {
+          "text": "ওরা",
+          "start": 0.11999243,
+          "end": 0.36
+        },
+        {
+          "text": "দেশ",
+          "start": 0.3600001,
+          "end": 0.68
+        },
+        {
+          "text": "দিয়ে",
+          "start": 0.68000007,
+          "end": 0.92
+        },
+        {
+          "text": "গেছেন।",
+          "start": 0.92,
+          "end": 1.32
+        },
+        {
+          "text": "দেশটা",
+          "start": 1.8513068,
+          "end": 2.28
+        },
+        {
+          "text": "সুন্দর",
+          "start": 2.28,
+          "end": 2.84
+        },
+        {
+          "text": "রাখার",
+          "start": 2.84,
+          "end": 3.16
+        },
+        {
+          "text": "দায়িত্ব",
+          "start": 3.1600013,
+          "end": 3.64
+        },
+        {
+          "text": "আমাদের।",
+          "start": 3.64,
+          "end": 4.04
+        }
+      ]
+    },
+    {
+      "speaker": "মিতু",
+      "id": "mitu",
+      "voice": "GIRL",
+      "onscreen": true,
+      "emotions": [
+        "confident"
+      ],
+      "text": "আমার যুদ্ধ শুরু। তোমারটা কী?",
+      "audio": "lines/036_mitu.wav",
+      "start": 88.43,
+      "duration": 2.32,
+      "words": [
+        {
+          "text": "আমার",
+          "start": 0.119998366,
+          "end": 0.44
+        },
+        {
+          "text": "যুদ্ধ",
+          "start": 0.4400003,
+          "end": 0.68
+        },
+        {
+          "text": "শুরু।",
+          "start": 0.68,
+          "end": 1.08
+        },
+        {
+          "text": "তোমারটা",
+          "start": 1.5310383,
+          "end": 1.96
+        },
+        {
+          "text": "কী?",
+          "start": 1.96,
+          "end": 2.2
+        }
+      ]
+    },
+    {
+      "speaker": "ন্যারেটর",
+      "id": "narrator",
+      "voice": "NARRATOR",
+      "onscreen": false,
+      "emotions": [
+        "warmly"
+      ],
+      "text": "একটা প্রতিজ্ঞা কমেন্টে লেখো। গল্প জোনাকির সাথে থাকো।",
+      "audio": "lines/037_narrator.wav",
+      "start": 91.0,
+      "duration": 3.68,
+      "words": [
+        {
+          "text": "একটা",
+          "start": 0.119991645,
+          "end": 0.36
+        },
+        {
+          "text": "প্রতিজ্ঞা",
+          "start": 0.3600006,
+          "end": 0.84
+        },
+        {
+          "text": "কমেন্টে",
+          "start": 0.84000033,
+          "end": 1.32
+        },
+        {
+          "text": "লেখো।",
+          "start": 1.32,
+          "end": 1.64
+        },
+        {
+          "text": "গল্প",
+          "start": 2.1138046,
+          "end": 2.52
+        },
+        {
+          "text": "জোনাকির",
+          "start": 2.52,
+          "end": 3
+        },
+        {
+          "text": "সাথে",
+          "start": 3.0000005,
+          "end": 3.32
+        },
+        {
+          "text": "থাকো।",
+          "start": 3.3200002,
+          "end": 3.64
+        }
+      ]
+    }
+  ],
+  "number": 12,
+  "total": 94.93
+}

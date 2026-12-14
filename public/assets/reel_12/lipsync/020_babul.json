@@ -1,0 +1,18 @@
+{
+  "metadata": {
+    "soundFile": "D:\\golpo-jonaki\\public\\assets\\reel_12\\lines\\020_babul.wav",
+    "duration": 1.52
+  },
+  "mouthCues": [
+    { "start": 0.00, "end": 0.09, "value": "X" },
+    { "start": 0.09, "end": 0.16, "value": "B" },
+    { "start": 0.16, "end": 0.43, "value": "C" },
+    { "start": 0.43, "end": 0.99, "value": "B" },
+    { "start": 0.99, "end": 1.06, "value": "C" },
+    { "start": 1.06, "end": 1.13, "value": "B" },
+    { "start": 1.13, "end": 1.20, "value": "H" },
+    { "start": 1.20, "end": 1.27, "value": "E" },
+    { "start": 1.27, "end": 1.44, "value": "A" },
+    { "start": 1.44, "end": 1.52, "value": "X" }
+  ]
+}

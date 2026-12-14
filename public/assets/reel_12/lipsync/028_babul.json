@@ -1,0 +1,27 @@
+{
+  "metadata": {
+    "soundFile": "D:\\golpo-jonaki\\public\\assets\\reel_12\\lines\\028_babul.wav",
+    "duration": 2.40
+  },
+  "mouthCues": [
+    { "start": 0.00, "end": 0.10, "value": "X" },
+    { "start": 0.10, "end": 0.15, "value": "B" },
+    { "start": 0.15, "end": 0.23, "value": "D" },
+    { "start": 0.23, "end": 0.27, "value": "C" },
+    { "start": 0.27, "end": 0.35, "value": "A" },
+    { "start": 0.35, "end": 0.43, "value": "C" },
+    { "start": 0.43, "end": 0.50, "value": "B" },
+    { "start": 0.50, "end": 0.57, "value": "E" },
+    { "start": 0.57, "end": 0.85, "value": "B" },
+    { "start": 0.85, "end": 1.13, "value": "C" },
+    { "start": 1.13, "end": 1.55, "value": "B" },
+    { "start": 1.55, "end": 1.62, "value": "F" },
+    { "start": 1.62, "end": 1.70, "value": "A" },
+    { "start": 1.70, "end": 1.89, "value": "B" },
+    { "start": 1.89, "end": 1.97, "value": "A" },
+    { "start": 1.97, "end": 2.08, "value": "F" },
+    { "start": 2.08, "end": 2.16, "value": "A" },
+    { "start": 2.16, "end": 2.30, "value": "E" },
+    { "start": 2.30, "end": 2.40, "value": "X" }
+  ]
+}

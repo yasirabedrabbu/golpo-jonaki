@@ -1,0 +1,37 @@
+{
+  "metadata": {
+    "soundFile": "D:\\golpo-jonaki\\public\\assets\\reel_07\\lines\\029_salma.wav",
+    "duration": 5.52
+  },
+  "mouthCues": [
+    { "start": 0.00, "end": 0.12, "value": "X" },
+    { "start": 0.12, "end": 0.56, "value": "B" },
+    { "start": 0.56, "end": 0.77, "value": "E" },
+    { "start": 0.77, "end": 1.16, "value": "A" },
+    { "start": 1.16, "end": 1.24, "value": "B" },
+    { "start": 1.24, "end": 1.44, "value": "X" },
+    { "start": 1.44, "end": 1.80, "value": "B" },
+    { "start": 1.80, "end": 1.88, "value": "A" },
+    { "start": 1.88, "end": 1.98, "value": "D" },
+    { "start": 1.98, "end": 2.05, "value": "B" },
+    { "start": 2.05, "end": 2.13, "value": "A" },
+    { "start": 2.13, "end": 2.25, "value": "E" },
+    { "start": 2.25, "end": 2.53, "value": "B" },
+    { "start": 2.53, "end": 3.23, "value": "X" },
+    { "start": 3.23, "end": 3.32, "value": "B" },
+    { "start": 3.32, "end": 3.67, "value": "C" },
+    { "start": 3.67, "end": 3.88, "value": "B" },
+    { "start": 3.88, "end": 3.95, "value": "F" },
+    { "start": 3.95, "end": 4.02, "value": "E" },
+    { "start": 4.02, "end": 4.09, "value": "F" },
+    { "start": 4.09, "end": 4.16, "value": "D" },
+    { "start": 4.16, "end": 4.24, "value": "A" },
+    { "start": 4.24, "end": 4.42, "value": "C" },
+    { "start": 4.42, "end": 4.56, "value": "F" },
+    { "start": 4.56, "end": 4.64, "value": "A" },
+    { "start": 4.64, "end": 4.82, "value": "C" },
+    { "start": 4.82, "end": 4.89, "value": "F" },
+    { "start": 4.89, "end": 5.45, "value": "B" },
+    { "start": 5.45, "end": 5.52, "value": "X" }
+  ]
+}

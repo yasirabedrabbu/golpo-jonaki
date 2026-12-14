@@ -1,0 +1,1860 @@
+{
+  "title": "পাগলা রেডিও",
+  "lines": [
+    {
+      "speaker": "গেদু চাচা",
+      "id": "gedu",
+      "voice": "MAN",
+      "onscreen": true,
+      "emotions": [
+        "shushing",
+        "excited"
+      ],
+      "text": "চুপ! রেডিও কথা বলছে!",
+      "audio": "lines/001_gedu.wav",
+      "start": 0.0,
+      "duration": 1.84,
+      "words": [
+        {
+          "text": "চুপ!",
+          "start": 0.1199911,
+          "end": 0.68
+        },
+        {
+          "text": "রেডিও",
+          "start": 0.6800001,
+          "end": 1
+        },
+        {
+          "text": "কথা",
+          "start": 1,
+          "end": 1.32
+        },
+        {
+          "text": "বলছে!",
+          "start": 1.32,
+          "end": 1.72
+        }
+      ]
+    },
+    {
+      "speaker": "টুনি",
+      "id": "tuni",
+      "voice": "GIRL",
+      "onscreen": true,
+      "emotions": [
+        "innocent"
+      ],
+      "text": "চাচা, ওটার তো ব্যাটারিই নাই।",
+      "audio": "lines/002_tuni.wav",
+      "start": 2.09,
+      "duration": 2.4,
+      "words": [
+        {
+          "text": "চাচা,",
+          "start": 0.11998741,
+          "end": 0.84
+        },
+        {
+          "text": "ওটার",
+          "start": 1.0464689,
+          "end": 1.32
+        },
+        {
+          "text": "তো",
+          "start": 1.32,
+          "end": 1.48
+        },
+        {
+          "text": "ব্যাটারিই",
+          "start": 1.4800001,
+          "end": 2.04
+        },
+        {
+          "text": "নাই।",
+          "start": 2.04,
+          "end": 2.36
+        }
+      ]
+    },
+    {
+      "speaker": "গেদু চাচা",
+      "id": "gedu",
+      "voice": "MAN",
+      "onscreen": true,
+      "emotions": [
+        "proud"
+      ],
+      "text": "ব্যাটারি লাগে দুর্বল রেডিওর। আমারটা দেশি রেডিও।",
+      "audio": "lines/003_gedu.wav",
+      "start": 4.74,
+      "duration": 3.28,
+      "words": [
+        {
+          "text": "ব্যাটারি",
+          "start": 0.11999574,
+          "end": 0.52
+        },
+        {
+          "text": "লাগে",
+          "start": 0.52,
+          "end": 0.76
+        },
+        {
+          "text": "দুর্বল",
+          "start": 0.76000005,
+          "end": 1.24
+        },
+        {
+          "text": "রেডিওর।",
+          "start": 1.24,
+          "end": 1.72
+        },
+        {
+          "text": "আমারটা",
+          "start": 1.9613556,
+          "end": 2.36
+        },
+        {
+          "text": "দেশি",
+          "start": 2.3600001,
+          "end": 2.76
+        },
+        {
+          "text": "রেডিও।",
+          "start": 2.76,
+          "end": 3.16
+        }
+      ]
+    },
+    {
+      "speaker": "ফেলু",
+      "id": "felu",
+      "voice": "BOY",
+      "onscreen": true,
+      "emotions": [
+        "mocking"
+      ],
+      "text": "দেশি রেডিও ভাত খায়?",
+      "audio": "lines/004_felu.wav",
+      "start": 8.27,
+      "duration": 1.52,
+      "words": [
+        {
+          "text": "দেশি",
+          "start": 0.11998503,
+          "end": 0.52
+        },
+        {
+          "text": "রেডিও",
+          "start": 0.52000004,
+          "end": 0.84
+        },
+        {
+          "text": "ভাত",
+          "start": 0.84000003,
+          "end": 1.08
+        },
+        {
+          "text": "খায়?",
+          "start": 1.08,
+          "end": 1.4
+        }
+      ]
+    },
+    {
+      "speaker": "গেদু চাচা",
+      "id": "gedu",
+      "voice": "MAN",
+      "onscreen": true,
+      "emotions": [
+        "serious"
+      ],
+      "text": "খায়। তোর ভাগেরটা।",
+      "audio": "lines/005_gedu.wav",
+      "start": 10.04,
+      "duration": 1.84,
+      "words": [
+        {
+          "text": "খায়।",
+          "start": 0.11997105,
+          "end": 0.52
+        },
+        {
+          "text": "তোর",
+          "start": 0.9432016,
+          "end": 1.24
+        },
+        {
+          "text": "ভাগেরটা।",
+          "start": 1.24,
+          "end": 1.72
+        }
+      ]
+    },
+    {
+      "speaker": "ন্যারেটর",
+      "id": "narrator",
+      "voice": "NARRATOR",
+      "onscreen": false,
+      "emotions": [
+        "calm"
+      ],
+      "text": "১৯৭১ সালে স্বাধীন বাংলা বেতার ছিল লাখো মানুষের সাহস।",
+      "audio": "lines/006_narrator.wav",
+      "start": 12.13,
+      "duration": 5.44,
+      "words": [
+        {
+          "text": "১৯৭১",
+          "start": 0.11998605,
+          "end": 1.56
+        },
+        {
+          "text": "সালে",
+          "start": 1.5600002,
+          "end": 1.96
+        },
+        {
+          "text": "স্বাধীন",
+          "start": 1.9607517,
+          "end": 2.52
+        },
+        {
+          "text": "বাংলা",
+          "start": 2.52,
+          "end": 2.92
+        },
+        {
+          "text": "বেতার",
+          "start": 2.92,
+          "end": 3.24
+        },
+        {
+          "text": "ছিল",
+          "start": 3.24,
+          "end": 3.72
+        },
+        {
+          "text": "লাখো",
+          "start": 3.7988703,
+          "end": 4.36
+        },
+        {
+          "text": "মানুষের",
+          "start": 4.36,
+          "end": 4.76
+        },
+        {
+          "text": "সাহস।",
+          "start": 4.7600007,
+          "end": 5.4
+        }
+      ]
+    },
+    {
+      "speaker": "টুনি",
+      "id": "tuni",
+      "voice": "GIRL",
+      "onscreen": true,
+      "emotions": [
+        "curious"
+      ],
+      "text": "চাচা, রেডিও আগে কী শোনাত?",
+      "audio": "lines/007_tuni.wav",
+      "start": 17.82,
+      "duration": 2.4,
+      "words": [
+        {
+          "text": "চাচা,",
+          "start": 0.119986385,
+          "end": 0.6
+        },
+        {
+          "text": "রেডিও",
+          "start": 0.8283614,
+          "end": 1.4
+        },
+        {
+          "text": "আগে",
+          "start": 1.4,
+          "end": 1.56
+        },
+        {
+          "text": "কী",
+          "start": 1.5600001,
+          "end": 1.72
+        },
+        {
+          "text": "শোনাত?",
+          "start": 1.7200001,
+          "end": 2.28
+        }
+      ]
+    },
+    {
+      "speaker": "গেদু চাচা",
+      "id": "gedu",
+      "voice": "MAN",
+      "onscreen": true,
+      "emotions": [
+        "nostalgic"
+      ],
+      "text": "গান, খবর, আর ছেলেদের জয়ের কথা। পুরো উঠান ভরে যেত।",
+      "audio": "lines/008_gedu.wav",
+      "start": 20.47,
+      "duration": 4.96,
+      "words": [
+        {
+          "text": "গান,",
+          "start": 0.11999945,
+          "end": 0.76
+        },
+        {
+          "text": "খবর,",
+          "start": 0.9154725,
+          "end": 1.64
+        },
+        {
+          "text": "আর",
+          "start": 1.7228718,
+          "end": 1.88
+        },
+        {
+          "text": "ছেলেদের",
+          "start": 1.8800002,
+          "end": 2.36
+        },
+        {
+          "text": "জয়ের",
+          "start": 2.3600001,
+          "end": 2.76
+        },
+        {
+          "text": "কথা।",
+          "start": 2.76,
+          "end": 3.16
+        },
+        {
+          "text": "পুরো",
+          "start": 3.558768,
+          "end": 3.88
+        },
+        {
+          "text": "উঠান",
+          "start": 3.8800004,
+          "end": 4.2
+        },
+        {
+          "text": "ভরে",
+          "start": 4.200003,
+          "end": 4.44
+        },
+        {
+          "text": "যেত।",
+          "start": 4.44,
+          "end": 4.84
+        }
+      ]
+    },
+    {
+      "speaker": "ফেলু",
+      "id": "felu",
+      "voice": "BOY",
+      "onscreen": true,
+      "emotions": [
+        "teasing"
+      ],
+      "text": "তারপর চাচা থাপ্পড় দিল, রেডিও অজ্ঞান।",
+      "audio": "lines/009_felu.wav",
+      "start": 25.68,
+      "duration": 3.36,
+      "words": [
+        {
+          "text": "তারপর",
+          "start": 0.11999828,
+          "end": 0.52
+        },
+        {
+          "text": "চাচা",
+          "start": 0.52000576,
+          "end": 0.84
+        },
+        {
+          "text": "থাপ্পড়",
+          "start": 0.84000194,
+          "end": 1.32
+        },
+        {
+          "text": "দিল,",
+          "start": 1.3200004,
+          "end": 1.64
+        },
+        {
+          "text": "রেডিও",
+          "start": 2.0197482,
+          "end": 2.76
+        },
+        {
+          "text": "অজ্ঞান।",
+          "start": 2.7600276,
+          "end": 3.24
+        }
+      ]
+    },
+    {
+      "speaker": "গেদু চাচা",
+      "id": "gedu",
+      "voice": "MAN",
+      "onscreen": true,
+      "emotions": [
+        "defensive"
+      ],
+      "text": "থাপ্পড় না, চিকিৎসা।",
+      "audio": "lines/010_gedu.wav",
+      "start": 29.29,
+      "duration": 1.92,
+      "words": [
+        {
+          "text": "থাপ্পড়",
+          "start": 0.11993221,
+          "end": 0.68
+        },
+        {
+          "text": "না,",
+          "start": 0.68,
+          "end": 0.92
+        },
+        {
+          "text": "চিকিৎসা।",
+          "start": 1.1432524,
+          "end": 1.8
+        }
+      ]
+    },
+    {
+      "speaker": "গেদু চাচা",
+      "id": "gedu",
+      "voice": "MAN",
+      "onscreen": true,
+      "emotions": [
+        "grunts"
+      ],
+      "text": "এই দেখ, এক থাপ্পড়ে চালু।",
+      "audio": "lines/011_gedu.wav",
+      "start": 31.46,
+      "duration": 2.0,
+      "words": [
+        {
+          "text": "এই",
+          "start": 0.11998416,
+          "end": 0.28
+        },
+        {
+          "text": "দেখ,",
+          "start": 0.28,
+          "end": 0.6
+        },
+        {
+          "text": "এক",
+          "start": 0.7576924,
+          "end": 1.16
+        },
+        {
+          "text": "থাপ্পড়ে",
+          "start": 1.1600037,
+          "end": 1.56
+        },
+        {
+          "text": "চালু।",
+          "start": 1.5600001,
+          "end": 1.88
+        }
+      ]
+    },
+    {
+      "speaker": "ফেলু",
+      "id": "felu",
+      "voice": "BOY",
+      "onscreen": true,
+      "emotions": [
+        "laughs"
+      ],
+      "text": "চাচা, ঢাকনা উড়ে গেছে। আপনার রেডিও স্বাধীন হয়ে গেছে।",
+      "audio": "lines/012_felu.wav",
+      "start": 33.71,
+      "duration": 5.12,
+      "words": [
+        {
+          "text": "চাচা,",
+          "start": 1.16,
+          "end": 1.48
+        },
+        {
+          "text": "ঢাকনা",
+          "start": 1.8794888,
+          "end": 2.36
+        },
+        {
+          "text": "উড়ে",
+          "start": 2.36,
+          "end": 2.52
+        },
+        {
+          "text": "গেছে।",
+          "start": 2.52,
+          "end": 2.92
+        },
+        {
+          "text": "আপনার",
+          "start": 3.3125815,
+          "end": 3.72
+        },
+        {
+          "text": "রেডিও",
+          "start": 3.72,
+          "end": 4.04
+        },
+        {
+          "text": "স্বাধীন",
+          "start": 4.0400004,
+          "end": 4.52
+        },
+        {
+          "text": "হয়ে",
+          "start": 4.52,
+          "end": 4.68
+        },
+        {
+          "text": "গেছে।",
+          "start": 4.68,
+          "end": 5
+        }
+      ]
+    },
+    {
+      "speaker": "গেদু চাচা",
+      "id": "gedu",
+      "voice": "MAN",
+      "onscreen": true,
+      "emotions": [
+        "annoyed"
+      ],
+      "text": "হাসিস না। গ্রামের সবাই ভয়ে আছে। খবর শুনলে সাহস পায়।",
+      "audio": "lines/013_gedu.wav",
+      "start": 39.08,
+      "duration": 4.16,
+      "words": [
+        {
+          "text": "হাসিস",
+          "start": 0.11998944,
+          "end": 0.6
+        },
+        {
+          "text": "না।",
+          "start": 0.6,
+          "end": 0.76
+        },
+        {
+          "text": "গ্রামের",
+          "start": 0.9501667,
+          "end": 1.4
+        },
+        {
+          "text": "সবাই",
+          "start": 1.4000052,
+          "end": 1.72
+        },
+        {
+          "text": "ভয়ে",
+          "start": 1.7200003,
+          "end": 2.12
+        },
+        {
+          "text": "আছে।",
+          "start": 2.1200001,
+          "end": 2.44
+        },
+        {
+          "text": "খবর",
+          "start": 2.6664135,
+          "end": 3.08
+        },
+        {
+          "text": "শুনলে",
+          "start": 3.08,
+          "end": 3.4
+        },
+        {
+          "text": "সাহস",
+          "start": 3.4,
+          "end": 3.88
+        },
+        {
+          "text": "পায়।",
+          "start": 3.88,
+          "end": 4.04
+        }
+      ]
+    },
+    {
+      "speaker": "ফেলু",
+      "id": "felu",
+      "voice": "BOY",
+      "onscreen": true,
+      "emotions": [
+        "bitter"
+      ],
+      "text": "সাহস দিয়ে কী হবে? আমরা কিছুই করতে পারব না।",
+      "audio": "lines/014_felu.wav",
+      "start": 43.49,
+      "duration": 3.44,
+      "words": [
+        {
+          "text": "সাহস",
+          "start": 0.11999679,
+          "end": 0.6
+        },
+        {
+          "text": "দিয়ে",
+          "start": 0.6,
+          "end": 0.76
+        },
+        {
+          "text": "কী",
+          "start": 0.76000077,
+          "end": 1
+        },
+        {
+          "text": "হবে?",
+          "start": 1,
+          "end": 1.32
+        },
+        {
+          "text": "আমরা",
+          "start": 1.9218208,
+          "end": 2.2
+        },
+        {
+          "text": "কিছুই",
+          "start": 2.2,
+          "end": 2.52
+        },
+        {
+          "text": "করতে",
+          "start": 2.5200002,
+          "end": 2.84
+        },
+        {
+          "text": "পারব",
+          "start": 2.84,
+          "end": 3.16
+        },
+        {
+          "text": "না।",
+          "start": 3.16,
+          "end": 3.32
+        }
+      ]
+    },
+    {
+      "speaker": "গেদু চাচা",
+      "id": "gedu",
+      "voice": "MAN",
+      "onscreen": true,
+      "emotions": [
+        "serious"
+      ],
+      "text": "যে ভাবে কিছু পারব না, সে চেষ্টাও করে না।",
+      "audio": "lines/015_gedu.wav",
+      "start": 47.18,
+      "duration": 3.12,
+      "words": [
+        {
+          "text": "যে",
+          "start": 0.11999825,
+          "end": 0.36
+        },
+        {
+          "text": "ভাবে",
+          "start": 0.36000004,
+          "end": 0.6
+        },
+        {
+          "text": "কিছু",
+          "start": 0.6,
+          "end": 0.92
+        },
+        {
+          "text": "পারব",
+          "start": 0.9200015,
+          "end": 1.4
+        },
+        {
+          "text": "না,",
+          "start": 1.4,
+          "end": 1.64
+        },
+        {
+          "text": "সে",
+          "start": 1.8481488,
+          "end": 2.04
+        },
+        {
+          "text": "চেষ্টাও",
+          "start": 2.040002,
+          "end": 2.6
+        },
+        {
+          "text": "করে",
+          "start": 2.6,
+          "end": 2.84
+        },
+        {
+          "text": "না।",
+          "start": 2.84,
+          "end": 3
+        }
+      ]
+    },
+    {
+      "speaker": "টুনি",
+      "id": "tuni",
+      "voice": "GIRL",
+      "onscreen": true,
+      "emotions": [
+        "sad"
+      ],
+      "text": "চাচা, কাল রাতে মা কাঁদছিল।",
+      "audio": "lines/016_tuni.wav",
+      "start": 50.55,
+      "duration": 2.56,
+      "words": [
+        {
+          "text": "চাচা,",
+          "start": 0.11988585,
+          "end": 0.68
+        },
+        {
+          "text": "কাল",
+          "start": 0.89471877,
+          "end": 1.24
+        },
+        {
+          "text": "রাতে",
+          "start": 1.24,
+          "end": 1.4
+        },
+        {
+          "text": "মা",
+          "start": 1.4006456,
+          "end": 1.72
+        },
+        {
+          "text": "কাঁদছিল।",
+          "start": 1.7200009,
+          "end": 2.44
+        }
+      ]
+    },
+    {
+      "speaker": "গেদু চাচা",
+      "id": "gedu",
+      "voice": "MAN",
+      "onscreen": true,
+      "emotions": [
+        "gently"
+      ],
+      "text": "কেন রে মা?",
+      "audio": "lines/017_gedu.wav",
+      "start": 53.36,
+      "duration": 1.04,
+      "words": [
+        {
+          "text": "কেন",
+          "start": 0.11970494,
+          "end": 0.44
+        },
+        {
+          "text": "রে",
+          "start": 0.44,
+          "end": 0.6
+        },
+        {
+          "text": "মা?",
+          "start": 0.6,
+          "end": 0.92
+        }
+      ]
+    },
+    {
+      "speaker": "টুনি",
+      "id": "tuni",
+      "voice": "GIRL",
+      "onscreen": true,
+      "emotions": [
+        "voice breaking"
+      ],
+      "text": "ভাইয়া তিন মাস খবর দেয় না।",
+      "audio": "lines/018_tuni.wav",
+      "start": 54.65,
+      "duration": 1.76,
+      "words": [
+        {
+          "text": "ভাইয়া",
+          "start": 0.11992011,
+          "end": 0.44
+        },
+        {
+          "text": "তিন",
+          "start": 0.4400007,
+          "end": 0.68
+        },
+        {
+          "text": "মাস",
+          "start": 0.68000007,
+          "end": 0.92
+        },
+        {
+          "text": "খবর",
+          "start": 0.92000127,
+          "end": 1.24
+        },
+        {
+          "text": "দেয়",
+          "start": 1.2400002,
+          "end": 1.48
+        },
+        {
+          "text": "না।",
+          "start": 1.48,
+          "end": 1.72
+        }
+      ]
+    },
+    {
+      "speaker": "গেদু চাচা",
+      "id": "gedu",
+      "voice": "MAN",
+      "onscreen": true,
+      "emotions": [
+        "long pause",
+        "quietly"
+      ],
+      "text": "রেডিও ঠিক হবে। আজ রাতেই।",
+      "audio": "lines/019_gedu.wav",
+      "start": 56.66,
+      "duration": 2.72,
+      "words": [
+        {
+          "text": "রেডিও",
+          "start": 0.11999956,
+          "end": 0.6
+        },
+        {
+          "text": "ঠিক",
+          "start": 0.60000056,
+          "end": 1
+        },
+        {
+          "text": "হবে।",
+          "start": 1,
+          "end": 1.32
+        },
+        {
+          "text": "আজ",
+          "start": 1.7036126,
+          "end": 2.04
+        },
+        {
+          "text": "রাতেই।",
+          "start": 2.0400002,
+          "end": 2.6
+        }
+      ]
+    },
+    {
+      "speaker": "ফেলু",
+      "id": "felu",
+      "voice": "BOY",
+      "onscreen": true,
+      "emotions": [
+        "whispering"
+      ],
+      "text": "চাচা, পার্টস পাবেন কই?",
+      "audio": "lines/020_felu.wav",
+      "start": 59.63,
+      "duration": 2.16,
+      "words": [
+        {
+          "text": "চাচা,",
+          "start": 0.119977415,
+          "end": 0.6
+        },
+        {
+          "text": "পার্টস",
+          "start": 0.9940638,
+          "end": 1.4
+        },
+        {
+          "text": "পাবেন",
+          "start": 1.4000001,
+          "end": 1.72
+        },
+        {
+          "text": "কই?",
+          "start": 1.72,
+          "end": 2.04
+        }
+      ]
+    },
+    {
+      "speaker": "গেদু চাচা",
+      "id": "gedu",
+      "voice": "MAN",
+      "onscreen": true,
+      "emotions": [
+        "sighs"
+      ],
+      "text": "পার্টস নাই। গলা আছে।",
+      "audio": "lines/021_gedu.wav",
+      "start": 62.04,
+      "duration": 2.08,
+      "words": [
+        {
+          "text": "পার্টস",
+          "start": 0.119966045,
+          "end": 0.6
+        },
+        {
+          "text": "নাই।",
+          "start": 0.6,
+          "end": 0.84
+        },
+        {
+          "text": "গলা",
+          "start": 1.0708293,
+          "end": 1.64
+        },
+        {
+          "text": "আছে।",
+          "start": 1.64,
+          "end": 1.96
+        }
+      ]
+    },
+    {
+      "speaker": "টুনির মা",
+      "id": "tuni_ma",
+      "voice": "WOMAN",
+      "onscreen": true,
+      "emotions": [
+        "weak",
+        "sad"
+      ],
+      "text": "টুনি, দরজা বন্ধ কর। আজও কোনো খবর আসবে না।",
+      "audio": "lines/022_tuni_ma.wav",
+      "start": 64.37,
+      "duration": 3.44,
+      "words": [
+        {
+          "text": "টুনি,",
+          "start": 0.11996604,
+          "end": 0.52
+        },
+        {
+          "text": "দরজা",
+          "start": 0.7311614,
+          "end": 1.16
+        },
+        {
+          "text": "বন্ধ",
+          "start": 1.16,
+          "end": 1.48
+        },
+        {
+          "text": "কর।",
+          "start": 1.48,
+          "end": 1.72
+        },
+        {
+          "text": "আজও",
+          "start": 1.9794148,
+          "end": 2.28
+        },
+        {
+          "text": "কোনো",
+          "start": 2.28,
+          "end": 2.52
+        },
+        {
+          "text": "খবর",
+          "start": 2.52,
+          "end": 2.92
+        },
+        {
+          "text": "আসবে",
+          "start": 2.92,
+          "end": 3.16
+        },
+        {
+          "text": "না।",
+          "start": 3.16,
+          "end": 3.32
+        }
+      ]
+    },
+    {
+      "speaker": "টুনি",
+      "id": "tuni",
+      "voice": "GIRL",
+      "onscreen": true,
+      "emotions": [
+        "excited"
+      ],
+      "text": "মা, শোনো! রেডিও বাজছে!",
+      "audio": "lines/023_tuni.wav",
+      "start": 68.06,
+      "duration": 2.08,
+      "words": [
+        {
+          "text": "মা,",
+          "start": 0.119851105,
+          "end": 0.52
+        },
+        {
+          "text": "শোনো!",
+          "start": 0.5987855,
+          "end": 1.08
+        },
+        {
+          "text": "রেডিও",
+          "start": 1.0807111,
+          "end": 1.48
+        },
+        {
+          "text": "বাজছে!",
+          "start": 1.48,
+          "end": 2.04
+        }
+      ]
+    },
+    {
+      "speaker": "গেদু চাচা",
+      "id": "gedu",
+      "voice": "MAN",
+      "onscreen": true,
+      "emotions": [
+        "radio voice",
+        "calm"
+      ],
+      "text": "ভয় পাবেন না। ছেলেরা লড়ছে। দরজায় আলো রাখুন।",
+      "audio": "lines/024_gedu.wav",
+      "start": 70.39,
+      "duration": 3.44,
+      "words": [
+        {
+          "text": "ভয়",
+          "start": 0.11996834,
+          "end": 0.44
+        },
+        {
+          "text": "পাবেন",
+          "start": 0.44,
+          "end": 0.76
+        },
+        {
+          "text": "না।",
+          "start": 0.76,
+          "end": 0.92
+        },
+        {
+          "text": "ছেলেরা",
+          "start": 1.0784817,
+          "end": 1.48
+        },
+        {
+          "text": "লড়ছে।",
+          "start": 1.48,
+          "end": 2.04
+        },
+        {
+          "text": "দরজায়",
+          "start": 2.1831753,
+          "end": 2.76
+        },
+        {
+          "text": "আলো",
+          "start": 2.84,
+          "end": 2.84
+        },
+        {
+          "text": "রাখুন।",
+          "start": 2.84,
+          "end": 3.32
+        }
+      ]
+    },
+    {
+      "speaker": "টুনির মা",
+      "id": "tuni_ma",
+      "voice": "WOMAN",
+      "onscreen": true,
+      "emotions": [
+        "hopeful",
+        "trembling"
+      ],
+      "text": "ছেলেরা ভালো আছে?",
+      "audio": "lines/025_tuni_ma.wav",
+      "start": 74.08,
+      "duration": 1.36,
+      "words": [
+        {
+          "text": "ছেলেরা",
+          "start": 0.119945034,
+          "end": 0.52
+        },
+        {
+          "text": "ভালো",
+          "start": 0.52,
+          "end": 0.84
+        },
+        {
+          "text": "আছে?",
+          "start": 0.84000003,
+          "end": 1.24
+        }
+      ]
+    },
+    {
+      "speaker": "গেদু চাচা",
+      "id": "gedu",
+      "voice": "MAN",
+      "onscreen": true,
+      "emotions": [
+        "radio voice",
+        "slow"
+      ],
+      "text": "ঘাটের ওপারে পুল আবার আমাদের ছেলেদের হাতে।",
+      "audio": "lines/026_gedu.wav",
+      "start": 75.69,
+      "duration": 3.2,
+      "words": [
+        {
+          "text": "ঘাটের",
+          "start": 0.11999569,
+          "end": 0.68
+        },
+        {
+          "text": "ওপারে",
+          "start": 0.68000007,
+          "end": 1
+        },
+        {
+          "text": "পুল",
+          "start": 1.000012,
+          "end": 1.56
+        },
+        {
+          "text": "আবার",
+          "start": 1.5600001,
+          "end": 1.8
+        },
+        {
+          "text": "আমাদের",
+          "start": 1.8421544,
+          "end": 2.28
+        },
+        {
+          "text": "ছেলেদের",
+          "start": 2.2800004,
+          "end": 3
+        },
+        {
+          "text": "হাতে।",
+          "start": 3.08,
+          "end": 3.08
+        }
+      ]
+    },
+    {
+      "speaker": "টুনির মা",
+      "id": "tuni_ma",
+      "voice": "WOMAN",
+      "onscreen": true,
+      "emotions": [
+        "determined"
+      ],
+      "text": "তাহলে আমি আজ চুলা জ্বালাব। ওরা ফিরলে খাবে।",
+      "audio": "lines/027_tuni_ma.wav",
+      "start": 79.14,
+      "duration": 3.2,
+      "words": [
+        {
+          "text": "তাহলে",
+          "start": 0.119982935,
+          "end": 0.44
+        },
+        {
+          "text": "আমি",
+          "start": 0.44000003,
+          "end": 0.76
+        },
+        {
+          "text": "আজ",
+          "start": 0.7600002,
+          "end": 1
+        },
+        {
+          "text": "চুলা",
+          "start": 1,
+          "end": 1.24
+        },
+        {
+          "text": "জ্বালাব।",
+          "start": 1.24,
+          "end": 1.72
+        },
+        {
+          "text": "ওরা",
+          "start": 2.006523,
+          "end": 2.28
+        },
+        {
+          "text": "ফিরলে",
+          "start": 2.2800004,
+          "end": 2.68
+        },
+        {
+          "text": "খাবে।",
+          "start": 2.68,
+          "end": 3.08
+        }
+      ]
+    },
+    {
+      "speaker": "গেদু চাচা",
+      "id": "gedu",
+      "voice": "MAN",
+      "onscreen": true,
+      "emotions": [
+        "radio voice",
+        "coughs"
+      ],
+      "text": "খক খক! ...এখন বিজ্ঞাপন বিরতি।",
+      "audio": "lines/028_gedu.wav",
+      "start": 82.59,
+      "duration": 2.32,
+      "words": [
+        {
+          "text": "খক",
+          "start": 0.119945675,
+          "end": 0.44
+        },
+        {
+          "text": "খক!",
+          "start": 0.44000015,
+          "end": 0.84
+        },
+        {
+          "text": "...এখন",
+          "start": 0.9124568,
+          "end": 1.24
+        },
+        {
+          "text": "বিজ্ঞাপন",
+          "start": 1.24,
+          "end": 1.72
+        },
+        {
+          "text": "বিরতি।",
+          "start": 1.72,
+          "end": 2.2
+        }
+      ]
+    },
+    {
+      "speaker": "টুনি",
+      "id": "tuni",
+      "voice": "GIRL",
+      "onscreen": true,
+      "emotions": [
+        "suspicious"
+      ],
+      "text": "রেডিও কাশে?",
+      "audio": "lines/029_tuni.wav",
+      "start": 85.16,
+      "duration": 1.12,
+      "words": [
+        {
+          "text": "রেডিও",
+          "start": 0.11993291,
+          "end": 0.52
+        },
+        {
+          "text": "কাশে?",
+          "start": 0.5200001,
+          "end": 1
+        }
+      ]
+    },
+    {
+      "speaker": "টুনি",
+      "id": "tuni",
+      "voice": "GIRL",
+      "onscreen": true,
+      "emotions": [
+        "surprised",
+        "gasps"
+      ],
+      "text": "চাচা! রেডিও তুমি?",
+      "audio": "lines/030_tuni.wav",
+      "start": 86.53,
+      "duration": 1.6,
+      "words": [
+        {
+          "text": "চাচা!",
+          "start": 0.11998243,
+          "end": 0.68
+        },
+        {
+          "text": "রেডিও",
+          "start": 0.7579871,
+          "end": 1.16
+        },
+        {
+          "text": "তুমি?",
+          "start": 1.16,
+          "end": 1.56
+        }
+      ]
+    },
+    {
+      "speaker": "গেদু চাচা",
+      "id": "gedu",
+      "voice": "MAN",
+      "onscreen": true,
+      "emotions": [
+        "whispering"
+      ],
+      "text": "আস্তে! খবরটা সত্যি, ঘাটের মাঝির কাছে শোনা। শুধু গলাটা আমার।",
+      "audio": "lines/031_gedu.wav",
+      "start": 88.38,
+      "duration": 4.32,
+      "words": [
+        {
+          "text": "আস্তে!",
+          "start": 0.11999361,
+          "end": 0.52
+        },
+        {
+          "text": "খবরটা",
+          "start": 0.6702163,
+          "end": 1.16
+        },
+        {
+          "text": "সত্যি,",
+          "start": 1.160002,
+          "end": 1.56
+        },
+        {
+          "text": "ঘাটের",
+          "start": 1.7079914,
+          "end": 2.12
+        },
+        {
+          "text": "মাঝির",
+          "start": 2.1200001,
+          "end": 2.52
+        },
+        {
+          "text": "কাছে",
+          "start": 2.52,
+          "end": 2.76
+        },
+        {
+          "text": "শোনা।",
+          "start": 2.76,
+          "end": 3.08
+        },
+        {
+          "text": "শুধু",
+          "start": 3.213098,
+          "end": 3.48
+        },
+        {
+          "text": "গলাটা",
+          "start": 3.48,
+          "end": 3.96
+        },
+        {
+          "text": "আমার।",
+          "start": 3.96,
+          "end": 4.2
+        }
+      ]
+    },
+    {
+      "speaker": "ফেলু",
+      "id": "felu",
+      "voice": "BOY",
+      "onscreen": true,
+      "emotions": [
+        "ashamed"
+      ],
+      "text": "চাচা, হাঁড়ির ভেতর মুখ দিয়ে পড়লেন?",
+      "audio": "lines/032_felu.wav",
+      "start": 92.95,
+      "duration": 2.88,
+      "words": [
+        {
+          "text": "চাচা,",
+          "start": 0.119995564,
+          "end": 0.76
+        },
+        {
+          "text": "হাঁড়ির",
+          "start": 1.0652565,
+          "end": 1.48
+        },
+        {
+          "text": "ভেতর",
+          "start": 1.48,
+          "end": 1.8
+        },
+        {
+          "text": "মুখ",
+          "start": 1.8,
+          "end": 2.04
+        },
+        {
+          "text": "দিয়ে",
+          "start": 2.12,
+          "end": 2.2
+        },
+        {
+          "text": "পড়লেন?",
+          "start": 2.2,
+          "end": 2.76
+        }
+      ]
+    },
+    {
+      "speaker": "গেদু চাচা",
+      "id": "gedu",
+      "voice": "MAN",
+      "onscreen": true,
+      "emotions": [
+        "proud"
+      ],
+      "text": "হাঁড়ি না থাকলে রেডিওর আওয়াজ আসে?",
+      "audio": "lines/033_gedu.wav",
+      "start": 96.08,
+      "duration": 2.48,
+      "words": [
+        {
+          "text": "হাঁড়ি",
+          "start": 0.11998401,
+          "end": 0.52
+        },
+        {
+          "text": "না",
+          "start": 0.52,
+          "end": 0.68
+        },
+        {
+          "text": "থাকলে",
+          "start": 0.6800002,
+          "end": 1.32
+        },
+        {
+          "text": "রেডিওর",
+          "start": 1.3206946,
+          "end": 1.88
+        },
+        {
+          "text": "আওয়াজ",
+          "start": 1.88,
+          "end": 2.12
+        },
+        {
+          "text": "আসে?",
+          "start": 2.1200001,
+          "end": 2.36
+        }
+      ]
+    },
+    {
+      "speaker": "টুনি",
+      "id": "tuni",
+      "voice": "GIRL",
+      "onscreen": true,
+      "emotions": [
+        "hopeful"
+      ],
+      "text": "ভাইয়ার খবরও বলবে?",
+      "audio": "lines/034_tuni.wav",
+      "start": 98.81,
+      "duration": 1.44,
+      "words": [
+        {
+          "text": "ভাইয়ার",
+          "start": 0.11970981,
+          "end": 0.44
+        },
+        {
+          "text": "খবরও",
+          "start": 0.44000003,
+          "end": 0.84
+        },
+        {
+          "text": "বলবে?",
+          "start": 0.84000003,
+          "end": 1.32
+        }
+      ]
+    },
+    {
+      "speaker": "গেদু চাচা",
+      "id": "gedu",
+      "voice": "MAN",
+      "onscreen": true,
+      "emotions": [
+        "tender"
+      ],
+      "text": "যা জানি না, তা বলব না মা। মিথ্যা আশা দিলে খবরের দাম থাকে না।",
+      "audio": "lines/035_gedu.wav",
+      "start": 100.5,
+      "duration": 5.04,
+      "words": [
+        {
+          "text": "যা",
+          "start": 0.11999664,
+          "end": 0.36
+        },
+        {
+          "text": "জানি",
+          "start": 0.36000004,
+          "end": 0.76
+        },
+        {
+          "text": "না,",
+          "start": 0.76,
+          "end": 1.16
+        },
+        {
+          "text": "তা",
+          "start": 1.3903232,
+          "end": 1.48
+        },
+        {
+          "text": "বলব",
+          "start": 1.48,
+          "end": 1.88
+        },
+        {
+          "text": "না",
+          "start": 1.88,
+          "end": 2.04
+        },
+        {
+          "text": "মা।",
+          "start": 2.04,
+          "end": 2.28
+        },
+        {
+          "text": "মিথ্যা",
+          "start": 2.6107652,
+          "end": 3.16
+        },
+        {
+          "text": "আশা",
+          "start": 3.16,
+          "end": 3.48
+        },
+        {
+          "text": "দিলে",
+          "start": 3.48,
+          "end": 3.72
+        },
+        {
+          "text": "খবরের",
+          "start": 3.72,
+          "end": 4.12
+        },
+        {
+          "text": "দাম",
+          "start": 4.12,
+          "end": 4.44
+        },
+        {
+          "text": "থাকে",
+          "start": 4.44,
+          "end": 4.68
+        },
+        {
+          "text": "না।",
+          "start": 4.68,
+          "end": 4.92
+        }
+      ]
+    },
+    {
+      "speaker": "ফেলু",
+      "id": "felu",
+      "voice": "BOY",
+      "onscreen": true,
+      "emotions": [
+        "determined"
+      ],
+      "text": "কাল থেকে ঘাটে আমি যাব। সত্যি খবর এনে দেব।",
+      "audio": "lines/036_felu.wav",
+      "start": 105.79,
+      "duration": 3.36,
+      "words": [
+        {
+          "text": "কাল",
+          "start": 0.119982265,
+          "end": 0.28
+        },
+        {
+          "text": "থেকে",
+          "start": 0.28002217,
+          "end": 0.6
+        },
+        {
+          "text": "ঘাটে",
+          "start": 0.6,
+          "end": 0.92
+        },
+        {
+          "text": "আমি",
+          "start": 0.92,
+          "end": 1.08
+        },
+        {
+          "text": "যাব।",
+          "start": 1.08,
+          "end": 1.48
+        },
+        {
+          "text": "সত্যি",
+          "start": 1.9702324,
+          "end": 2.44
+        },
+        {
+          "text": "খবর",
+          "start": 2.44,
+          "end": 2.84
+        },
+        {
+          "text": "এনে",
+          "start": 2.84,
+          "end": 3
+        },
+        {
+          "text": "দেব।",
+          "start": 3,
+          "end": 3.24
+        }
+      ]
+    },
+    {
+      "speaker": "গেদু চাচা",
+      "id": "gedu",
+      "voice": "MAN",
+      "onscreen": true,
+      "emotions": [
+        "surprised"
+      ],
+      "text": "তুই? সকাল দশটায় যার ঘুম ভাঙে?",
+      "audio": "lines/037_gedu.wav",
+      "start": 109.4,
+      "duration": 2.8,
+      "words": [
+        {
+          "text": "তুই?",
+          "start": 0.11999184,
+          "end": 0.52
+        },
+        {
+          "text": "সকাল",
+          "start": 0.85194266,
+          "end": 1.4
+        },
+        {
+          "text": "দশটায়",
+          "start": 1.4000007,
+          "end": 1.96
+        },
+        {
+          "text": "যার",
+          "start": 2.04,
+          "end": 2.04
+        },
+        {
+          "text": "ঘুম",
+          "start": 2.0400002,
+          "end": 2.44
+        },
+        {
+          "text": "ভাঙে?",
+          "start": 2.44,
+          "end": 2.68
+        }
+      ]
+    },
+    {
+      "speaker": "ফেলু",
+      "id": "felu",
+      "voice": "BOY",
+      "onscreen": true,
+      "emotions": [
+        "sincere"
+      ],
+      "text": "কাল ভোরে ভাঙবে।",
+      "audio": "lines/038_felu.wav",
+      "start": 112.45,
+      "duration": 1.36,
+      "words": [
+        {
+          "text": "কাল",
+          "start": 0.11979222,
+          "end": 0.36
+        },
+        {
+          "text": "ভোরে",
+          "start": 0.3600012,
+          "end": 0.68
+        },
+        {
+          "text": "ভাঙবে।",
+          "start": 0.6800001,
+          "end": 1.24
+        }
+      ]
+    },
+    {
+      "speaker": "টুনি",
+      "id": "tuni",
+      "voice": "GIRL",
+      "onscreen": true,
+      "emotions": [
+        "brave"
+      ],
+      "text": "তাহলে আমি আলোটা ধরব।",
+      "audio": "lines/039_tuni.wav",
+      "start": 114.06,
+      "duration": 1.6,
+      "words": [
+        {
+          "text": "তাহলে",
+          "start": 0.1197604,
+          "end": 0.44
+        },
+        {
+          "text": "আমি",
+          "start": 0.44,
+          "end": 0.6
+        },
+        {
+          "text": "আলোটা",
+          "start": 0.6000003,
+          "end": 1
+        },
+        {
+          "text": "ধরব।",
+          "start": 1,
+          "end": 1.48
+        }
+      ]
+    },
+    {
+      "speaker": "ন্যারেটর",
+      "id": "narrator",
+      "voice": "NARRATOR",
+      "onscreen": false,
+      "emotions": [
+        "inspiring"
+      ],
+      "text": "অন্ধকারে একটা সত্যি, সাহসী কণ্ঠও অনেক। যাচাই করে কথা ছড়াও। একমত হলে শেয়ার করো।",
+      "audio": "lines/040_narrator.wav",
+      "start": 115.91,
+      "duration": 7.12,
+      "words": [
+        {
+          "text": "অন্ধকারে",
+          "start": 0.11999618,
+          "end": 0.76
+        },
+        {
+          "text": "একটা",
+          "start": 0.7600001,
+          "end": 1
+        },
+        {
+          "text": "সত্যি,",
+          "start": 1.0000011,
+          "end": 1.72
+        },
+        {
+          "text": "সাহসী",
+          "start": 1.9469048,
+          "end": 2.52
+        },
+        {
+          "text": "কণ্ঠও",
+          "start": 2.52,
+          "end": 3.08
+        },
+        {
+          "text": "অনেক।",
+          "start": 3.08,
+          "end": 3.48
+        },
+        {
+          "text": "যাচাই",
+          "start": 3.9601934,
+          "end": 4.44
+        },
+        {
+          "text": "করে",
+          "start": 4.44,
+          "end": 4.68
+        },
+        {
+          "text": "কথা",
+          "start": 4.68,
+          "end": 5
+        },
+        {
+          "text": "ছড়াও।",
+          "start": 5,
+          "end": 5.4
+        },
+        {
+          "text": "একমত",
+          "start": 5.7944736,
+          "end": 6.2
+        },
+        {
+          "text": "হলে",
+          "start": 6.2,
+          "end": 6.36
+        },
+        {
+          "text": "শেয়ার",
+          "start": 6.36,
+          "end": 6.68
+        },
+        {
+          "text": "করো।",
+          "start": 6.680002,
+          "end": 7
+        }
+      ]
+    }
+  ],
+  "number": 3,
+  "total": 123.28
+}

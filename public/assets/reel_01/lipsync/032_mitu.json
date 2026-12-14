@@ -1,0 +1,20 @@
+{
+  "metadata": {
+    "soundFile": "D:\\golpo-jonaki\\public\\assets\\reel_01\\lines\\032_mitu.wav",
+    "duration": 1.60
+  },
+  "mouthCues": [
+    { "start": 0.00, "end": 0.12, "value": "X" },
+    { "start": 0.12, "end": 0.33, "value": "B" },
+    { "start": 0.33, "end": 0.40, "value": "C" },
+    { "start": 0.40, "end": 0.54, "value": "B" },
+    { "start": 0.54, "end": 0.61, "value": "C" },
+    { "start": 0.61, "end": 0.82, "value": "F" },
+    { "start": 0.82, "end": 1.10, "value": "B" },
+    { "start": 1.10, "end": 1.17, "value": "C" },
+    { "start": 1.17, "end": 1.31, "value": "B" },
+    { "start": 1.31, "end": 1.38, "value": "C" },
+    { "start": 1.38, "end": 1.52, "value": "B" },
+    { "start": 1.52, "end": 1.60, "value": "X" }
+  ]
+}

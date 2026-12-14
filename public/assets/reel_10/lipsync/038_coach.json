@@ -1,0 +1,18 @@
+{
+  "metadata": {
+    "soundFile": "D:\\golpo-jonaki\\public\\assets\\reel_10\\lines\\038_coach.wav",
+    "duration": 1.20
+  },
+  "mouthCues": [
+    { "start": 0.00, "end": 0.04, "value": "X" },
+    { "start": 0.04, "end": 0.10, "value": "B" },
+    { "start": 0.10, "end": 0.16, "value": "A" },
+    { "start": 0.16, "end": 0.31, "value": "E" },
+    { "start": 0.31, "end": 0.52, "value": "B" },
+    { "start": 0.52, "end": 0.66, "value": "F" },
+    { "start": 0.66, "end": 0.79, "value": "B" },
+    { "start": 0.79, "end": 1.04, "value": "F" },
+    { "start": 1.04, "end": 1.18, "value": "B" },
+    { "start": 1.18, "end": 1.20, "value": "X" }
+  ]
+}

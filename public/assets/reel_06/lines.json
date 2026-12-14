@@ -1,0 +1,1608 @@
+{
+  "title": "মায়ের ভাতের হাঁড়ি",
+  "lines": [
+    {
+      "speaker": "পটল",
+      "id": "potol",
+      "voice": "MAN",
+      "onscreen": true,
+      "emotions": [
+        "dramatic"
+      ],
+      "text": "খালা, আমি মারা যাচ্ছি!",
+      "audio": "lines/001_potol.wav",
+      "start": 0.0,
+      "duration": 2.0,
+      "words": [
+        {
+          "text": "খালা,",
+          "start": 0.11999156,
+          "end": 0.6
+        },
+        {
+          "text": "আমি",
+          "start": 0.820175,
+          "end": 1.08
+        },
+        {
+          "text": "মারা",
+          "start": 1.08,
+          "end": 1.48
+        },
+        {
+          "text": "যাচ্ছি!",
+          "start": 1.4800009,
+          "end": 1.88
+        }
+      ]
+    },
+    {
+      "speaker": "আমেনা",
+      "id": "amena",
+      "voice": "WOMAN",
+      "onscreen": true,
+      "emotions": [
+        "worried"
+      ],
+      "text": "কী হইছে বাবা?",
+      "audio": "lines/002_amena.wav",
+      "start": 2.25,
+      "duration": 1.04,
+      "words": [
+        {
+          "text": "কী",
+          "start": 0.118914,
+          "end": 0.28
+        },
+        {
+          "text": "হইছে",
+          "start": 0.28,
+          "end": 0.6
+        },
+        {
+          "text": "বাবা?",
+          "start": 0.6,
+          "end": 0.92
+        }
+      ]
+    },
+    {
+      "speaker": "পটল",
+      "id": "potol",
+      "voice": "MAN",
+      "onscreen": true,
+      "emotions": [
+        "weakly"
+      ],
+      "text": "তিন ঘণ্টা ভাত খাই নাই।",
+      "audio": "lines/003_potol.wav",
+      "start": 3.54,
+      "duration": 1.68,
+      "words": [
+        {
+          "text": "তিন",
+          "start": 0.11881611,
+          "end": 0.44
+        },
+        {
+          "text": "ঘণ্টা",
+          "start": 0.44000003,
+          "end": 0.76
+        },
+        {
+          "text": "ভাত",
+          "start": 0.76000005,
+          "end": 1.16
+        },
+        {
+          "text": "খাই",
+          "start": 1.1600001,
+          "end": 1.32
+        },
+        {
+          "text": "নাই।",
+          "start": 1.32,
+          "end": 1.56
+        }
+      ]
+    },
+    {
+      "speaker": "আমেনা",
+      "id": "amena",
+      "voice": "WOMAN",
+      "onscreen": true,
+      "emotions": [
+        "annoyed"
+      ],
+      "text": "হাত ধুয়ে বস, নাটক করিস না।",
+      "audio": "lines/004_amena.wav",
+      "start": 5.47,
+      "duration": 2.56,
+      "words": [
+        {
+          "text": "হাত",
+          "start": 0.119991764,
+          "end": 0.52
+        },
+        {
+          "text": "ধুয়ে",
+          "start": 0.52000004,
+          "end": 0.68
+        },
+        {
+          "text": "বস,",
+          "start": 0.68000007,
+          "end": 1.16
+        },
+        {
+          "text": "নাটক",
+          "start": 1.460664,
+          "end": 1.96
+        },
+        {
+          "text": "করিস",
+          "start": 1.96,
+          "end": 2.36
+        },
+        {
+          "text": "না।",
+          "start": 2.44,
+          "end": 2.44
+        }
+      ]
+    },
+    {
+      "speaker": "ন্যারেটর",
+      "id": "narrator",
+      "voice": "NARRATOR",
+      "onscreen": false,
+      "emotions": [
+        "calm"
+      ],
+      "text": "১৯৭১ সালে অনেক মা নিজে কম খেয়ে মুক্তিযোদ্ধাদের খাইয়েছেন।",
+      "audio": "lines/005_narrator.wav",
+      "start": 8.28,
+      "duration": 5.6,
+      "words": [
+        {
+          "text": "১৯৭১",
+          "start": 0.119999506,
+          "end": 1.48
+        },
+        {
+          "text": "সালে",
+          "start": 1.4800004,
+          "end": 1.88
+        },
+        {
+          "text": "অনেক",
+          "start": 1.9599844,
+          "end": 2.44
+        },
+        {
+          "text": "মা",
+          "start": 2.44,
+          "end": 2.76
+        },
+        {
+          "text": "নিজে",
+          "start": 2.8376975,
+          "end": 3.16
+        },
+        {
+          "text": "কম",
+          "start": 3.160022,
+          "end": 3.56
+        },
+        {
+          "text": "খেয়ে",
+          "start": 3.5608325,
+          "end": 3.96
+        },
+        {
+          "text": "মুক্তিযোদ্ধাদের",
+          "start": 4.0280404,
+          "end": 4.92
+        },
+        {
+          "text": "খাইয়েছেন।",
+          "start": 4.92,
+          "end": 5.48
+        }
+      ]
+    },
+    {
+      "speaker": "জামিল",
+      "id": "jamil",
+      "voice": "MAN",
+      "onscreen": true,
+      "emotions": [
+        "hesitant"
+      ],
+      "text": "মা, আমরা পাঁচজন। একটু পানি হবে?",
+      "audio": "lines/006_jamil.wav",
+      "start": 14.13,
+      "duration": 2.72,
+      "words": [
+        {
+          "text": "মা,",
+          "start": 0.11999448,
+          "end": 0.44
+        },
+        {
+          "text": "আমরা",
+          "start": 0.63978714,
+          "end": 0.92
+        },
+        {
+          "text": "পাঁচজন।",
+          "start": 0.9200003,
+          "end": 1.56
+        },
+        {
+          "text": "একটু",
+          "start": 1.7172339,
+          "end": 1.96
+        },
+        {
+          "text": "পানি",
+          "start": 1.96,
+          "end": 2.28
+        },
+        {
+          "text": "হবে?",
+          "start": 2.28,
+          "end": 2.6
+        }
+      ]
+    },
+    {
+      "speaker": "আমেনা",
+      "id": "amena",
+      "voice": "WOMAN",
+      "onscreen": true,
+      "emotions": [
+        "gently"
+      ],
+      "text": "পানি কেন, ভাত খাবা।",
+      "audio": "lines/007_amena.wav",
+      "start": 17.1,
+      "duration": 1.92,
+      "words": [
+        {
+          "text": "পানি",
+          "start": 0.11994801,
+          "end": 0.44
+        },
+        {
+          "text": "কেন,",
+          "start": 0.44,
+          "end": 0.76
+        },
+        {
+          "text": "ভাত",
+          "start": 1.0648891,
+          "end": 1.4
+        },
+        {
+          "text": "খাবা।",
+          "start": 1.4000002,
+          "end": 1.8
+        }
+      ]
+    },
+    {
+      "speaker": "পটল",
+      "id": "potol",
+      "voice": "MAN",
+      "onscreen": true,
+      "emotions": [
+        "alarmed"
+      ],
+      "text": "পাঁচজন? খালা, আমার ভাগ?",
+      "audio": "lines/008_potol.wav",
+      "start": 19.27,
+      "duration": 2.24,
+      "words": [
+        {
+          "text": "পাঁচজন?",
+          "start": 0.11998803,
+          "end": 0.84
+        },
+        {
+          "text": "খালা,",
+          "start": 0.94890815,
+          "end": 1.48
+        },
+        {
+          "text": "আমার",
+          "start": 1.5788015,
+          "end": 1.88
+        },
+        {
+          "text": "ভাগ?",
+          "start": 1.88,
+          "end": 2.12
+        }
+      ]
+    },
+    {
+      "speaker": "আমেনা",
+      "id": "amena",
+      "voice": "WOMAN",
+      "onscreen": true,
+      "emotions": [
+        "firm"
+      ],
+      "text": "তোর ভাগ আজ ছোট।",
+      "audio": "lines/009_amena.wav",
+      "start": 21.76,
+      "duration": 1.6,
+      "words": [
+        {
+          "text": "তোর",
+          "start": 0.11977815,
+          "end": 0.44
+        },
+        {
+          "text": "ভাগ",
+          "start": 0.44000033,
+          "end": 0.84
+        },
+        {
+          "text": "আজ",
+          "start": 0.84,
+          "end": 0.92
+        },
+        {
+          "text": "ছোট।",
+          "start": 0.9214974,
+          "end": 1.48
+        }
+      ]
+    },
+    {
+      "speaker": "পটল",
+      "id": "potol",
+      "voice": "MAN",
+      "onscreen": true,
+      "emotions": [
+        "offended"
+      ],
+      "text": "আমি স্থানীয় ক্ষুধার্ত, আমার অধিকার আগে।",
+      "audio": "lines/010_potol.wav",
+      "start": 23.61,
+      "duration": 2.8,
+      "words": [
+        {
+          "text": "আমি",
+          "start": 0.11999792,
+          "end": 0.36
+        },
+        {
+          "text": "স্থানীয়",
+          "start": 0.3600001,
+          "end": 0.92
+        },
+        {
+          "text": "ক্ষুধার্ত,",
+          "start": 0.9200011,
+          "end": 1.48
+        },
+        {
+          "text": "আমার",
+          "start": 1.703118,
+          "end": 2.04
+        },
+        {
+          "text": "অধিকার",
+          "start": 2.04,
+          "end": 2.52
+        },
+        {
+          "text": "আগে।",
+          "start": 2.52,
+          "end": 2.68
+        }
+      ]
+    },
+    {
+      "speaker": "জামিল",
+      "id": "jamil",
+      "voice": "MAN",
+      "onscreen": true,
+      "emotions": [
+        "chuckles"
+      ],
+      "text": "ভাই, তাহলে মাছের মাথা তুমি নাও।",
+      "audio": "lines/011_jamil.wav",
+      "start": 26.66,
+      "duration": 3.12,
+      "words": [
+        {
+          "text": "ভাই,",
+          "start": 0.92,
+          "end": 1.08
+        },
+        {
+          "text": "তাহলে",
+          "start": 1.4074234,
+          "end": 1.72
+        },
+        {
+          "text": "মাছের",
+          "start": 1.72,
+          "end": 2.2
+        },
+        {
+          "text": "মাথা",
+          "start": 2.2,
+          "end": 2.36
+        },
+        {
+          "text": "তুমি",
+          "start": 2.3600006,
+          "end": 2.76
+        },
+        {
+          "text": "নাও।",
+          "start": 2.76,
+          "end": 3
+        }
+      ]
+    },
+    {
+      "speaker": "পটল",
+      "id": "potol",
+      "voice": "MAN",
+      "onscreen": true,
+      "emotions": [
+        "instantly"
+      ],
+      "text": "এই ছেলে ভালো ঘরের।",
+      "audio": "lines/012_potol.wav",
+      "start": 30.03,
+      "duration": 1.44,
+      "words": [
+        {
+          "text": "এই",
+          "start": 0.11978947,
+          "end": 0.28
+        },
+        {
+          "text": "ছেলে",
+          "start": 0.28000003,
+          "end": 0.6
+        },
+        {
+          "text": "ভালো",
+          "start": 0.6,
+          "end": 0.92
+        },
+        {
+          "text": "ঘরের।",
+          "start": 0.92,
+          "end": 1.32
+        }
+      ]
+    },
+    {
+      "speaker": "আমেনা",
+      "id": "amena",
+      "voice": "WOMAN",
+      "onscreen": true,
+      "emotions": [
+        "quietly"
+      ],
+      "text": "চাল আর এক বেলার ছিল।",
+      "audio": "lines/013_amena.wav",
+      "start": 31.72,
+      "duration": 1.68,
+      "words": [
+        {
+          "text": "চাল",
+          "start": 0.119976796,
+          "end": 0.52
+        },
+        {
+          "text": "আর",
+          "start": 0.52,
+          "end": 0.68
+        },
+        {
+          "text": "এক",
+          "start": 0.68,
+          "end": 0.84
+        },
+        {
+          "text": "বেলার",
+          "start": 0.84000003,
+          "end": 1.16
+        },
+        {
+          "text": "ছিল।",
+          "start": 1.160002,
+          "end": 1.56
+        }
+      ]
+    },
+    {
+      "speaker": "পটল",
+      "id": "potol",
+      "voice": "MAN",
+      "onscreen": true,
+      "emotions": [
+        "whispering"
+      ],
+      "text": "তাহলে কাল আপনি কী খাবেন?",
+      "audio": "lines/014_potol.wav",
+      "start": 33.65,
+      "duration": 1.76,
+      "words": [
+        {
+          "text": "তাহলে",
+          "start": 0.11998347,
+          "end": 0.44
+        },
+        {
+          "text": "কাল",
+          "start": 0.44000033,
+          "end": 0.76
+        },
+        {
+          "text": "আপনি",
+          "start": 0.76,
+          "end": 1
+        },
+        {
+          "text": "কী",
+          "start": 1,
+          "end": 1.16
+        },
+        {
+          "text": "খাবেন?",
+          "start": 1.1600001,
+          "end": 1.64
+        }
+      ]
+    },
+    {
+      "speaker": "আমেনা",
+      "id": "amena",
+      "voice": "WOMAN",
+      "onscreen": true,
+      "emotions": [
+        "soft"
+      ],
+      "text": "মায়েদের পেট অন্যরকম।",
+      "audio": "lines/015_amena.wav",
+      "start": 35.66,
+      "duration": 2.08,
+      "words": [
+        {
+          "text": "মায়েদের",
+          "start": 0.11998368,
+          "end": 0.68
+        },
+        {
+          "text": "পেট",
+          "start": 0.68061835,
+          "end": 1.24
+        },
+        {
+          "text": "অন্যরকম।",
+          "start": 1.24,
+          "end": 1.96
+        }
+      ]
+    },
+    {
+      "speaker": "পটল",
+      "id": "potol",
+      "voice": "MAN",
+      "onscreen": true,
+      "emotions": [
+        "serious"
+      ],
+      "text": "মিছা কথা। আপনার পেটও কাঁদে।",
+      "audio": "lines/016_potol.wav",
+      "start": 37.99,
+      "duration": 2.48,
+      "words": [
+        {
+          "text": "মিছা",
+          "start": 0.119997345,
+          "end": 0.44
+        },
+        {
+          "text": "কথা।",
+          "start": 0.44,
+          "end": 0.76
+        },
+        {
+          "text": "আপনার",
+          "start": 1.232298,
+          "end": 1.64
+        },
+        {
+          "text": "পেটও",
+          "start": 1.6400151,
+          "end": 2.04
+        },
+        {
+          "text": "কাঁদে।",
+          "start": 2.04,
+          "end": 2.36
+        }
+      ]
+    },
+    {
+      "speaker": "জামিল",
+      "id": "jamil",
+      "voice": "MAN",
+      "onscreen": true,
+      "emotions": [
+        "guilty"
+      ],
+      "text": "মা, আমরা উঠি।",
+      "audio": "lines/017_jamil.wav",
+      "start": 40.72,
+      "duration": 1.52,
+      "words": [
+        {
+          "text": "মা,",
+          "start": 0.11998521,
+          "end": 0.6
+        },
+        {
+          "text": "আমরা",
+          "start": 0.7529148,
+          "end": 1.08
+        },
+        {
+          "text": "উঠি।",
+          "start": 1.08,
+          "end": 1.4
+        }
+      ]
+    },
+    {
+      "speaker": "আমেনা",
+      "id": "amena",
+      "voice": "WOMAN",
+      "onscreen": true,
+      "emotions": [
+        "stern"
+      ],
+      "text": "ভাত ফেলে উঠলে খুন্তি দিয়ে মারব।",
+      "audio": "lines/018_amena.wav",
+      "start": 42.49,
+      "duration": 2.56,
+      "words": [
+        {
+          "text": "ভাত",
+          "start": 0.119997665,
+          "end": 0.6
+        },
+        {
+          "text": "ফেলে",
+          "start": 0.60000175,
+          "end": 0.84
+        },
+        {
+          "text": "উঠলে",
+          "start": 0.84000003,
+          "end": 1.24
+        },
+        {
+          "text": "খুন্তি",
+          "start": 1.251531,
+          "end": 1.8
+        },
+        {
+          "text": "দিয়ে",
+          "start": 1.8,
+          "end": 1.96
+        },
+        {
+          "text": "মারব।",
+          "start": 1.96,
+          "end": 2.44
+        }
+      ]
+    },
+    {
+      "speaker": "জামিল",
+      "id": "jamil",
+      "voice": "MAN",
+      "onscreen": true,
+      "emotions": [
+        "emotional"
+      ],
+      "text": "আমার মা-ও ঠিক এইভাবে বকে।",
+      "audio": "lines/019_jamil.wav",
+      "start": 45.3,
+      "duration": 2.32,
+      "words": [
+        {
+          "text": "আমার",
+          "start": 0.119997375,
+          "end": 0.44
+        },
+        {
+          "text": "মা-ও",
+          "start": 0.44000003,
+          "end": 0.92
+        },
+        {
+          "text": "ঠিক",
+          "start": 0.92018974,
+          "end": 1.48
+        },
+        {
+          "text": "এইভাবে",
+          "start": 1.4800001,
+          "end": 1.8
+        },
+        {
+          "text": "বকে।",
+          "start": 1.8000001,
+          "end": 2.2
+        }
+      ]
+    },
+    {
+      "speaker": "আমেনা",
+      "id": "amena",
+      "voice": "WOMAN",
+      "onscreen": true,
+      "emotions": [
+        "curious"
+      ],
+      "text": "বাড়ি কই তোমার?",
+      "audio": "lines/020_amena.wav",
+      "start": 47.87,
+      "duration": 1.04,
+      "words": [
+        {
+          "text": "বাড়ি",
+          "start": 0.11955414,
+          "end": 0.44
+        },
+        {
+          "text": "কই",
+          "start": 0.44,
+          "end": 0.6
+        },
+        {
+          "text": "তোমার?",
+          "start": 0.6,
+          "end": 0.92
+        }
+      ]
+    },
+    {
+      "speaker": "জামিল",
+      "id": "jamil",
+      "voice": "MAN",
+      "onscreen": true,
+      "emotions": [
+        "quietly"
+      ],
+      "text": "নদীর ওপারে। সাত মাস যাই নাই।",
+      "audio": "lines/021_jamil.wav",
+      "start": 49.16,
+      "duration": 3.2,
+      "words": [
+        {
+          "text": "নদীর",
+          "start": 0.11999903,
+          "end": 0.6
+        },
+        {
+          "text": "ওপারে।",
+          "start": 0.6,
+          "end": 1.16
+        },
+        {
+          "text": "সাত",
+          "start": 1.723684,
+          "end": 2.28
+        },
+        {
+          "text": "মাস",
+          "start": 2.28,
+          "end": 2.6
+        },
+        {
+          "text": "যাই",
+          "start": 2.6000001,
+          "end": 2.84
+        },
+        {
+          "text": "নাই।",
+          "start": 2.84,
+          "end": 3.08
+        }
+      ]
+    },
+    {
+      "speaker": "আমেনা",
+      "id": "amena",
+      "voice": "WOMAN",
+      "onscreen": true,
+      "emotions": [
+        "hopeful"
+      ],
+      "text": "ওপারে থাকলে রতন নামে কারে দেখছ? আমার পোলা।",
+      "audio": "lines/022_amena.wav",
+      "start": 52.61,
+      "duration": 3.6,
+      "words": [
+        {
+          "text": "ওপারে",
+          "start": 0.119991556,
+          "end": 0.52
+        },
+        {
+          "text": "থাকলে",
+          "start": 0.52000004,
+          "end": 0.92
+        },
+        {
+          "text": "রতন",
+          "start": 0.9200002,
+          "end": 1.48
+        },
+        {
+          "text": "নামে",
+          "start": 1.48,
+          "end": 1.56
+        },
+        {
+          "text": "কারে",
+          "start": 1.5601664,
+          "end": 1.8
+        },
+        {
+          "text": "দেখছ?",
+          "start": 1.8000001,
+          "end": 2.36
+        },
+        {
+          "text": "আমার",
+          "start": 2.7295995,
+          "end": 3.08
+        },
+        {
+          "text": "পোলা।",
+          "start": 3.0800002,
+          "end": 3.48
+        }
+      ]
+    },
+    {
+      "speaker": "জামিল",
+      "id": "jamil",
+      "voice": "MAN",
+      "onscreen": true,
+      "emotions": [
+        "surprised"
+      ],
+      "text": "রতন? বাম ভুরুতে কাটা দাগ?",
+      "audio": "lines/023_jamil.wav",
+      "start": 56.46,
+      "duration": 2.32,
+      "words": [
+        {
+          "text": "রতন?",
+          "start": 0.119996846,
+          "end": 0.6
+        },
+        {
+          "text": "বাম",
+          "start": 0.83318794,
+          "end": 1.32
+        },
+        {
+          "text": "ভুরুতে",
+          "start": 1.3200005,
+          "end": 1.72
+        },
+        {
+          "text": "কাটা",
+          "start": 1.72,
+          "end": 1.96
+        },
+        {
+          "text": "দাগ?",
+          "start": 1.96,
+          "end": 2.2
+        }
+      ]
+    },
+    {
+      "speaker": "আমেনা",
+      "id": "amena",
+      "voice": "WOMAN",
+      "onscreen": true,
+      "emotions": [
+        "gasps"
+      ],
+      "text": "হ! ছোটবেলায় চৌকি থেকে পড়ছিল।",
+      "audio": "lines/024_amena.wav",
+      "start": 59.03,
+      "duration": 2.96,
+      "words": [
+        {
+          "text": "হ!",
+          "start": 0.11981545,
+          "end": 0.6
+        },
+        {
+          "text": "ছোটবেলায়",
+          "start": 0.98438835,
+          "end": 1.8
+        },
+        {
+          "text": "চৌকি",
+          "start": 1.8000001,
+          "end": 2.04
+        },
+        {
+          "text": "থেকে",
+          "start": 2.04,
+          "end": 2.28
+        },
+        {
+          "text": "পড়ছিল।",
+          "start": 2.28,
+          "end": 2.84
+        }
+      ]
+    },
+    {
+      "speaker": "জামিল",
+      "id": "jamil",
+      "voice": "MAN",
+      "onscreen": true,
+      "emotions": [
+        "softly"
+      ],
+      "text": "ও আমাদের সাথেই ছিল।",
+      "audio": "lines/025_jamil.wav",
+      "start": 62.24,
+      "duration": 1.76,
+      "words": [
+        {
+          "text": "ও",
+          "start": 0.119813524,
+          "end": 0.28
+        },
+        {
+          "text": "আমাদের",
+          "start": 0.28000003,
+          "end": 0.68
+        },
+        {
+          "text": "সাথেই",
+          "start": 0.68000025,
+          "end": 1.16
+        },
+        {
+          "text": "ছিল।",
+          "start": 1.16,
+          "end": 1.64
+        }
+      ]
+    },
+    {
+      "speaker": "আমেনা",
+      "id": "amena",
+      "voice": "WOMAN",
+      "onscreen": true,
+      "emotions": [
+        "frightened"
+      ],
+      "text": "ছিল মানে?",
+      "audio": "lines/026_amena.wav",
+      "start": 64.25,
+      "duration": 0.96,
+      "words": [
+        {
+          "text": "ছিল",
+          "start": 0.119732454,
+          "end": 0.52
+        },
+        {
+          "text": "মানে?",
+          "start": 0.5200001,
+          "end": 0.84
+        }
+      ]
+    },
+    {
+      "speaker": "জামিল",
+      "id": "jamil",
+      "voice": "MAN",
+      "onscreen": true,
+      "emotions": [
+        "quickly"
+      ],
+      "text": "বেঁচে আছে মা। অন্য দলে গেছে গত সপ্তাহে।",
+      "audio": "lines/027_jamil.wav",
+      "start": 65.46,
+      "duration": 3.2,
+      "words": [
+        {
+          "text": "বেঁচে",
+          "start": 0.119993985,
+          "end": 0.52
+        },
+        {
+          "text": "আছে",
+          "start": 0.52000004,
+          "end": 0.76
+        },
+        {
+          "text": "মা।",
+          "start": 0.76,
+          "end": 1.08
+        },
+        {
+          "text": "অন্য",
+          "start": 1.4077463,
+          "end": 1.8
+        },
+        {
+          "text": "দলে",
+          "start": 1.8,
+          "end": 2.04
+        },
+        {
+          "text": "গেছে",
+          "start": 2.04,
+          "end": 2.28
+        },
+        {
+          "text": "গত",
+          "start": 2.28,
+          "end": 2.52
+        },
+        {
+          "text": "সপ্তাহে।",
+          "start": 2.5200002,
+          "end": 3.08
+        }
+      ]
+    },
+    {
+      "speaker": "আমেনা",
+      "id": "amena",
+      "voice": "WOMAN",
+      "onscreen": true,
+      "emotions": [
+        "crying",
+        "relieved"
+      ],
+      "text": "বেঁচে আছে। আমার পোলা বেঁচে আছে।",
+      "audio": "lines/028_amena.wav",
+      "start": 68.91,
+      "duration": 2.72,
+      "words": [
+        {
+          "text": "বেঁচে",
+          "start": 0.11995999,
+          "end": 0.52
+        },
+        {
+          "text": "আছে।",
+          "start": 0.52000004,
+          "end": 0.84
+        },
+        {
+          "text": "আমার",
+          "start": 1.2955912,
+          "end": 1.64
+        },
+        {
+          "text": "পোলা",
+          "start": 1.6400003,
+          "end": 1.96
+        },
+        {
+          "text": "বেঁচে",
+          "start": 1.96,
+          "end": 2.2
+        },
+        {
+          "text": "আছে।",
+          "start": 2.2000003,
+          "end": 2.6
+        }
+      ]
+    },
+    {
+      "speaker": "জামিল",
+      "id": "jamil",
+      "voice": "MAN",
+      "onscreen": true,
+      "emotions": [
+        "warmly"
+      ],
+      "text": "ও বলত, মায়ের ডালের মতো ডাল দুনিয়ায় নাই।",
+      "audio": "lines/029_jamil.wav",
+      "start": 71.88,
+      "duration": 3.36,
+      "words": [
+        {
+          "text": "ও",
+          "start": 0.11998355,
+          "end": 0.28
+        },
+        {
+          "text": "বলত,",
+          "start": 0.28000003,
+          "end": 0.84
+        },
+        {
+          "text": "মায়ের",
+          "start": 1.1573575,
+          "end": 1.64
+        },
+        {
+          "text": "ডালের",
+          "start": 1.6400003,
+          "end": 2.04
+        },
+        {
+          "text": "মতো",
+          "start": 2.04,
+          "end": 2.28
+        },
+        {
+          "text": "ডাল",
+          "start": 2.28,
+          "end": 2.6
+        },
+        {
+          "text": "দুনিয়ায়",
+          "start": 2.6,
+          "end": 3.08
+        },
+        {
+          "text": "নাই।",
+          "start": 3.08,
+          "end": 3.32
+        }
+      ]
+    },
+    {
+      "speaker": "পটল",
+      "id": "potol",
+      "voice": "MAN",
+      "onscreen": true,
+      "emotions": [
+        "sniffles"
+      ],
+      "text": "ডালটা আসলেই ভালো।",
+      "audio": "lines/030_potol.wav",
+      "start": 75.49,
+      "duration": 1.44,
+      "words": [
+        {
+          "text": "ডালটা",
+          "start": 0.11995389,
+          "end": 0.52
+        },
+        {
+          "text": "আসলেই",
+          "start": 0.5200001,
+          "end": 0.92
+        },
+        {
+          "text": "ভালো।",
+          "start": 0.92,
+          "end": 1.32
+        }
+      ]
+    },
+    {
+      "speaker": "আমেনা",
+      "id": "amena",
+      "voice": "WOMAN",
+      "onscreen": true,
+      "emotions": [
+        "tearful"
+      ],
+      "text": "রতনের জন্য একটা কথা নিয়া যাবা? বলবা, হাঁড়ি চুলায় থাকে।",
+      "audio": "lines/031_amena.wav",
+      "start": 77.18,
+      "duration": 4.32,
+      "words": [
+        {
+          "text": "রতনের",
+          "start": 0.11999714,
+          "end": 0.6
+        },
+        {
+          "text": "জন্য",
+          "start": 0.6000001,
+          "end": 0.92
+        },
+        {
+          "text": "একটা",
+          "start": 0.92,
+          "end": 1.16
+        },
+        {
+          "text": "কথা",
+          "start": 1.1600001,
+          "end": 1.48
+        },
+        {
+          "text": "নিয়া",
+          "start": 1.48,
+          "end": 1.72
+        },
+        {
+          "text": "যাবা?",
+          "start": 1.72,
+          "end": 2.04
+        },
+        {
+          "text": "বলবা,",
+          "start": 2.4747741,
+          "end": 2.92
+        },
+        {
+          "text": "হাঁড়ি",
+          "start": 3.1828482,
+          "end": 3.56
+        },
+        {
+          "text": "চুলায়",
+          "start": 3.5600002,
+          "end": 3.88
+        },
+        {
+          "text": "থাকে।",
+          "start": 3.88,
+          "end": 4.2
+        }
+      ]
+    },
+    {
+      "speaker": "জামিল",
+      "id": "jamil",
+      "voice": "MAN",
+      "onscreen": true,
+      "emotions": [
+        "sincere"
+      ],
+      "text": "বলব মা।",
+      "audio": "lines/032_jamil.wav",
+      "start": 81.75,
+      "duration": 0.96,
+      "words": [
+        {
+          "text": "বলব",
+          "start": 0.11996657,
+          "end": 0.52
+        },
+        {
+          "text": "মা।",
+          "start": 0.52,
+          "end": 0.84
+        }
+      ]
+    },
+    {
+      "speaker": "পটল",
+      "id": "potol",
+      "voice": "MAN",
+      "onscreen": true,
+      "emotions": [
+        "determined"
+      ],
+      "text": "খালা, কাল চাল আমি আনব।",
+      "audio": "lines/033_potol.wav",
+      "start": 82.96,
+      "duration": 1.92,
+      "words": [
+        {
+          "text": "খালা,",
+          "start": 0.119983904,
+          "end": 0.52
+        },
+        {
+          "text": "কাল",
+          "start": 0.6683609,
+          "end": 0.92
+        },
+        {
+          "text": "চাল",
+          "start": 0.9200012,
+          "end": 1.24
+        },
+        {
+          "text": "আমি",
+          "start": 1.24,
+          "end": 1.4
+        },
+        {
+          "text": "আনব।",
+          "start": 1.4,
+          "end": 1.8
+        }
+      ]
+    },
+    {
+      "speaker": "আমেনা",
+      "id": "amena",
+      "voice": "WOMAN",
+      "onscreen": true,
+      "emotions": [
+        "surprised"
+      ],
+      "text": "তুই? পাবি কই?",
+      "audio": "lines/034_amena.wav",
+      "start": 85.13,
+      "duration": 1.84,
+      "words": [
+        {
+          "text": "তুই?",
+          "start": 0.11993995,
+          "end": 0.44
+        },
+        {
+          "text": "পাবি",
+          "start": 1.0491424,
+          "end": 1.4
+        },
+        {
+          "text": "কই?",
+          "start": 1.4,
+          "end": 1.72
+        }
+      ]
+    },
+    {
+      "speaker": "পটল",
+      "id": "potol",
+      "voice": "MAN",
+      "onscreen": true,
+      "emotions": [
+        "proud"
+      ],
+      "text": "সাত বাড়ি থেকে এক মুঠ করে। চাওয়াতে আমার অভিজ্ঞতা আছে।",
+      "audio": "lines/035_potol.wav",
+      "start": 87.22,
+      "duration": 4.24,
+      "words": [
+        {
+          "text": "সাত",
+          "start": 0.11999145,
+          "end": 0.52
+        },
+        {
+          "text": "বাড়ি",
+          "start": 0.52000004,
+          "end": 0.76
+        },
+        {
+          "text": "থেকে",
+          "start": 0.7600001,
+          "end": 1
+        },
+        {
+          "text": "এক",
+          "start": 1.0000002,
+          "end": 1.4
+        },
+        {
+          "text": "মুঠ",
+          "start": 1.4,
+          "end": 1.64
+        },
+        {
+          "text": "করে।",
+          "start": 1.6400003,
+          "end": 2.12
+        },
+        {
+          "text": "চাওয়াতে",
+          "start": 2.618359,
+          "end": 3.16
+        },
+        {
+          "text": "আমার",
+          "start": 3.16,
+          "end": 3.4
+        },
+        {
+          "text": "অভিজ্ঞতা",
+          "start": 3.4,
+          "end": 3.88
+        },
+        {
+          "text": "আছে।",
+          "start": 3.88,
+          "end": 4.12
+        }
+      ]
+    },
+    {
+      "speaker": "আমেনা",
+      "id": "amena",
+      "voice": "WOMAN",
+      "onscreen": true,
+      "emotions": [
+        "laughs"
+      ],
+      "text": "এতদিনে তোর বিদ্যা কাজে লাগল।",
+      "audio": "lines/036_amena.wav",
+      "start": 91.71,
+      "duration": 3.04,
+      "words": [
+        {
+          "text": "এতদিনে",
+          "start": 1.24,
+          "end": 1.64
+        },
+        {
+          "text": "তোর",
+          "start": 1.72,
+          "end": 1.88
+        },
+        {
+          "text": "বিদ্যা",
+          "start": 1.88,
+          "end": 2.2
+        },
+        {
+          "text": "কাজে",
+          "start": 2.2,
+          "end": 2.52
+        },
+        {
+          "text": "লাগল।",
+          "start": 2.52,
+          "end": 2.92
+        }
+      ]
+    },
+    {
+      "speaker": "ন্যারেটর",
+      "id": "narrator",
+      "voice": "NARRATOR",
+      "onscreen": false,
+      "emotions": [
+        "inspiring"
+      ],
+      "text": "সবার হাতে অস্ত্র ছিল না। কারও হাতে ছিল ভাতের হাঁড়ি।",
+      "audio": "lines/037_narrator.wav",
+      "start": 95.0,
+      "duration": 4.24,
+      "words": [
+        {
+          "text": "সবার",
+          "start": 0.11999685,
+          "end": 0.6
+        },
+        {
+          "text": "হাতে",
+          "start": 0.6,
+          "end": 0.76
+        },
+        {
+          "text": "অস্ত্র",
+          "start": 0.76000017,
+          "end": 1.16
+        },
+        {
+          "text": "ছিল",
+          "start": 1.16,
+          "end": 1.48
+        },
+        {
+          "text": "না।",
+          "start": 1.48,
+          "end": 1.64
+        },
+        {
+          "text": "কারও",
+          "start": 2.176107,
+          "end": 2.52
+        },
+        {
+          "text": "হাতে",
+          "start": 2.52,
+          "end": 2.68
+        },
+        {
+          "text": "ছিল",
+          "start": 2.680004,
+          "end": 3.16
+        },
+        {
+          "text": "ভাতের",
+          "start": 3.3125906,
+          "end": 3.8
+        },
+        {
+          "text": "হাঁড়ি।",
+          "start": 3.8000002,
+          "end": 4.12
+        }
+      ]
+    },
+    {
+      "speaker": "ন্যারেটর",
+      "id": "narrator",
+      "voice": "NARRATOR",
+      "onscreen": false,
+      "emotions": [
+        "warmly"
+      ],
+      "text": "আজ মাকে ফোন করে জিজ্ঞেস করো, খেয়েছ? ভিডিওটা মাকে পাঠাও।",
+      "audio": "lines/038_narrator.wav",
+      "start": 99.49,
+      "duration": 4.48,
+      "words": [
+        {
+          "text": "আজ",
+          "start": 0.119998544,
+          "end": 0.44
+        },
+        {
+          "text": "মাকে",
+          "start": 0.44000003,
+          "end": 0.76
+        },
+        {
+          "text": "ফোন",
+          "start": 0.76,
+          "end": 1
+        },
+        {
+          "text": "করে",
+          "start": 1.0000001,
+          "end": 1.24
+        },
+        {
+          "text": "জিজ্ঞেস",
+          "start": 1.2400001,
+          "end": 1.64
+        },
+        {
+          "text": "করো,",
+          "start": 1.64,
+          "end": 1.96
+        },
+        {
+          "text": "খেয়েছ?",
+          "start": 2.2562213,
+          "end": 2.76
+        },
+        {
+          "text": "ভিডিওটা",
+          "start": 3.2221358,
+          "end": 3.64
+        },
+        {
+          "text": "মাকে",
+          "start": 3.64,
+          "end": 3.96
+        },
+        {
+          "text": "পাঠাও।",
+          "start": 3.96,
+          "end": 4.36
+        }
+      ]
+    }
+  ],
+  "number": 6,
+  "total": 104.22
+}

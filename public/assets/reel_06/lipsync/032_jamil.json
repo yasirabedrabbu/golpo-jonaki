@@ -1,0 +1,19 @@
+{
+  "metadata": {
+    "soundFile": "D:\\golpo-jonaki\\public\\assets\\reel_06\\lines\\032_jamil.wav",
+    "duration": 0.96
+  },
+  "mouthCues": [
+    { "start": 0.00, "end": 0.05, "value": "X" },
+    { "start": 0.05, "end": 0.13, "value": "A" },
+    { "start": 0.13, "end": 0.30, "value": "E" },
+    { "start": 0.30, "end": 0.38, "value": "A" },
+    { "start": 0.38, "end": 0.46, "value": "E" },
+    { "start": 0.46, "end": 0.53, "value": "F" },
+    { "start": 0.53, "end": 0.61, "value": "A" },
+    { "start": 0.61, "end": 0.69, "value": "D" },
+    { "start": 0.69, "end": 0.81, "value": "A" },
+    { "start": 0.81, "end": 0.95, "value": "B" },
+    { "start": 0.95, "end": 0.96, "value": "X" }
+  ]
+}

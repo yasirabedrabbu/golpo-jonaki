@@ -1,0 +1,1455 @@
+{
+  "title": "চিঠিটা পৌঁছায়নি",
+  "lines": [
+    {
+      "speaker": "নাবিল",
+      "id": "nabil",
+      "voice": "BOY",
+      "onscreen": true,
+      "emotions": [
+        "bored"
+      ],
+      "text": "দাদার বাক্সে খালি পুরান কাগজ। কেজি দরে বেচি?",
+      "audio": "lines/001_nabil.wav",
+      "start": 0.0,
+      "duration": 3.44,
+      "words": [
+        {
+          "text": "দাদার",
+          "start": 0.119998686,
+          "end": 0.52
+        },
+        {
+          "text": "বাক্সে",
+          "start": 0.52000004,
+          "end": 0.92
+        },
+        {
+          "text": "খালি",
+          "start": 0.9200001,
+          "end": 1.16
+        },
+        {
+          "text": "পুরান",
+          "start": 1.1600012,
+          "end": 1.56
+        },
+        {
+          "text": "কাগজ।",
+          "start": 1.5600002,
+          "end": 2.04
+        },
+        {
+          "text": "কেজি",
+          "start": 2.4655874,
+          "end": 2.76
+        },
+        {
+          "text": "দরে",
+          "start": 2.76,
+          "end": 3
+        },
+        {
+          "text": "বেচি?",
+          "start": 3,
+          "end": 3.32
+        }
+      ]
+    },
+    {
+      "speaker": "নাবিল",
+      "id": "nabil",
+      "voice": "BOY",
+      "onscreen": true,
+      "emotions": [
+        "curious"
+      ],
+      "text": "একটা খাম! খোলা হয় নাই।",
+      "audio": "lines/002_nabil.wav",
+      "start": 3.69,
+      "duration": 2.08,
+      "words": [
+        {
+          "text": "একটা",
+          "start": 0.11999245,
+          "end": 0.36
+        },
+        {
+          "text": "খাম!",
+          "start": 0.36000144,
+          "end": 0.92
+        },
+        {
+          "text": "খোলা",
+          "start": 1.2471355,
+          "end": 1.64
+        },
+        {
+          "text": "হয়",
+          "start": 1.64,
+          "end": 1.72
+        },
+        {
+          "text": "নাই।",
+          "start": 1.72,
+          "end": 1.96
+        }
+      ]
+    },
+    {
+      "speaker": "ন্যারেটর",
+      "id": "narrator",
+      "voice": "NARRATOR",
+      "onscreen": false,
+      "emotions": [
+        "calm"
+      ],
+      "text": "নাবিলের দাদা ছিলেন ডাকপিয়ন। তারিখ, নভেম্বর ১৯৭১।",
+      "audio": "lines/003_narrator.wav",
+      "start": 6.02,
+      "duration": 5.68,
+      "words": [
+        {
+          "text": "নাবিলের",
+          "start": 0.11999649,
+          "end": 0.6
+        },
+        {
+          "text": "দাদা",
+          "start": 0.6000001,
+          "end": 0.92
+        },
+        {
+          "text": "ছিলেন",
+          "start": 0.9200001,
+          "end": 1.4
+        },
+        {
+          "text": "ডাকপিয়ন।",
+          "start": 1.5078034,
+          "end": 2.2
+        },
+        {
+          "text": "তারিখ,",
+          "start": 2.7051113,
+          "end": 3.24
+        },
+        {
+          "text": "নভেম্বর",
+          "start": 3.5538073,
+          "end": 4.28
+        },
+        {
+          "text": "১৯৭১।",
+          "start": 4.28,
+          "end": 5.56
+        }
+      ]
+    },
+    {
+      "speaker": "নাবিল",
+      "id": "nabil",
+      "voice": "BOY",
+      "onscreen": true,
+      "emotions": [
+        "amused"
+      ],
+      "text": "পঞ্চান্ন বছর লেট! দাদা তো কুরিয়ারের চেয়েও স্লো।",
+      "audio": "lines/004_nabil.wav",
+      "start": 11.95,
+      "duration": 3.76,
+      "words": [
+        {
+          "text": "পঞ্চান্ন",
+          "start": 0.11991309,
+          "end": 0.76
+        },
+        {
+          "text": "বছর",
+          "start": 0.76000005,
+          "end": 1
+        },
+        {
+          "text": "লেট!",
+          "start": 1.0000017,
+          "end": 1.64
+        },
+        {
+          "text": "দাদা",
+          "start": 2.033615,
+          "end": 2.36
+        },
+        {
+          "text": "তো",
+          "start": 2.36,
+          "end": 2.52
+        },
+        {
+          "text": "কুরিয়ারের",
+          "start": 2.5200002,
+          "end": 3
+        },
+        {
+          "text": "চেয়েও",
+          "start": 3.0000005,
+          "end": 3.32
+        },
+        {
+          "text": "স্লো।",
+          "start": 3.32,
+          "end": 3.64
+        }
+      ]
+    },
+    {
+      "speaker": "নাবিল",
+      "id": "nabil",
+      "voice": "BOY",
+      "onscreen": true,
+      "emotions": [
+        "loud"
+      ],
+      "text": "এই যে! ফরিদা নামে কেউ আছেন?",
+      "audio": "lines/005_nabil.wav",
+      "start": 15.96,
+      "duration": 2.56,
+      "words": [
+        {
+          "text": "এই",
+          "start": 0.11978615,
+          "end": 0.28
+        },
+        {
+          "text": "যে!",
+          "start": 0.28,
+          "end": 0.52
+        },
+        {
+          "text": "ফরিদা",
+          "start": 1.0072768,
+          "end": 1.56
+        },
+        {
+          "text": "নামে",
+          "start": 1.5600001,
+          "end": 1.8
+        },
+        {
+          "text": "কেউ",
+          "start": 1.8,
+          "end": 1.96
+        },
+        {
+          "text": "আছেন?",
+          "start": 1.96,
+          "end": 2.44
+        }
+      ]
+    },
+    {
+      "speaker": "ফরিদা",
+      "id": "farida",
+      "voice": "OLD_WOMAN",
+      "onscreen": true,
+      "emotions": [
+        "irritated"
+      ],
+      "text": "কিস্তির লোক হলে নাই।",
+      "audio": "lines/006_farida.wav",
+      "start": 18.77,
+      "duration": 1.84,
+      "words": [
+        {
+          "text": "কিস্তির",
+          "start": 0.11984093,
+          "end": 0.68
+        },
+        {
+          "text": "লোক",
+          "start": 0.6800001,
+          "end": 1
+        },
+        {
+          "text": "হলে",
+          "start": 1.0000001,
+          "end": 1.24
+        },
+        {
+          "text": "নাই।",
+          "start": 1.24,
+          "end": 1.72
+        }
+      ]
+    },
+    {
+      "speaker": "নাবিল",
+      "id": "nabil",
+      "voice": "BOY",
+      "onscreen": true,
+      "emotions": [
+        "polite"
+      ],
+      "text": "আপনার চিঠি আছে।",
+      "audio": "lines/007_nabil.wav",
+      "start": 20.86,
+      "duration": 1.28,
+      "words": [
+        {
+          "text": "আপনার",
+          "start": 0.11998883,
+          "end": 0.44
+        },
+        {
+          "text": "চিঠি",
+          "start": 0.44000003,
+          "end": 0.76
+        },
+        {
+          "text": "আছে।",
+          "start": 0.76,
+          "end": 1.16
+        }
+      ]
+    },
+    {
+      "speaker": "ফরিদা",
+      "id": "farida",
+      "voice": "OLD_WOMAN",
+      "onscreen": true,
+      "emotions": [
+        "suspicious"
+      ],
+      "text": "আমারে চিঠি দিব কে? বিদ্যুৎ বিল ছাড়া কেউ লেখে না।",
+      "audio": "lines/008_farida.wav",
+      "start": 22.39,
+      "duration": 4.0,
+      "words": [
+        {
+          "text": "আমারে",
+          "start": 0.119995095,
+          "end": 0.52
+        },
+        {
+          "text": "চিঠি",
+          "start": 0.5200006,
+          "end": 0.92
+        },
+        {
+          "text": "দিব",
+          "start": 0.9200001,
+          "end": 1.24
+        },
+        {
+          "text": "কে?",
+          "start": 1.24,
+          "end": 1.56
+        },
+        {
+          "text": "বিদ্যুৎ",
+          "start": 1.8781965,
+          "end": 2.44
+        },
+        {
+          "text": "বিল",
+          "start": 2.44,
+          "end": 2.68
+        },
+        {
+          "text": "ছাড়া",
+          "start": 2.68,
+          "end": 3
+        },
+        {
+          "text": "কেউ",
+          "start": 3.0000005,
+          "end": 3.4
+        },
+        {
+          "text": "লেখে",
+          "start": 3.4,
+          "end": 3.72
+        },
+        {
+          "text": "না।",
+          "start": 3.72,
+          "end": 3.88
+        }
+      ]
+    },
+    {
+      "speaker": "নাবিল",
+      "id": "nabil",
+      "voice": "BOY",
+      "onscreen": true,
+      "emotions": [
+        "reading"
+      ],
+      "text": "প্রেরক, আসাদ।",
+      "audio": "lines/009_nabil.wav",
+      "start": 26.64,
+      "duration": 1.52,
+      "words": [
+        {
+          "text": "প্রেরক,",
+          "start": 0.11986944,
+          "end": 0.68
+        },
+        {
+          "text": "আসাদ।",
+          "start": 0.9710735,
+          "end": 1.4
+        }
+      ]
+    },
+    {
+      "speaker": "ফরিদা",
+      "id": "farida",
+      "voice": "OLD_WOMAN",
+      "onscreen": true,
+      "emotions": [
+        "long pause",
+        "whispering"
+      ],
+      "text": "কী কইলা?",
+      "audio": "lines/010_farida.wav",
+      "start": 28.41,
+      "duration": 0.96,
+      "words": [
+        {
+          "text": "কী",
+          "start": 0.1196973,
+          "end": 0.36
+        },
+        {
+          "text": "কইলা?",
+          "start": 0.36000013,
+          "end": 0.84
+        }
+      ]
+    },
+    {
+      "speaker": "ফরিদা",
+      "id": "farida",
+      "voice": "OLD_WOMAN",
+      "onscreen": true,
+      "emotions": [
+        "trembling"
+      ],
+      "text": "আমার ভাই। চোখে দেখি না ভালো, তুমি পড়ো।",
+      "audio": "lines/011_farida.wav",
+      "start": 29.62,
+      "duration": 3.52,
+      "words": [
+        {
+          "text": "আমার",
+          "start": 0.11997563,
+          "end": 0.44
+        },
+        {
+          "text": "ভাই।",
+          "start": 0.44000024,
+          "end": 1
+        },
+        {
+          "text": "চোখে",
+          "start": 1.2563056,
+          "end": 1.64
+        },
+        {
+          "text": "দেখি",
+          "start": 1.64,
+          "end": 1.96
+        },
+        {
+          "text": "না",
+          "start": 1.96,
+          "end": 2.12
+        },
+        {
+          "text": "ভালো,",
+          "start": 2.1200001,
+          "end": 2.6
+        },
+        {
+          "text": "তুমি",
+          "start": 2.7554514,
+          "end": 3
+        },
+        {
+          "text": "পড়ো।",
+          "start": 3,
+          "end": 3.4
+        }
+      ]
+    },
+    {
+      "speaker": "আসাদ",
+      "id": "asad",
+      "voice": "MAN",
+      "onscreen": false,
+      "emotions": [
+        "warmly"
+      ],
+      "text": "ফরু, তুই কি এখনও আমার ভাগের তেঁতুল চুরি করিস?",
+      "audio": "lines/012_asad.wav",
+      "start": 33.39,
+      "duration": 3.28,
+      "words": [
+        {
+          "text": "ফরু,",
+          "start": 0.11998072,
+          "end": 0.6
+        },
+        {
+          "text": "তুই",
+          "start": 0.87417006,
+          "end": 1.08
+        },
+        {
+          "text": "কি",
+          "start": 1.08,
+          "end": 1.16
+        },
+        {
+          "text": "এখনও",
+          "start": 1.1600001,
+          "end": 1.64
+        },
+        {
+          "text": "আমার",
+          "start": 1.64,
+          "end": 1.88
+        },
+        {
+          "text": "ভাগের",
+          "start": 1.88,
+          "end": 2.12
+        },
+        {
+          "text": "তেঁতুল",
+          "start": 2.1200051,
+          "end": 2.52
+        },
+        {
+          "text": "চুরি",
+          "start": 2.52,
+          "end": 2.68
+        },
+        {
+          "text": "করিস?",
+          "start": 2.68,
+          "end": 3.16
+        }
+      ]
+    },
+    {
+      "speaker": "ফরিদা",
+      "id": "farida",
+      "voice": "OLD_WOMAN",
+      "onscreen": true,
+      "emotions": [
+        "laughs",
+        "crying"
+      ],
+      "text": "করতাম। রোজ করতাম।",
+      "audio": "lines/013_farida.wav",
+      "start": 36.92,
+      "duration": 2.72,
+      "words": [
+        {
+          "text": "করতাম।",
+          "start": 0.68113124,
+          "end": 1.32
+        },
+        {
+          "text": "রোজ",
+          "start": 1.7052274,
+          "end": 2.12
+        },
+        {
+          "text": "করতাম।",
+          "start": 2.1200004,
+          "end": 2.68
+        }
+      ]
+    },
+    {
+      "speaker": "আসাদ",
+      "id": "asad",
+      "voice": "MAN",
+      "onscreen": false,
+      "emotions": [
+        "playful"
+      ],
+      "text": "আমি ভালো আছি। শুধু মশা আর খিচুড়ি একটু বেশি।",
+      "audio": "lines/014_asad.wav",
+      "start": 39.89,
+      "duration": 3.68,
+      "words": [
+        {
+          "text": "আমি",
+          "start": 0.1199938,
+          "end": 0.36
+        },
+        {
+          "text": "ভালো",
+          "start": 0.36,
+          "end": 0.76
+        },
+        {
+          "text": "আছি।",
+          "start": 0.76,
+          "end": 1.08
+        },
+        {
+          "text": "শুধু",
+          "start": 1.3150321,
+          "end": 1.64
+        },
+        {
+          "text": "মশা",
+          "start": 1.6400001,
+          "end": 2.28
+        },
+        {
+          "text": "আর",
+          "start": 2.28,
+          "end": 2.36
+        },
+        {
+          "text": "খিচুড়ি",
+          "start": 2.3600166,
+          "end": 2.84
+        },
+        {
+          "text": "একটু",
+          "start": 2.84,
+          "end": 3.16
+        },
+        {
+          "text": "বেশি।",
+          "start": 3.16,
+          "end": 3.56
+        }
+      ]
+    },
+    {
+      "speaker": "আসাদ",
+      "id": "asad",
+      "voice": "MAN",
+      "onscreen": false,
+      "emotions": [
+        "serious"
+      ],
+      "text": "মা'রে বলিস, আমি ভয় পাই, তবু পালাই না।",
+      "audio": "lines/015_asad.wav",
+      "start": 43.82,
+      "duration": 2.96,
+      "words": [
+        {
+          "text": "মা'রে",
+          "start": 0.11999714,
+          "end": 0.44
+        },
+        {
+          "text": "বলিস,",
+          "start": 0.44,
+          "end": 0.92
+        },
+        {
+          "text": "আমি",
+          "start": 1.1477711,
+          "end": 1.32
+        },
+        {
+          "text": "ভয়",
+          "start": 1.32,
+          "end": 1.64
+        },
+        {
+          "text": "পাই,",
+          "start": 1.6400023,
+          "end": 1.96
+        },
+        {
+          "text": "তবু",
+          "start": 2.0729823,
+          "end": 2.36
+        },
+        {
+          "text": "পালাই",
+          "start": 2.3600001,
+          "end": 2.68
+        },
+        {
+          "text": "না।",
+          "start": 2.68,
+          "end": 2.84
+        }
+      ]
+    },
+    {
+      "speaker": "আসাদ",
+      "id": "asad",
+      "voice": "MAN",
+      "onscreen": false,
+      "emotions": [
+        "gently"
+      ],
+      "text": "তুই পড়া ছাড়বি না। স্বাধীন দেশে মূর্খ বোন রাখব না।",
+      "audio": "lines/016_asad.wav",
+      "start": 47.03,
+      "duration": 3.6,
+      "words": [
+        {
+          "text": "তুই",
+          "start": 0.11998831,
+          "end": 0.28
+        },
+        {
+          "text": "পড়া",
+          "start": 0.28000015,
+          "end": 0.6
+        },
+        {
+          "text": "ছাড়বি",
+          "start": 0.6,
+          "end": 1
+        },
+        {
+          "text": "না।",
+          "start": 1,
+          "end": 1.16
+        },
+        {
+          "text": "স্বাধীন",
+          "start": 1.3134756,
+          "end": 1.88
+        },
+        {
+          "text": "দেশে",
+          "start": 1.88,
+          "end": 2.2
+        },
+        {
+          "text": "মূর্খ",
+          "start": 2.2,
+          "end": 2.6
+        },
+        {
+          "text": "বোন",
+          "start": 2.6000001,
+          "end": 3
+        },
+        {
+          "text": "রাখব",
+          "start": 3,
+          "end": 3.32
+        },
+        {
+          "text": "না।",
+          "start": 3.32,
+          "end": 3.48
+        }
+      ]
+    },
+    {
+      "speaker": "ফরিদা",
+      "id": "farida",
+      "voice": "OLD_WOMAN",
+      "onscreen": true,
+      "emotions": [
+        "voice breaking"
+      ],
+      "text": "আমি ভাবছি ভাই যাওয়ার সময় রাগ কইরা গেছে।",
+      "audio": "lines/017_farida.wav",
+      "start": 50.88,
+      "duration": 3.6,
+      "words": [
+        {
+          "text": "আমি",
+          "start": 0.11993792,
+          "end": 0.44
+        },
+        {
+          "text": "ভাবছি",
+          "start": 0.44000065,
+          "end": 0.92
+        },
+        {
+          "text": "ভাই",
+          "start": 0.9200006,
+          "end": 1.4
+        },
+        {
+          "text": "যাওয়ার",
+          "start": 1.4002624,
+          "end": 1.96
+        },
+        {
+          "text": "সময়",
+          "start": 1.9600003,
+          "end": 2.28
+        },
+        {
+          "text": "রাগ",
+          "start": 2.28,
+          "end": 2.6
+        },
+        {
+          "text": "কইরা",
+          "start": 2.6002226,
+          "end": 3
+        },
+        {
+          "text": "গেছে।",
+          "start": 3,
+          "end": 3.48
+        }
+      ]
+    },
+    {
+      "speaker": "নাবিল",
+      "id": "nabil",
+      "voice": "BOY",
+      "onscreen": true,
+      "emotions": [
+        "softly"
+      ],
+      "text": "কেন দাদি?",
+      "audio": "lines/018_nabil.wav",
+      "start": 54.73,
+      "duration": 0.88,
+      "words": [
+        {
+          "text": "কেন",
+          "start": 0.11977362,
+          "end": 0.36
+        },
+        {
+          "text": "দাদি?",
+          "start": 0.36,
+          "end": 0.76
+        }
+      ]
+    },
+    {
+      "speaker": "ফরিদা",
+      "id": "farida",
+      "voice": "OLD_WOMAN",
+      "onscreen": true,
+      "emotions": [
+        "ashamed"
+      ],
+      "text": "আমি বলছিলাম, যাও, আর আইসো না।",
+      "audio": "lines/019_farida.wav",
+      "start": 55.86,
+      "duration": 3.12,
+      "words": [
+        {
+          "text": "আমি",
+          "start": 0.11999793,
+          "end": 0.36
+        },
+        {
+          "text": "বলছিলাম,",
+          "start": 0.3600001,
+          "end": 1.16
+        },
+        {
+          "text": "যাও,",
+          "start": 1.3687863,
+          "end": 1.88
+        },
+        {
+          "text": "আর",
+          "start": 2.1678193,
+          "end": 2.44
+        },
+        {
+          "text": "আইসো",
+          "start": 2.44,
+          "end": 2.76
+        },
+        {
+          "text": "না।",
+          "start": 2.76,
+          "end": 3
+        }
+      ]
+    },
+    {
+      "speaker": "আসাদ",
+      "id": "asad",
+      "voice": "MAN",
+      "onscreen": false,
+      "emotions": [
+        "tender"
+      ],
+      "text": "আর শোন, তোর রাগের কথা আমি মনে রাখি নাই।",
+      "audio": "lines/020_asad.wav",
+      "start": 59.23,
+      "duration": 3.2,
+      "words": [
+        {
+          "text": "আর",
+          "start": 0.11999461,
+          "end": 0.28
+        },
+        {
+          "text": "শোন,",
+          "start": 0.28000024,
+          "end": 0.6
+        },
+        {
+          "text": "তোর",
+          "start": 1.0782275,
+          "end": 1.32
+        },
+        {
+          "text": "রাগের",
+          "start": 1.32,
+          "end": 1.72
+        },
+        {
+          "text": "কথা",
+          "start": 1.7200001,
+          "end": 2.12
+        },
+        {
+          "text": "আমি",
+          "start": 2.1200001,
+          "end": 2.28
+        },
+        {
+          "text": "মনে",
+          "start": 2.28,
+          "end": 2.52
+        },
+        {
+          "text": "রাখি",
+          "start": 2.52,
+          "end": 2.84
+        },
+        {
+          "text": "নাই।",
+          "start": 2.84,
+          "end": 3.08
+        }
+      ]
+    },
+    {
+      "speaker": "ফরিদা",
+      "id": "farida",
+      "voice": "OLD_WOMAN",
+      "onscreen": true,
+      "emotions": [
+        "sobbing"
+      ],
+      "text": "ভাই... ভাই রে।",
+      "audio": "lines/021_farida.wav",
+      "start": 62.68,
+      "duration": 2.0,
+      "words": [
+        {
+          "text": "ভাই...",
+          "start": 0.11989691,
+          "end": 0.76
+        },
+        {
+          "text": "ভাই",
+          "start": 1.2378175,
+          "end": 1.64
+        },
+        {
+          "text": "রে।",
+          "start": 1.64,
+          "end": 1.88
+        }
+      ]
+    },
+    {
+      "speaker": "নাবিল",
+      "id": "nabil",
+      "voice": "BOY",
+      "onscreen": true,
+      "emotions": [
+        "guilty"
+      ],
+      "text": "আমার দাদার জন্য দেরি হইল। মাফ করবেন।",
+      "audio": "lines/022_nabil.wav",
+      "start": 64.93,
+      "duration": 2.96,
+      "words": [
+        {
+          "text": "আমার",
+          "start": 0.11999318,
+          "end": 0.36
+        },
+        {
+          "text": "দাদার",
+          "start": 0.36,
+          "end": 0.68
+        },
+        {
+          "text": "জন্য",
+          "start": 0.68000007,
+          "end": 1
+        },
+        {
+          "text": "দেরি",
+          "start": 1,
+          "end": 1.24
+        },
+        {
+          "text": "হইল।",
+          "start": 1.24,
+          "end": 1.64
+        },
+        {
+          "text": "মাফ",
+          "start": 2.0775764,
+          "end": 2.44
+        },
+        {
+          "text": "করবেন।",
+          "start": 2.44,
+          "end": 2.84
+        }
+      ]
+    },
+    {
+      "speaker": "ফরিদা",
+      "id": "farida",
+      "voice": "OLD_WOMAN",
+      "onscreen": true,
+      "emotions": [
+        "gently"
+      ],
+      "text": "তখন রাস্তা বন্ধ, গ্রাম খালি। তোমার দাদা চিঠি ফালায় নাই, রাইখা দিছে।",
+      "audio": "lines/023_farida.wav",
+      "start": 68.14,
+      "duration": 6.16,
+      "words": [
+        {
+          "text": "তখন",
+          "start": 0.119980305,
+          "end": 0.52
+        },
+        {
+          "text": "রাস্তা",
+          "start": 0.5200003,
+          "end": 0.92
+        },
+        {
+          "text": "বন্ধ,",
+          "start": 0.9200001,
+          "end": 1.64
+        },
+        {
+          "text": "গ্রাম",
+          "start": 1.8139814,
+          "end": 2.28
+        },
+        {
+          "text": "খালি।",
+          "start": 2.2800004,
+          "end": 2.92
+        },
+        {
+          "text": "তোমার",
+          "start": 3.4505377,
+          "end": 3.72
+        },
+        {
+          "text": "দাদা",
+          "start": 3.7200003,
+          "end": 4.04
+        },
+        {
+          "text": "চিঠি",
+          "start": 4.04,
+          "end": 4.28
+        },
+        {
+          "text": "ফালায়",
+          "start": 4.28,
+          "end": 4.6
+        },
+        {
+          "text": "নাই,",
+          "start": 4.6000004,
+          "end": 5
+        },
+        {
+          "text": "রাইখা",
+          "start": 5.165957,
+          "end": 5.64
+        },
+        {
+          "text": "দিছে।",
+          "start": 5.64,
+          "end": 6.04
+        }
+      ]
+    },
+    {
+      "speaker": "নাবিল",
+      "id": "nabil",
+      "voice": "BOY",
+      "onscreen": true,
+      "emotions": [
+        "curious"
+      ],
+      "text": "আপনি পড়া ছাড়ছিলেন?",
+      "audio": "lines/024_nabil.wav",
+      "start": 74.55,
+      "duration": 1.76,
+      "words": [
+        {
+          "text": "আপনি",
+          "start": 0.11999012,
+          "end": 0.68
+        },
+        {
+          "text": "পড়া",
+          "start": 0.6848632,
+          "end": 1.08
+        },
+        {
+          "text": "ছাড়ছিলেন?",
+          "start": 1.0800002,
+          "end": 1.64
+        }
+      ]
+    },
+    {
+      "speaker": "ফরিদা",
+      "id": "farida",
+      "voice": "OLD_WOMAN",
+      "onscreen": true,
+      "emotions": [
+        "quietly"
+      ],
+      "text": "ক্লাস ফাইভে।",
+      "audio": "lines/025_farida.wav",
+      "start": 76.56,
+      "duration": 1.36,
+      "words": [
+        {
+          "text": "ক্লাস",
+          "start": 0.11948934,
+          "end": 0.6
+        },
+        {
+          "text": "ফাইভে।",
+          "start": 0.6000136,
+          "end": 1.24
+        }
+      ]
+    },
+    {
+      "speaker": "নাবিল",
+      "id": "nabil",
+      "voice": "BOY",
+      "onscreen": true,
+      "emotions": [
+        "determined"
+      ],
+      "text": "তাহলে কাল থেকে আমি পড়াব। আসাদ দাদার হুকুম।",
+      "audio": "lines/026_nabil.wav",
+      "start": 78.17,
+      "duration": 3.04,
+      "words": [
+        {
+          "text": "তাহলে",
+          "start": 0.11995781,
+          "end": 0.44
+        },
+        {
+          "text": "কাল",
+          "start": 0.44000003,
+          "end": 0.68
+        },
+        {
+          "text": "থেকে",
+          "start": 0.6800001,
+          "end": 0.84
+        },
+        {
+          "text": "আমি",
+          "start": 0.84000003,
+          "end": 1.08
+        },
+        {
+          "text": "পড়াব।",
+          "start": 1.0800002,
+          "end": 1.56
+        },
+        {
+          "text": "আসাদ",
+          "start": 1.8026894,
+          "end": 2.2
+        },
+        {
+          "text": "দাদার",
+          "start": 2.2,
+          "end": 2.52
+        },
+        {
+          "text": "হুকুম।",
+          "start": 2.52,
+          "end": 2.92
+        }
+      ]
+    },
+    {
+      "speaker": "ফরিদা",
+      "id": "farida",
+      "voice": "OLD_WOMAN",
+      "onscreen": true,
+      "emotions": [
+        "teasing"
+      ],
+      "text": "তুমি অঙ্কে পাস করো?",
+      "audio": "lines/027_farida.wav",
+      "start": 81.46,
+      "duration": 1.76,
+      "words": [
+        {
+          "text": "তুমি",
+          "start": 0.11990749,
+          "end": 0.36
+        },
+        {
+          "text": "অঙ্কে",
+          "start": 0.3600019,
+          "end": 0.76
+        },
+        {
+          "text": "পাস",
+          "start": 0.7600002,
+          "end": 1.16
+        },
+        {
+          "text": "করো?",
+          "start": 1.1600001,
+          "end": 1.64
+        }
+      ]
+    },
+    {
+      "speaker": "নাবিল",
+      "id": "nabil",
+      "voice": "BOY",
+      "onscreen": true,
+      "emotions": [
+        "hesitant"
+      ],
+      "text": "বাংলা পড়াব দাদি।",
+      "audio": "lines/028_nabil.wav",
+      "start": 83.47,
+      "duration": 1.44,
+      "words": [
+        {
+          "text": "বাংলা",
+          "start": 0.11993642,
+          "end": 0.6
+        },
+        {
+          "text": "পড়াব",
+          "start": 0.6,
+          "end": 0.92
+        },
+        {
+          "text": "দাদি।",
+          "start": 0.92,
+          "end": 1.32
+        }
+      ]
+    },
+    {
+      "speaker": "ফরিদা",
+      "id": "farida",
+      "voice": "OLD_WOMAN",
+      "onscreen": true,
+      "emotions": [
+        "smiling"
+      ],
+      "text": "আগে তেঁতুল আনো।",
+      "audio": "lines/029_farida.wav",
+      "start": 85.16,
+      "duration": 1.36,
+      "words": [
+        {
+          "text": "আগে",
+          "start": 0.11997289,
+          "end": 0.44
+        },
+        {
+          "text": "তেঁতুল",
+          "start": 0.44000244,
+          "end": 1
+        },
+        {
+          "text": "আনো।",
+          "start": 1,
+          "end": 1.24
+        }
+      ]
+    },
+    {
+      "speaker": "আসাদ",
+      "id": "asad",
+      "voice": "MAN",
+      "onscreen": false,
+      "emotions": [
+        "distant",
+        "warmly"
+      ],
+      "text": "ভালো থাকিস, ফরু।",
+      "audio": "lines/030_asad.wav",
+      "start": 86.77,
+      "duration": 1.6,
+      "words": [
+        {
+          "text": "ভালো",
+          "start": 0.11997834,
+          "end": 0.44
+        },
+        {
+          "text": "থাকিস,",
+          "start": 0.4400001,
+          "end": 1
+        },
+        {
+          "text": "ফরু।",
+          "start": 1.0816036,
+          "end": 1.48
+        }
+      ]
+    },
+    {
+      "speaker": "ন্যারেটর",
+      "id": "narrator",
+      "voice": "NARRATOR",
+      "onscreen": false,
+      "emotions": [
+        "inspiring"
+      ],
+      "text": "কিছু কথা দেরিতে পৌঁছায়। তোমার কথাটা দেরি কোরো না।",
+      "audio": "lines/031_narrator.wav",
+      "start": 88.62,
+      "duration": 3.52,
+      "words": [
+        {
+          "text": "কিছু",
+          "start": 0.11999102,
+          "end": 0.36
+        },
+        {
+          "text": "কথা",
+          "start": 0.36,
+          "end": 0.68
+        },
+        {
+          "text": "দেরিতে",
+          "start": 0.68,
+          "end": 1
+        },
+        {
+          "text": "পৌঁছায়।",
+          "start": 1.0000006,
+          "end": 1.56
+        },
+        {
+          "text": "তোমার",
+          "start": 2.002092,
+          "end": 2.36
+        },
+        {
+          "text": "কথাটা",
+          "start": 2.3600001,
+          "end": 2.68
+        },
+        {
+          "text": "দেরি",
+          "start": 2.68,
+          "end": 2.92
+        },
+        {
+          "text": "কোরো",
+          "start": 2.92,
+          "end": 3.24
+        },
+        {
+          "text": "না।",
+          "start": 3.24,
+          "end": 3.4
+        }
+      ]
+    },
+    {
+      "speaker": "ন্যারেটর",
+      "id": "narrator",
+      "voice": "NARRATOR",
+      "onscreen": false,
+      "emotions": [
+        "warmly"
+      ],
+      "text": "যার সাথে রাগ করে আছো, আজ একটা মেসেজ দাও।",
+      "audio": "lines/032_narrator.wav",
+      "start": 92.39,
+      "duration": 3.36,
+      "words": [
+        {
+          "text": "যার",
+          "start": 0.11999885,
+          "end": 0.44
+        },
+        {
+          "text": "সাথে",
+          "start": 0.4400001,
+          "end": 0.68
+        },
+        {
+          "text": "রাগ",
+          "start": 0.68000084,
+          "end": 1.16
+        },
+        {
+          "text": "করে",
+          "start": 1.16,
+          "end": 1.32
+        },
+        {
+          "text": "আছো,",
+          "start": 1.32,
+          "end": 1.8
+        },
+        {
+          "text": "আজ",
+          "start": 2.1179225,
+          "end": 2.36
+        },
+        {
+          "text": "একটা",
+          "start": 2.3600004,
+          "end": 2.52
+        },
+        {
+          "text": "মেসেজ",
+          "start": 2.52,
+          "end": 3
+        },
+        {
+          "text": "দাও।",
+          "start": 3.0000002,
+          "end": 3.24
+        }
+      ]
+    }
+  ],
+  "number": 8,
+  "total": 96.0
+}

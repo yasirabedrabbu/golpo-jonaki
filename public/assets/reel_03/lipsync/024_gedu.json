@@ -1,0 +1,32 @@
+{
+  "metadata": {
+    "soundFile": "D:\\golpo-jonaki\\public\\assets\\reel_03\\lines\\024_gedu.wav",
+    "duration": 3.44
+  },
+  "mouthCues": [
+    { "start": 0.00, "end": 0.05, "value": "X" },
+    { "start": 0.05, "end": 0.13, "value": "A" },
+    { "start": 0.13, "end": 0.29, "value": "H" },
+    { "start": 0.29, "end": 0.37, "value": "A" },
+    { "start": 0.37, "end": 0.46, "value": "D" },
+    { "start": 0.46, "end": 0.50, "value": "C" },
+    { "start": 0.50, "end": 0.57, "value": "G" },
+    { "start": 0.57, "end": 0.78, "value": "C" },
+    { "start": 0.78, "end": 1.35, "value": "B" },
+    { "start": 1.35, "end": 1.63, "value": "E" },
+    { "start": 1.63, "end": 1.91, "value": "B" },
+    { "start": 1.91, "end": 2.05, "value": "E" },
+    { "start": 2.05, "end": 2.26, "value": "B" },
+    { "start": 2.26, "end": 2.33, "value": "E" },
+    { "start": 2.33, "end": 2.47, "value": "B" },
+    { "start": 2.47, "end": 2.68, "value": "C" },
+    { "start": 2.68, "end": 2.75, "value": "E" },
+    { "start": 2.75, "end": 2.82, "value": "F" },
+    { "start": 2.82, "end": 2.89, "value": "E" },
+    { "start": 2.89, "end": 3.03, "value": "C" },
+    { "start": 3.03, "end": 3.10, "value": "B" },
+    { "start": 3.10, "end": 3.17, "value": "F" },
+    { "start": 3.17, "end": 3.38, "value": "B" },
+    { "start": 3.38, "end": 3.44, "value": "X" }
+  ]
+}
