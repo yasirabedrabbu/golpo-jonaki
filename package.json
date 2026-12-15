@@ -8,7 +8,8 @@
     "typecheck": "tsc --noEmit",
     "lipsync": "tsx scripts/lipsync.ts",
     "sfx": "tsx scripts/sfx.ts",
-    "reel": "tsx scripts/render.ts"
+    "reel": "tsx scripts/render.ts",
+    "chunks": "tsx scripts/chunks.ts"
   },
   "dependencies": {
     "@remotion/cli": "4.0.549",

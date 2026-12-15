@@ -138,9 +138,5 @@ export const Foreground: React.FC<{scene: Scene}> = ({scene}) => {
     {scene.place !== 'room' && scene.place !== 'school' && many(9).map((i) =>
       <ellipse key={i} cx={(random(`l${i}`) * 1080 + Math.sin(t + i) * 80 + t * 25) % 1150} cy={(random(`m${i}`) * 1900 + t * 90) % 1920}
         rx={16} ry={7} fill="#6f8f2f" transform={`rotate(${Math.sin(t * 2 + i) * 40},${(random(`l${i}`) * 1080 + Math.sin(t + i) * 80 + t * 25) % 1150},${(random(`m${i}`) * 1900 + t * 90) % 1920})`} />)}
-    {scene.rain && many(140).map((i) => {
-      const x = random(`r${i}`) * 1200, y = (random(`s${i}`) * 1920 + t * 1500) % 1920;
-      return <path key={i} d={`M${x},${y} l-12,45`} stroke="#dbeaff99" strokeWidth={3} />;
-    })}
-  </g>;
+      </g>;
 };

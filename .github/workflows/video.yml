@@ -4,51 +4,119 @@ on:
   workflow_dispatch:
     inputs:
       reels:
-        description: "Kon reel (comma diye)"
+        description: "Kon kon reel (comma diye)"
         default: "1,2,3,4,5,6,7,8,9,10,11,12"
+      chunks:
+        description: "Ek reel koyta tukray render hobe"
+        default: "4"
+
+env:
+  CHROME_DEPS: libnss3 libdbus-1-3 libatk1.0-0 libasound2t64 libxrandr2 libxkbcommon-dev libxfixes3 libxcomposite1 libxdamage1 libgbm-dev libatk-bridge2.0-0 libpango-1.0-0 libcairo2 libcups2
 
 jobs:
-  plan:
+  prepare:
     runs-on: ubuntu-latest
     outputs:
-      reels: ${{ steps.set.outputs.reels }}
-    steps:
-      - id: set
-        env:
-          REELS: ${{ inputs.reels }}
-        run: echo "reels=[$REELS]" >> "$GITHUB_OUTPUT"
-
-  video:
-    needs: plan
-    runs-on: ubuntu-latest
-    timeout-minutes: 90
-    strategy:
-      fail-fast: false
-      matrix:
-        reel: ${{ fromJSON(needs.plan.outputs.reels) }}
+      render: ${{ steps.m.outputs.render }}
+      reels: ${{ steps.m.outputs.reels }}
     steps:
       - uses: actions/checkout@v4
-      - uses: actions/setup-python@v5
+      - uses: actions/setup-node@v4
         with:
-          python-version: "3.12"
-      - name: Install tools
+          node-version: 22
+      - run: npm install --no-audit --no-fund
+      - name: Check script, audio and lip sync
         run: |
-          sudo apt-get update
-          sudo apt-get install -y ffmpeg libfribidi0 fonts-noto-core
-          pip install pillow numpy
-          curl -sSfL -o /tmp/rhubarb.zip https://github.com/DanielSWolf/rhubarb-lip-sync/releases/download/v1.14.0/Rhubarb-Lip-Sync-1.14.0-Linux.zip
-          unzip -q /tmp/rhubarb.zip -d /tmp
-      - name: Render
+          npm run validate
+          npm run lipsync
+      - id: m
         env:
-          RHUBARB: /tmp/Rhubarb-Lip-Sync-1.14.0-Linux/rhubarb
-          REEL: ${{ matrix.reel }}
-        run: python make_video.py "$REEL"
-      - name: Zip name
-        id: name
-        env:
-          REEL: ${{ matrix.reel }}
-        run: printf 'name=reel_%02d\n' "$REEL" >> "$GITHUB_OUTPUT"
+          REELS: ${{ inputs.reels }}
+          CHUNKS: ${{ inputs.chunks }}
+        run: |
+          echo "render=$(npm run --silent chunks -- render)" >> "$GITHUB_OUTPUT"
+          echo "reels=$(npm run --silent chunks -- reels)" >> "$GITHUB_OUTPUT"
+
+  render:
+    needs: prepare
+    runs-on: ubuntu-latest
+    timeout-minutes: 120
+    strategy:
+      fail-fast: false
+      matrix: ${{ fromJSON(needs.prepare.outputs.render) }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - run: sudo apt-get update && sudo apt-get install -y ffmpeg $CHROME_DEPS
+      - run: npm install --no-audit --no-fund
+      - run: npm run sfx
+      - run: npx remotion browser ensure
+      - name: Render frames ${{ matrix.start }}-${{ matrix.end }} (video only)
+        run: |
+          mkdir -p out
+          npx remotion render src/index.ts Reel-${{ matrix.reel }} out/v-${{ matrix.reel }}-${{ matrix.idx }}.mp4 \
+            --frames=${{ matrix.start }}-${{ matrix.end }} --muted --codec=h264 --crf=18 --concurrency=4
       - uses: actions/upload-artifact@v4
         with:
-          name: ${{ steps.name.outputs.name }}
-          path: dist/${{ steps.name.outputs.name }}/
+          name: v-${{ matrix.reel }}-${{ matrix.idx }}
+          path: out/v-${{ matrix.reel }}-${{ matrix.idx }}.mp4
+          retention-days: 2
+
+  audio:
+    needs: prepare
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    strategy:
+      fail-fast: false
+      matrix: ${{ fromJSON(needs.prepare.outputs.reels) }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - run: sudo apt-get update && sudo apt-get install -y ffmpeg $CHROME_DEPS
+      - run: npm install --no-audit --no-fund
+      - run: npm run sfx
+      - run: npx remotion browser ensure
+      - name: Render the full mixed audio once
+        run: |
+          mkdir -p out
+          npx remotion render src/index.ts Reel-${{ matrix.reel }} out/a-${{ matrix.reel }}.wav --codec=wav
+      - uses: actions/upload-artifact@v4
+        with:
+          name: a-${{ matrix.reel }}
+          path: out/a-${{ matrix.reel }}.wav
+          retention-days: 2
+
+  join:
+    needs: [prepare, render, audio]
+    runs-on: ubuntu-latest
+    strategy:
+      fail-fast: false
+      matrix: ${{ fromJSON(needs.prepare.outputs.reels) }}
+    steps:
+      - run: sudo apt-get update && sudo apt-get install -y ffmpeg
+      - uses: actions/download-artifact@v4
+        with:
+          pattern: v-${{ matrix.reel }}-*
+          path: parts
+          merge-multiple: true
+      - uses: actions/download-artifact@v4
+        with:
+          name: a-${{ matrix.reel }}
+          path: audio
+      - name: Join chunks and add the audio
+        run: |
+          set -e
+          ls parts audio
+          for f in $(ls parts/*.mp4 | sort); do echo "file '$PWD/$f'" >> list.txt; done
+          ffmpeg -y -f concat -safe 0 -i list.txt -c copy video.mp4
+          ffmpeg -y -i video.mp4 -i audio/a-${{ matrix.reel }}.wav -map 0:v:0 -map 1:a:0 -c:v copy -c:a aac -b:a 192k -movflags +faststart reel_${{ matrix.reel }}.mp4
+          ffprobe -v error -show_entries format=duration -of csv=p=0 reel_${{ matrix.reel }}.mp4
+      - uses: actions/upload-artifact@v4
+        with:
+          name: reel_${{ matrix.reel }}
+          path: reel_${{ matrix.reel }}.mp4
+          retention-days: 14

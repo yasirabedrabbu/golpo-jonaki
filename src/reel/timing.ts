@@ -14,7 +14,7 @@ export const loadReel = async (reel: number, fps: number): Promise<ReelData> => 
   const numbers = data.lines.map((_: unknown, i: number) => i + 1);
   const raw = await loadLines(reel, numbers, fps, 0, 0);
 
-  const sounds = ['drone','story','comedy','flute','victory', ...SFX[reel].map((s) => s[1])];
+    const sounds = ['story','comedy','flute','victory','rain','whoosh','thunder','boing', ...SFX[reel].filter((s) => !['drone','crickets'].includes(s[1])).map((s) => s[1])];
   for (const name of sounds) {
     const r = await fetch(staticFile(`audio/${name}.wav`), {method: 'HEAD'});
     if (!r.ok) throw new Error(`Missing audio: public/audio/${name}.wav (run "npm run sfx")`);
